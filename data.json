@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-11-28T10:24:06+02:00",
+ "actualizat": "2026-11-29T10:23:57+02:00",
  "sursa": "Centrul de Dezvoltare SMART",
  "apeluri": [
   {
@@ -186,7 +186,7 @@
    "beneficiari": "IMM-uri cu contract de concesiune într-un parc de specializare inteligentă (Nord-Vest)",
    "suma": "200.001 – 2.500.000 EUR nerambursabil",
    "descriere": "Apelul PRNV/2024/132.A.2/1 din Programul Regional Nord-Vest 2021-2027 sprijină investițiile inițiale ale IMM-urilor din parcurile de specializare inteligentă din regiune, pe baza unui contract de concesiune. Firmele trebuie să activeze în domeniile identificate în Strategia de Specializare Inteligentă Nord-Vest 2021-2027 (RIS3) și să propună o investiție într-un cod CAEN eligibil, prevăzut în anexa ghidului. Proiectul include obligatoriu construirea spațiilor de producție sau servicii în parc, împreună cu achiziția de utilaje, echipamente și dotări. De asemenea, este obligatorie o activitate de inovare, precum consultanță pentru inovare, transfer de cunoștințe, licențe, brevete sau certificarea produselor. Sprijinul se acordă sub formă de ajutor de stat și ajutor de minimis, de până la 2,5 milioane euro pe proiect. Alocarea inițială a apelului a fost de aproximativ 50 de milioane de euro, ulterior suplimentată, iar ghidul a fost modificat prin mai multe corrigenda. Perioada de depunere, deschisă din aprilie 2024, a fost prelungită, iar conform listei ADR Nord-Vest apelul este deschis până la 31 decembrie 2026, ora 10:00.",
-   "termen": "2026-12-31",
+   "termen": "2027-05-31",
    "url": "https://regionordvest.ro/en/apel-prnv-2024-132-a-2-1-sprijinirea-dezvoltarii-unor-investitii-initiale-ale-unor-imm-uri-in-cadrul-parcurilor-de-specializare-inteligenta/"
   },
   {
@@ -210,28 +210,6 @@
    "descriere": "Relansarea apelului competitiv PEO pentru educație timpurie (81,59 milioane de euro) vizează cele șapte regiuni mai puțin dezvoltate, proiectele din București-Ilfov fiind neeligibile. Pot solicita primăriile, consiliile județene și inspectoratele școlare județene, singure sau în parteneriat cu unități de învățământ acreditate, CJRAE sau ONG-uri cu experiență relevantă. Sunt obligatorii crearea unui mecanism local (analiză de nevoi, strategie și înființarea sau extinderea a cel puțin unui serviciu de creșă, grădiniță ori complementar), servicii integrate de educație și îngrijire și măsuri de acompaniere pentru copiii dezavantajați. Grupul țintă minim este de 65 de copii între 3 luni și 6 ani și 20 de părinți, iar valoarea proiectului este între 201.000 și 5.000.000 de euro. Contribuția proprie este de 2% pentru UAT-uri și 15% pentru inspectorate, iar mobilierul și dotările sunt plafonate la 15% din cheltuielile directe. Durata maximă este de 30 de luni, pragul de calitate de 70 de puncte, iar depunerea în MySMIS2021 se face până la 27 noiembrie 2026, ora 16:00.",
    "termen": "2027-01-29",
    "url": "https://mfe.gov.ro/peo-lanseaza-apelul-de-tip-competitiv-diversificarea-si-flexibilizarea-serviciilor-de-educatie-timpurie-relansare-2026-finantat-din-programul-educatie-si-ocupare-2021-2027/"
-  },
-  {
-   "id": "pfm-e-drive-m1",
-   "program": "Fondul de Modernizare",
-   "regiune": "Național",
-   "titlu": "[ÎN CONSULTARE] e-DRIVE 2026 – Măsura 1: IMM-uri, ajutor de minimis (15 mil. EUR) – consultare publică până la 18.11.2026",
-   "beneficiari": "IMM-uri (micro, mici, mijlocii) înregistrate la ONRC",
-   "suma": "max. 30.000 EUR/vehicul M1, 130.000 EUR/M2; 300.000 EUR/firmă",
-   "descriere": "Măsura 1 a schemei e-DRIVE (Fondul pentru Modernizare) se află în consultare publică până pe 18 noiembrie 2026 și nu are încă sesiune de depunere deschisă. Ghidul propus sprijină microîntreprinderile și IMM-urile pentru înlocuirea unui vehicul cu motor termic din flotă cu un vehicul nou, complet electric, din categoriile M1 (autoturisme) sau M2 (microbuze). Cheltuiala eligibilă este prețul vehiculului fără TVA, cu intensitate de până la 100%, plafonată la 30.000 de euro pentru M1 și 130.000 de euro pentru M2, în limita ajutorului de minimis de 300.000 de euro pe întreprindere unică în trei ani. Vehiculul înlocuit trebuie deținut de cel puțin un an și casat în 60 de zile de la recepția celui nou, iar vehiculul nou se păstrează cinci ani. Nu sunt eligibile PFA-urile și întreprinderile individuale, leasingul, vehiculele second-hand, proiectele în parteneriat și comenzile plasate înainte de depunerea cererii. Selecția este competitivă: microîntreprinderile primesc 80 de puncte, cele mici 70, cele mijlocii 65, plus 20 de puncte dacă asamblarea finală are loc în UE. Bugetul Măsurii 1 este de 15 milioane de euro, în apeluri succesive.",
-   "termen": "2026-11-18",
-   "url": "https://fonduri.mt.ro/transparenta/consultare-publica/fondul-pentru-modernizare/fm-mti-demareaza-procesul-de-consultare-publica-pentru-ghidurile-solicitantului-aferente-masurilor-1-si-2-ale-schemei-e-drive"
-  },
-  {
-   "id": "pfm-e-drive-m2",
-   "program": "Fondul de Modernizare",
-   "regiune": "Național",
-   "titlu": "[ÎN CONSULTARE] e-DRIVE 2026 – Măsura 2: transportatori de pasageri, ajutor de stat (41,9 mil. EUR) – consultare publică până la 18.11.2026",
-   "beneficiari": "Operatori de transport rutier de pasageri (IMM și întreprinderi mari)",
-   "suma": "max. 4.000.000 EUR/beneficiar",
-   "descriere": "Măsura 2 a schemei e-DRIVE, finanțată din Fondul pentru Modernizare, se află în consultare publică: Ministerul Transporturilor a publicat proiectele de ghid pe 3 noiembrie 2026, cu observații până la 18 noiembrie 2026, iar calendarul de depunere urmează aprobării. Măsura sprijină operatorii de transport rutier de pasageri (coduri CAEN 4931, 4932, 4933), inclusiv întreprinderile mari, pentru înlocuirea vehiculelor cu combustie internă cu vehicule noi electrice cu baterie din categoriile M1, M2 sau M3. Cheltuiala eligibilă este diferența de preț față de un vehicul echivalent cu motor termic, fără TVA, iar vehiculul vechi, utilizat în anul anterior depunerii, trebuie casat în 60 de zile de la recepția celui nou. Nu se finanțează serviciul public compensat, vehiculele second-hand, leasingul sau proiectele în parteneriat. Bugetul propus este de 41,9 milioane euro, cu maximum 4 milioane euro per beneficiar și intensitate de până la 100%. Selecția se face prin ofertare competitivă: 70 de puncte pentru cel mai mic ajutor cerut pe vehicul, 20 pentru asamblarea finală în UE și 10 pentru kilometrii parcurși în România.",
-   "termen": "2026-11-18",
-   "url": "https://fonduri.mt.ro/transparenta/consultare-publica/fondul-pentru-modernizare/fm-mti-demareaza-procesul-de-consultare-publica-pentru-ghidurile-solicitantului-aferente-masurilor-1-si-2-ale-schemei-e-drive"
   },
   {
    "id": "prse-1-6-iti-delta",
@@ -375,6 +353,17 @@
    "descriere": "Finanțează digitalizarea internă a firmelor: sisteme ERP, CRM, RPA, PLM, IoT, realitate virtuală/augmentată și inteligență artificială, comunicare digitală cu clienții și furnizorii, software și abonamente cloud pe durata implementării, instruire și auditul de maturitate digitală (obligatoriu). Nu se finanțează utilaje de producție, clădiri sau autovehicule.",
    "termen": "2027-02-02",
    "url": "https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/"
+  },
+  {
+   "id": "peo-restart-femei",
+   "program": "PEO",
+   "regiune": "Național",
+   "titlu": "ReSTART: Femei pe piața muncii (PEO 3.c.3)",
+   "beneficiari": "Furnizori de formare a adulților, furnizori de servicii de ocupare, ANOFM, ONG-uri din domeniul egalității de șanse",
+   "suma": "min. 500.000 EUR/proiect (fără plafon maxim)",
+   "descriere": "Finanțează un pachet integrat pentru femei de pe piața muncii: recrutare și campanii de conștientizare, consiliere profesională și dezvoltare personală, formare și certificarea competențelor, mediere pe piața muncii, plus reintegrare în învățământ și măsuri de acompaniament opționale. Activitățile obligatorii reprezintă minimum 50% din bugetul eligibil; durata maximă este de 24 de luni.",
+   "termen": "2027-01-29",
+   "url": "https://mfe.gov.ro/ghiduri_peos/ghidul-solicitantului-conditii-specifice-restart-femei-pe-piata-muncii/"
   }
  ]
 }
