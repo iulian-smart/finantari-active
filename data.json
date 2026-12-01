@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-11-30T10:24:33+02:00",
+ "actualizat": "2026-12-01T10:23:48+02:00",
  "sursa": "Centrul de Dezvoltare SMART",
  "apeluri": [
   {
@@ -322,17 +322,6 @@
    "url": "https://regiosudest.ro/ghiduri/prioritatea-1/apeluri-active/actiunea-1-8-dezvoltarea-intreprinderilor-care-contribuie-la-obiectivele-platformei-step-finantata-in-cadrul-prioritatii-1-a-sprijinirea-investitiilor-care-contribuie-la-obiectivele-platformei-step-14-10-2026"
   },
   {
-   "id": "prsudmuntenia-inovare-imm-preselectie",
-   "program": "Program Regional",
-   "regiune": "Sud-Muntenia",
-   "titlu": "Sprijinirea investițiilor în cercetare-inovare în IMM – preselecție prin chestionar online (PRSM/1083/PRSM_P1/OP1)",
-   "beneficiari": "IMM-uri (societăți/cooperative) cu loc de implementare în Sud-Muntenia, singure sau în parteneriat",
-   "suma": "30.000 – 150.000 EUR nerambursabil",
-   "descriere": "Apelul PRSM/1083/PRSM_P1/OP1 din Programul Regional Sud-Muntenia 2021-2027 finanțează proiecte de cercetare-dezvoltare-inovare de produs, proces sau serviciu în IMM-uri, în cel puțin un domeniu de specializare inteligentă RIS3 Sud-Muntenia și cu un nivel de maturitate tehnologică peste TRL 4; opțional, proiectul poate include formarea angajaților. Pot participa IMM-uri (societăți și cooperative), singure, în parteneriat cu alte IMM-uri sau, ca lider, cu întreprinderi mari, cu locul de implementare înregistrat în regiune. Valoarea eligibilă este de 30.000–100.000 euro, respectiv până la 150.000 euro pentru firmele care au mai implementat un proiect de cercetare-inovare, sub formă de ajutor de minimis cu intensitate de până la 100%. Alocarea estimată este de 29.882.352,94 euro. Etapa curentă este un chestionar online de preselecție, prelungit până la 20 noiembrie 2026. Firmele eligibile sunt alese prin tragere la sorți pe județe, proporțional cu numărul de aplicații, în prezența unui notar. Doar firmele selectate depun proiectul complet în MySMIS, estimativ între decembrie 2026 și mai 2027.",
-   "termen": "2026-11-20",
-   "url": "https://2021-2027.adrmuntenia.ro/inovare-immuri/static/654"
-  },
-  {
    "id": "prnordest-p1-vinnovate-apel3",
    "program": "Program Regional",
    "regiune": "Nord-Est",
@@ -364,6 +353,17 @@
    "descriere": "Finanțează un pachet integrat pentru femei de pe piața muncii: recrutare și campanii de conștientizare, consiliere profesională și dezvoltare personală, formare și certificarea competențelor, mediere pe piața muncii, plus reintegrare în învățământ și măsuri de acompaniament opționale. Activitățile obligatorii reprezintă minimum 50% din bugetul eligibil; durata maximă este de 24 de luni.",
    "termen": "2027-01-29",
    "url": "https://mfe.gov.ro/ghiduri_peos/ghidul-solicitantului-conditii-specifice-restart-femei-pe-piata-muncii/"
+  },
+  {
+   "id": "prnv-114-ecosistem-inovare",
+   "program": "Program Regional",
+   "regiune": "Nord-Vest",
+   "titlu": "Sprijin pentru ecosistemul de inovare și transfer tehnologic (apel 114, PRNV/2026/114/1)",
+   "beneficiari": "Organizații de cercetare din Nord-Vest, în parteneriat cu minimum 3 IMM-uri",
+   "suma": "5.000.100 – 43.000.000 EUR eligibil",
+   "descriere": "Finanțează infrastructură CDI și de transfer tehnologic (demo-lab, living lab, fab lab, infrastructură HPC-AI), cercetare industrială și dezvoltare experimentală în colaborare cu IMM-uri, formare și mentorat pentru ecosistemul de inovare, ateliere de descoperire antreprenorială și costuri de personal, licențe și consumabile de cercetare.",
+   "termen": "2027-01-18",
+   "url": "https://regionordvest.ro/wp-content/uploads/2026/11/114-Prezentare-Ghidul-Solicitantului-apel-de-proiecte.pdf"
   }
  ]
 }
