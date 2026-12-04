@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-03T10:23:42+02:00",
+ "actualizat": "2026-12-04T10:23:35+02:00",
  "sursa": "Centrul de Dezvoltare SMART",
  "apeluri": [
   {
@@ -65,7 +65,7 @@
    "beneficiari": "UAT, instituții publice locale, școli de stat din Sud-Est (lider UAT)",
    "suma": "200.000 – 2.000.000 EUR nerambursabil",
    "descriere": "Apelul PRSE/5.2/1/2026 finanțează construirea, extinderea și dotarea școlilor de stat de nivel primar și gimnazial (clasa pregătitoare – clasa a VIII-a) în județele Brăila, Buzău, Constanța, Galați și Vrancea, cu excepția arealului ITI Delta Dunării. Sunt eligibile și adaptările pentru persoanele cu dizabilități, iar sălile și terenurile de sport pot reprezenta cel mult 30% din valoarea eligibilă. Proiectul include obligatoriu măsuri de tip FSE+ („masa caldă”, „școala după școală”, desegregare, consiliere), în limita a 15% din valoarea eligibilă. Pot aplica UAT-uri, instituții publice locale care administrează infrastructura școlară și școli de stat, individual sau în parteneriat cu UAT-ul lider; un solicitant depune un singur proiect. Nu se finanțează proiectele doar pentru săli de sport sau doar reabilitări. Grantul este de 200.000–2.000.000 euro (cu TVA), cu contribuție proprie de minimum 2% și implementare până la 31.12.2029. Apelul este competitiv, cu prag de calitate de 50 și prag de excelență de 70 de puncte, alocare de 40 milioane euro (8 milioane pe județ) și depunere în MySMIS până la 30.12.2026, ora 14:00.",
-   "termen": "2026-12-30",
+   "termen": "2027-02-26",
    "url": "https://www.adrse.ro/ADR/Anunturi"
   },
   {
@@ -109,7 +109,7 @@
    "beneficiari": "Furnizori de servicii sociale acreditați (publici/privați), DGASPC, SPAS/DAS sau UAT",
    "suma": "201.000 – 1.000.000 EUR eligibil",
    "descriere": "Apelul PIDS 2021-2027 (Prioritatea P08, Acțiunea 8.2, FSE+) finanțează servicii pentru adulții fără adăpost sau afectați de excluziune locativă. Sunt obligatorii identificarea persoanelor pe baza managementului de caz și furnizarea a cel puțin unui serviciu social licențiat: servicii rezidențiale de urgență (cazare temporară sau de noapte, hrană, îngrijire) sau servicii de sprijin (spălătorie socială, ajutoare materiale, consiliere, integrare pe piața muncii). Pot aplica furnizori acreditați de servicii sociale, DGASPC sau serviciile publice de asistență socială, iar o DGASPC ori un SPAS trebuie implicat ca solicitant, partener sau partener asociat. Proiectul are 201.000 – 1.000.000 de euro, durată de maximum 30 de luni și minimum 150 de persoane sprijinite. Se pot deconta autovehicule noi pentru unități mobile și reparații minore ale spațiilor licențiate; locuințele sociale nu sunt eligibile. Contribuția proprie este 0% pentru ONG și 2% pentru instituțiile din bugete locale. Selecția este competitivă (prag 70/100 puncte), alocarea este de 26,77 milioane de euro, iar termenul este 30 noiembrie 2026, ora 16:00.",
-   "termen": "2026-11-30",
+   "termen": "2027-01-29",
    "url": "https://mfe.gov.ro/ghiduri_pids/apelurile-de-tip-competitiv-servicii-de-sprijin-pentru-incluziunea-sociala-a-persoanelor-fara-adapost-finantate-din-programul-incluziune-si-demnitate-sociala-2021-2027-prioritatea-p/"
   },
   {
@@ -252,7 +252,7 @@
    "beneficiari": "Instituții de învățământ superior acreditate (publice/private); parteneri CDI, firme, ONG, APL",
    "suma": "201.000 – 2.000.000 EUR eligibil",
    "descriere": "Apelul competitiv „Universități deschise” din PEO 2021-2027 (Prioritatea 7, acțiunile 7.e.5 și 7.e.6) finanțează programe de studii create sau actualizate împreună cu mediul socio-economic, inclusiv microcertificări, internaționalizarea universităților (diplome comune sau duble, centre de limbi străine, mobilități complementare Erasmus+) și burse doctorale de 4.000 de lei și postdoctorale de 5.000 de lei pe lună, obligatorii în fiecare proiect. Opțional se pot include orientarea elevilor către studii universitare și formarea cadrelor didactice. Solicitanții sunt instituții de învățământ superior acreditate, publice sau private, singure sau în parteneriat cu universități, organizații de cercetare, firme, ONG-uri sau autorități publice. Valoarea eligibilă este între 201.000 și 2.000.000 de euro, durata maximă de 30 de luni, iar grupul țintă minim este de 51 de studenți sau cercetători postdoctorali. Contribuția proprie a universităților este de 2%. Evaluarea are loc după închiderea apelului (prag 70/100 puncte), alocarea este de 40 de milioane de euro, iar termenul este 27 noiembrie 2026, ora 16:00.",
-   "termen": "2026-11-27",
+   "termen": "2027-01-27",
    "url": "https://mfe.gov.ro/ghiduri_peos/apelurile-de-tip-competitiv-universitati-deschise/"
   },
   {
@@ -364,6 +364,182 @@
    "descriere": "Finanțează infrastructură CDI și de transfer tehnologic (demo-lab, living lab, fab lab, infrastructură HPC-AI), cercetare industrială și dezvoltare experimentală în colaborare cu IMM-uri, formare și mentorat pentru ecosistemul de inovare, ateliere de descoperire antreprenorială și costuri de personal, licențe și consumabile de cercetare.",
    "termen": "2027-01-18",
    "url": "https://regionordvest.ro/wp-content/uploads/2026/11/114-Prezentare-Ghidul-Solicitantului-apel-de-proiecte.pdf"
+  },
+  {
+   "id": "prvest-1-1b-inovare-imm",
+   "program": "Program Regional",
+   "regiune": "Vest",
+   "titlu": "1.1.B – Sprijin pentru inovare în IMM (preselecție fișe de proiect)",
+   "beneficiari": "IMM-uri, în parteneriat cu organizații de cercetare",
+   "suma": "200.000 – 2.500.000 EUR nerambursabil",
+   "descriere": "Sunt finanțate cercetarea industrială și dezvoltarea experimentală până la prototipul validat comercial, serviciile de sprijin pentru inovare și investiția inițială obligatorie în producția soluției validate. Se vizează domeniile de specializare inteligentă ale regiunii.",
+   "termen": "2027-02-26",
+   "url": "https://www.vest.ro/prioritatea-1-regiune-inovatoare-si-competitiva/sprijin-pentru-inovare"
+  },
+  {
+   "id": "prvest-transport-inter-intrajudetean",
+   "program": "Program Regional",
+   "regiune": "Vest",
+   "titlu": "Sistem de transport public inter și intrajudețean (Prioritatea 5)",
+   "beneficiari": "ADI de transport public din cele 4 județe, singure sau cu municipii și orașe",
+   "suma": null,
+   "descriere": "Apelul sprijină un sistem integrat de transport public în Regiunea Vest: autobuze cu emisii zero, infrastructură de încărcare, e-ticketing, informarea călătorilor și managementul flotei, modernizarea stațiilor și a autobazelor, precum și campanii de informare.",
+   "termen": "2027-06-01",
+   "url": "https://www.vest.ro/prioritatea-5-regiune-conectata/sistem-de-transport-inter-si-intra-judetean"
+  },
+  {
+   "id": "prsv-step-tehnologii-strategice",
+   "program": "Program Regional",
+   "regiune": "Sud-Vest Oltenia",
+   "titlu": "Prioritatea 9 – Dezvoltarea tehnologiilor strategice (STEP)",
+   "beneficiari": "Societăți (micro, IMM, mari) și organizații de cercetare",
+   "suma": "500.000 – 10.000.000 EUR nerambursabil",
+   "descriere": "Sunt finanțate cercetarea industrială, dezvoltarea experimentală și investițiile productive în tehnologii digitale și deep tech, tehnologii curate și eficiente în utilizarea resurselor și biotehnologii, cu implementare în județele Dolj, Gorj, Mehedinți, Olt sau Vâlcea.",
+   "termen": "2027-01-18",
+   "url": "https://www.adroltenia.ro/peste-276-milioane-de-euro-pentru-dezvoltarea-tehnologiilor-strategice-in-oltenia/"
+  },
+  {
+   "id": "prsv-turism-rural",
+   "program": "Program Regional",
+   "regiune": "Sud-Vest Oltenia",
+   "titlu": "Dezvoltarea turismului în mediul rural – stațiuni turistice (termen prelungit)",
+   "beneficiari": "Comune stațiuni turistice, consilii județene și parteneriate eligibile",
+   "suma": null,
+   "descriere": "Sunt finanțate amenajarea obiectivelor turistice naturale și a infrastructurii aferente, traseele pentru biciclete și coridoarele verzi, precum și infrastructura de agrement cu acces liber, pentru valorificarea potențialului turistic al stațiunilor din mediul rural.",
+   "termen": "2027-01-11",
+   "url": "https://www.adroltenia.ro/lansare-apel-turism-rural/"
+  },
+  {
+   "id": "prcentru-1-4-3-imm-iti",
+   "program": "Program Regional",
+   "regiune": "Centru",
+   "titlu": "1.4.3 – Competitivitatea IMM din ITI Țara Făgărașului și ITI Moții",
+   "beneficiari": "Microîntreprinderi, IMM și start-up-uri din cele două areale ITI",
+   "suma": "25.000 – 200.000 EUR nerambursabil",
+   "descriere": "Sunt sprijinite investițiile productive în spații, echipamente tehnologice, utilaje și IT, software și brevete, măsurile de eco-producție și economie circulară, instruirea angajaților și dezvoltarea comercială. Proiectele trebuie să includă active corporale și un loc de muncă nou.",
+   "termen": "2026-12-16",
+   "url": "https://www.regiocentru.ro/actiuni/1-4-3-cresterea-competitivitatii-imm-din-cadrul-iti/"
+  },
+  {
+   "id": "prse-2-1b-cladiri-publice-elena",
+   "program": "Program Regional",
+   "regiune": "Sud-Est",
+   "titlu": "Acțiunea 2.1.B – Eficiență energetică în clădiri publice (ELENA)",
+   "beneficiari": "UAT, instituții publice și de învățământ de stat partenere în SEEE-PB",
+   "suma": "min. 150.000 EUR nerambursabil",
+   "descriere": "Apel necompetitiv pentru reabilitarea termică a clădirilor publice, inclusiv monumente istorice: anvelopă, sisteme de management energetic, instalații electrice și iluminat în cadrul lucrărilor de eficiență, audit energetic și surse regenerabile, precum panouri solare și pompe de căldură.",
+   "termen": "2026-12-30",
+   "url": "https://regiosudest.ro/ghiduri/prioritatea-2/apeluri-active/apel-lansat-2-1-b-cresterii-eficientei-energetice-a-cladirilor-publice-04-06-2026"
+  },
+  {
+   "id": "prse-6-1-dezvoltare-urbana",
+   "program": "Program Regional",
+   "regiune": "Sud-Est",
+   "titlu": "Acțiunea 6.1 – Dezvoltare urbană integrată (PRSE/6.1/1.1/2025)",
+   "beneficiari": "Municipii, UAT județ, ADI, zone metropolitane, unități de cult și parteneriate eligibile",
+   "suma": "100.000 – 33.700.000 EUR nerambursabil (MRJ min. 200.000)",
+   "descriere": "Finanțează regenerarea urbană (parcuri, spații verzi, zone pietonale, piste de biciclete), infrastructura de turism urban și de stațiuni, restaurarea și dotarea monumentelor și clădirilor culturale și digitizarea, plus activități de incluziune, implicare a comunității și capacitate administrativă.",
+   "termen": "2026-12-30",
+   "url": "https://regiosudest.ro/ghiduri/prioritatea-6/apeluri-active/corrigendum-ul-nr-5-cu-privire-la-ghidul-solicitantului-pentru-actiunea-6-1-dezvoltare-urbana-integrata-26-10-2026"
+  },
+  {
+   "id": "prsudmuntenia-elena-cladiri-publice",
+   "program": "Program Regional",
+   "regiune": "Sud-Muntenia",
+   "titlu": "Eficiență energetică în clădiri publice – Facilitatea ELENA (PRSM/638)",
+   "beneficiari": "Autorități locale, instituții publice locale și centrale, parteneriate",
+   "suma": "100.000 – 5.000.000 EUR valoare eligibilă",
+   "descriere": "Sunt finanțate lucrările de creștere a eficienței energetice și de reducere a emisiilor în clădiri publice, inclusiv de patrimoniu, pentru care documentația tehnică a fost pregătită prin contractul ELENA, alături de consolidarea structurală necesară și alte măsuri complementare.",
+   "termen": "2027-05-21",
+   "url": "https://2021-2027.adrmuntenia.ro/prsmid2224--promovarea-eficientei-energetice-si-reducerea-emisiilor-de-gaze-cu-e/apel/320"
+  },
+  {
+   "id": "prsudmuntenia-drumuri-judetene",
+   "program": "Program Regional",
+   "regiune": "Sud-Muntenia",
+   "titlu": "Modernizarea și extinderea drumurilor județene (PRSM_A29)",
+   "beneficiari": "Consilii județene și parteneriate cu alte UAT",
+   "suma": "10.000.000 – 65.000.000 EUR valoare eligibilă",
+   "descriere": "Sunt finanțate reabilitarea, modernizarea și extinderea drumurilor județene cu legătură directă sau indirectă la rețeaua TEN-T, inclusiv variante ocolitoare, pasaje, poduri, piste pentru biciclete și măsuri de adaptare a infrastructurii la fenomene climatice extreme.",
+   "termen": "2026-12-31",
+   "url": "https://2021-2027.adrmuntenia.ro/prsmid3432--dezvoltarea-si-cresterea-unei-mobilitati-nationale-regionale-si-loca/apel/54"
+  },
+  {
+   "id": "ptj-regenerabile-perspectiva-comunitati",
+   "program": "Tranziție Justă",
+   "regiune": "Gorj · Hunedoara · Dolj · Galați · Prahova · Mureș",
+   "titlu": "Energie regenerabilă în perspectiva creării comunităților de energie (termen prelungit)",
+   "beneficiari": "UAT (comune, orașe, municipii, județe) și parteneriate între acestea",
+   "suma": "300.000 – 10.000.000 EUR valoare eligibilă",
+   "descriere": "Apelul sprijină investițiile unităților administrativ-teritoriale în capacități de producere a energiei din surse regenerabile, ca etapă pregătitoare pentru constituirea comunităților de energie în județele de tranziție justă, în cadrul acțiunii pentru energie verde accesibilă.",
+   "termen": "2027-01-28",
+   "url": "https://mfe.gov.ro/ghiduri_ptj/ghidului-solicitantului-pentru-actiunea-energie-verde-accesibila-si-mobilitate-nepoluanta-componenta-dezvoltarea-surselor-de-energie-regenerabila-in-perspectiva-crearii/"
+  },
+  {
+   "id": "pids-varstnici-ingrijire-domiciliu-iti",
+   "program": "PIDS",
+   "regiune": "ITI Moții · Valea Jiului · Țara Făgărașului",
+   "titlu": "Îngrijire la domiciliu pentru persoanele vârstnice – 3 apeluri ITI (relansare)",
+   "beneficiari": "Autorități locale, DGASPC; în Valea Jiului și furnizori de servicii sociale",
+   "suma": "201.000 – 1.284.865 EUR valoare eligibilă",
+   "descriere": "Sunt finanțate înființarea sau dezvoltarea serviciilor sociale, inclusiv dotări și personal, îngrijirea de bază și instrumentală la domiciliu și activitățile de participare socială a vârstnicilor. Serviciile de îngrijire la domiciliu sunt componenta obligatorie principală.",
+   "termen": "2027-01-15",
+   "url": "https://mfe.gov.ro/ghiduri_pids/apel-competitiv-servicii-de-ingrijire-la-domiciliu-pentru-persoanele-varstnice-iti-microregiunea-tara-fagarasului-relansare-2026/"
+  },
+  {
+   "id": "pids-copii-dizabilitati-terapii-iti",
+   "program": "PIDS",
+   "regiune": "ITI Valea Jiului · Țara Făgărașului",
+   "titlu": "Îngrijire de zi – terapii psihologice pentru copiii cu dizabilități (relansare)",
+   "beneficiari": null,
+   "suma": null,
+   "descriere": null,
+   "termen": "2027-01-15",
+   "url": "https://mfe.gov.ro/wp-content/uploads/2026/11/62fccd93b0cfe9aa8362a3d4ba28105e.zip"
+  },
+  {
+   "id": "pids-victime-trafic-centre-criza",
+   "program": "PIDS",
+   "regiune": "Național",
+   "titlu": "Servicii integrate pentru victimele traficului de persoane – centre de criză",
+   "beneficiari": "DGASPC, furnizori publici, ONG specializate, MMFTSS, ANOFM",
+   "suma": "201.000 – 955.577 EUR valoare eligibilă",
+   "descriere": "Sunt finanțate construirea, reabilitarea sau modernizarea unui centru de criză pentru găzduirea temporară a victimelor și a minorilor aflați în grija lor, identificarea timpurie a victimelor și serviciile licențiate de cazare, asistență medicală, consiliere, sprijin juridic și reintegrare.",
+   "termen": "2027-01-25",
+   "url": "https://mfe.gov.ro/ghiduri_pids/ghidul-solicitantului-servicii-integrate-pentru-victimele-traficului-de-persoane/"
+  },
+  {
+   "id": "pids-persoane-eliberate-detentie",
+   "program": "PIDS",
+   "regiune": "Național",
+   "titlu": "Sprijin pentru incluziunea persoanelor eliberate din închisoare",
+   "beneficiari": "Furnizori de servicii sociale, formare și ocupare; ANP și probațiune",
+   "suma": "201.000 – 1.000.000 EUR valoare eligibilă",
+   "descriere": "Proiectele oferă servicii sociale, consiliere psihologică și juridică și sprijin imediat după eliberare, împreună cu măsuri de reintegrare profesională: informare, consiliere, mediere și formare. Participarea sistemului penitenciar este obligatorie, ca solicitant sau partener.",
+   "termen": "2027-01-29",
+   "url": "https://mfe.gov.ro/poids-ghidul-solicitantului-sprijin-pentru-incluziune-oferit-persoanelor-care-sunt-eliberate-din-inchisoare/"
+  },
+  {
+   "id": "pfm-e-move-ro-submasura-3",
+   "program": "Fondul de Modernizare",
+   "regiune": "Național",
+   "titlu": "e-MOVE RO, submăsura 3 – stații publice de reîncărcare cu energie regenerabilă",
+   "beneficiari": "Întreprinderi de orice mărime și regii autonome (fără firme nou-înființate)",
+   "suma": "max. 25 mil. EUR/întreprindere, nerambursabil",
+   "descriere": "Sunt finanțate stațiile de reîncărcare accesibile publicului, însoțite de capacități proprii de producere a energiei din surse regenerabile și de stocare. Fiecare locație cu acces public trebuie să aibă cel puțin două puncte de încărcare în curent continuu de minimum 150 kW.",
+   "termen": "2027-01-15",
+   "url": "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte"
+  },
+  {
+   "id": "pfm-vehicule-emisii-zero",
+   "program": "Fondul de Modernizare",
+   "regiune": "Național",
+   "titlu": "Vehicule cu emisii zero: camioane, locomotive și nave (5 apeluri)",
+   "beneficiari": "Operatori de transport marfă rutier și feroviar și operatori navali",
+   "suma": "max. 18 mil. EUR/întreprindere, nerambursabil",
+   "descriere": "Sunt sprijinite achizițiile de camioane electrice N2 și N3, locomotive electrice sau cu baterii și nave electrice noi, inclusiv prin înlocuirea vehiculelor vechi. Ajutorul poate acoperi diferența de preț față de un echivalent convențional; second-hand și leasingul nu sunt eligibile.",
+   "termen": "2026-12-07",
+   "url": "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-3"
   }
  ]
 }
