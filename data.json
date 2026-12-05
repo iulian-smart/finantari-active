@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-04T10:23:35+02:00",
+ "actualizat": "2026-12-05T10:23:47+02:00",
  "sursa": "Centrul de Dezvoltare SMART",
  "apeluri": [
   {
@@ -540,6 +540,61 @@
    "descriere": "Sunt sprijinite achizițiile de camioane electrice N2 și N3, locomotive electrice sau cu baterii și nave electrice noi, inclusiv prin înlocuirea vehiculelor vechi. Ajutorul poate acoperi diferența de preț față de un echivalent convențional; second-hand și leasingul nu sunt eligibile.",
    "termen": "2026-12-07",
    "url": "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-3"
+  },
+  {
+   "id": "prnordest-p7-neb",
+   "program": "Program Regional",
+   "regiune": "Nord-Est",
+   "titlu": "P7 – New European Bauhaus (NEB) – depunere 08.12.2026 – 08.02.2027",
+   "beneficiari": "Județe, municipii și orașe din Nord-Est, singure sau în parteneriat (inclusiv cu comune)",
+   "suma": "1.000.000 – 10.000.000 EUR nerambursabil (rural: 7.058.823)",
+   "descriere": "Proiecte integrate de revitalizare urbană și rurală: spații publice, parcuri, infrastructură culturală și de agrement, conservarea monumentelor și soluții bazate pe natură. Includ obligatoriu activități de implicare a comunității și activități culturale, educative sau recreative.",
+   "termen": "2027-02-08",
+   "url": "https://regionordest.ro/prioritatea-7/neb-new-european-bauhaus/"
+  },
+  {
+   "id": "peo-scoli-viitor-iti-valea-jiului",
+   "program": "PEO",
+   "regiune": "ITI Valea Jiului",
+   "titlu": "Școli pentru viitor – ITI Valea Jiului (PEO 7.e.3)",
+   "beneficiari": "Școli de stat și particulare, inspectorate școlare, CJRAE, universități cu expertiză STEAM",
+   "suma": "1.000.000 – 3.500.000 EUR valoare eligibilă",
+   "descriere": "Programe de alfabetizare funcțională și de performanță în domeniile STEAM, însoțite de măsuri pentru echitate precum masă, transport, consiliere sau burse. Opțional se pot finanța inovare curriculară, parteneriate comunitare și evaluarea impactului intervențiilor.",
+   "termen": "2027-01-29",
+   "url": "https://valeajiului.eu/scoli-pentru-viitor-iti-valea-jiului-programul-educatie-si-ocupare-peo-2021-2027-prioritatea-p7"
+  },
+  {
+   "id": "pids-copii-vulnerabili-iti-valea-jiului",
+   "program": "PIDS",
+   "regiune": "ITI Valea Jiului",
+   "titlu": "Infrastructură și servicii comunitare pentru copii vulnerabili – ITI Valea Jiului",
+   "beneficiari": "Furnizori acreditați de servicii sociale, publici sau privați, cu parteneri eligibili",
+   "suma": "3.365.398,24 – 6.730.796,47 EUR valoare totală eligibilă",
+   "descriere": "Construirea, extinderea sau reabilitarea de centre multifuncționale, centre de zi și baze educaționale, sportive ori culturale pentru copii, combinată cu servicii: management de caz, consiliere psihologică și juridică, recuperare, sprijin educațional și material pentru familii.",
+   "termen": "2027-01-29",
+   "url": "https://valeajiului.eu/lansarea-apelului-de-tip-competitiv-infrastructura-si-servicii-comunitare-pentru-copii-vulnerabili-iti-valea-jiului-1"
+  },
+  {
+   "id": "ptj-renovare-energetica-rezidentiale",
+   "program": "Tranziție Justă",
+   "regiune": "Gorj · Hunedoara · Dolj · Galați · Mureș",
+   "titlu": "Renovarea energetică a clădirilor rezidențiale multifamiliale pentru comunități (PTJ)",
+   "beneficiari": "UAT comune, orașe, municipii și județe, pentru asociații de proprietari și proprietari",
+   "suma": "200.000 – 15.000.000 EUR nerambursabil",
+   "descriere": "Reabilitarea termică a blocurilor construite până în anul 2000, modernizarea încălzirii și apei calde, ventilare cu recuperare de căldură, iluminat LED și contorizare inteligentă. Se pot adăuga surse regenerabile, precum panouri fotovoltaice și pompe de căldură, și lucrări conexe.",
+   "termen": "2027-02-03",
+   "url": "https://mfe.gov.ro/pddtj-ghidul-solicitantului-renovarea-energetica-minora-moderata-sau-aprofundata-a-cladirilor-rezidentiale-multifamiliale-pentru-comunitati/"
+  },
+  {
+   "id": "prse-7-asistenta-tehnica-apel3",
+   "program": "Program Regional",
+   "regiune": "Sud-Est",
+   "titlu": "Prioritatea 7 – Asistență tehnică, apel 3 (PRSE/7/3/2026, necompetitiv)",
+   "beneficiari": "Doar ADR Sud-Est, în calitate de Autoritate de Management",
+   "suma": null,
+   "descriere": "Funcționarea sistemului de management și control al programului, consolidarea capacității administrative a autorității de management, beneficiarilor și partenerilor, evaluări, studii și strategii, precum și activități de transparență și promovare a programului regional.",
+   "termen": "2028-12-31",
+   "url": "https://regiosudest.ro/ghiduri/prioritatea-7/apeluri-active/lansarea-apelului-de-proiecte-prse-7-3-2026-sprijin-financiar-in-cadrul-prioritatii-7-asistenta-tehnica"
   }
  ]
 }
