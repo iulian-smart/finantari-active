@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-07T10:23:49+02:00",
+ "actualizat": "2026-12-08T10:23:34+02:00",
  "sursa": "Centrul de Dezvoltare SMART",
  "apeluri": [
   {
@@ -66,7 +66,7 @@
    "suma": "200.000 – 2.000.000 EUR nerambursabil",
    "descriere": "Apelul PRSE/5.2/1/2026 finanțează construirea, extinderea și dotarea școlilor de stat de nivel primar și gimnazial (clasa pregătitoare – clasa a VIII-a) în județele Brăila, Buzău, Constanța, Galați și Vrancea, cu excepția arealului ITI Delta Dunării. Sunt eligibile și adaptările pentru persoanele cu dizabilități, iar sălile și terenurile de sport pot reprezenta cel mult 30% din valoarea eligibilă. Proiectul include obligatoriu măsuri de tip FSE+ („masa caldă”, „școala după școală”, desegregare, consiliere), în limita a 15% din valoarea eligibilă. Pot aplica UAT-uri, instituții publice locale care administrează infrastructura școlară și școli de stat, individual sau în parteneriat cu UAT-ul lider; un solicitant depune un singur proiect. Nu se finanțează proiectele doar pentru săli de sport sau doar reabilitări. Grantul este de 200.000–2.000.000 euro (cu TVA), cu contribuție proprie de minimum 2% și implementare până la 31.12.2029. Apelul este competitiv, cu prag de calitate de 50 și prag de excelență de 70 de puncte, alocare de 40 milioane euro (8 milioane pe județ) și depunere în MySMIS până la 30.12.2026, ora 14:00.",
    "termen": "2027-02-26",
-   "url": "https://www.adrse.ro/ADR/Anunturi"
+   "url": "https://regiosudest.ro/ghiduri/prioritatea-5/apeluri-active/lansare-apel-5-2-dezvoltarea-infrastructurii-educationale-la-nivelul-invatamantului-primar-si-secundar"
   },
   {
    "id": "prsudmuntenia-ev",
@@ -77,7 +77,7 @@
    "suma": "50.000 – 300.000 EUR nerambursabil",
    "descriere": "Apelul din Prioritatea 4 a Programului Regional Sud-Muntenia 2021-2027 finanțează infrastructura de reîncărcare pentru vehicule electrice și are o alocare totală de 2.470.588,24 euro. Pot depune proiecte unitățile administrativ-teritoriale (județe, municipii, orașe și comune) din cele șapte județe ale regiunii, precum și parteneriatele dintre acestea. Sunt eligibile achiziția stațiilor de reîncărcare și a echipamentelor necesare, programele informatice și licențele pentru funcționarea lor, lucrările de construcții și montaj, inclusiv racordarea la rețeaua electrică, și amenajarea locurilor de parcare aferente stațiilor. Pot fi incluse și lucrări conexe de siguranță rutieră, precum marcaje, trotuare sau iluminat. Investițiile trebuie să respecte principiile de accesibilitate, inclusiv designul universal. Finanțarea se acordă ca ajutor de minimis, printr-o schemă instituită de ADR Sud-Muntenia, iar valoarea maximă eligibilă a unui proiect este de 300.000 euro. Apelul este competitiv, iar cererile de finanțare se depun în MySMIS2021 în perioada 2 iunie 2026, ora 8:00 – 2 decembrie 2026, ora 14:00.",
    "termen": "2027-03-31",
-   "url": "https://2021-2027.adrmuntenia.ro/"
+   "url": "https://2021-2027.adrmuntenia.ro/pr-sm-termen-prelungit-pentru-depunerea-proiectelor-privind-infrastructura-de-re/article/736"
   },
   {
    "id": "pfm-contorizare",
@@ -165,7 +165,7 @@
    "suma": "100.000 – 8.000.000 EUR nerambursabil",
    "descriere": "Apelul necompetitiv PRSE/6/6.2/1/2025 are 60 milioane de euro, câte 12 milioane indicativ pentru județele Brăila, Buzău, Constanța, Galați și Vrancea. Se finanțează doar proiectele prioritizate prin Strategiile de Dezvoltare Județene, care ating punctajul minim la evaluare. Pot aplica UAT-urile județene și comunele, ADI-urile, unitățile de cult (pentru patrimoniu) și parteneriatele acestora, inclusiv cu instituții publice locale, ONG-uri sau OMD-uri avizate. Sunt eligibile infrastructura publică de turism (obiective naturale, piste de cicloturism, locuri de popas, agrement), investițiile în stațiunile turistice rurale și restaurarea patrimoniului cultural, combinate obligatoriu cu activități de promovare, incluziune sau capacitate administrativă. Nu se finanțează clădiri comerciale sau de alimentație publică, străzi noi, parcări, spa-uri, pârtii de ski ori proiecte cu ajutor de stat. Finanțarea nerambursabilă este de 100.000–8.000.000 de euro (85% FEDR, 13% buget de stat, minimum 2% contribuție proprie). Implementarea se încheie până la 31.12.2029, cu durabilitate de 5 ani; depunerea se face până la 30.12.2026, ora 14:00.",
    "termen": "2026-12-30",
-   "url": "https://regiosudest.ro/comunicare/anunturi-si-comunicate/prioritatea-6/corrigendum-nr-5-valorificarea-potentialului-turistic-in-zone-non-urbane"
+   "url": "https://regiosudest.ro/ghiduri/prioritatea-6/apeluri-active/corrigendum-nr-5-valorificarea-potentialului-turistic-in-zone-non-urbane"
   },
   {
    "id": "prse-1-5-parcuri-industriale",
@@ -267,17 +267,6 @@
    "url": "https://mfe.gov.ro/ghiduri_peos/peo-ghidul-solicitantului-step-vet-formare-profesionala-la-locul-de-munca-pentru-elevii-din-invatamantul-profesional-si-tehnic-in-tehnologii-critice/"
   },
   {
-   "id": "pids-familii-monoparentale-fagaras",
-   "program": "PIDS",
-   "regiune": "Centru (ITI Țara Făgărașului / Moții)",
-   "titlu": "Sprijin pentru familii monoparentale – ITI Țara Făgărașului și Moții (Acțiunea 5.5)",
-   "beneficiari": "APL/instituții publice din teritoriul ITI, furnizori sociali, de formare și ocupare acreditați, ONG",
-   "suma": "201.000 – 534.932,94 EUR eligibil",
-   "descriere": "Apelul competitiv „Sprijin pentru familii monoparentale”, din Acțiunea 5.5 a Programului Incluziune și Demnitate Socială, are pentru ITI Țara Făgărașului un buget de 534.932,94 euro, cu proiecte între 201.000 euro și întreaga alocare. Pot aplica, singure sau în parteneriat, autorități și instituții publice locale, furnizori acreditați de servicii sociale, formare și ocupare, centre de evaluare a competențelor și ONG-uri cu experiență; o entitate poate participa la cel mult 5 proiecte. Grupul țintă îl formează părinții singuri cu venit sub salariul minim și copiii lor, cu minimum 37 de părinți, dintre care cel puțin 9% romi. Sunt obligatorii integrarea pe piața muncii și concilierea vieții profesionale cu familia (vouchere înainte și după școală, de weekend, educație timpurie), cu minimum 50% din buget, alături de consiliere psihologică, socială și juridică. Durata maximă este de 36 de luni, până cel târziu la 31 decembrie 2029, cu aviz obligatoriu al asociației ITI. Cofinanțarea este 2% pentru APL, 0% pentru ONG și 5% pentru privați; pragul minim e 70 de puncte. Depunerea în MySMIS2021 se face până la 27 noiembrie 2026, ora 16:00.",
-   "termen": "2026-11-27",
-   "url": "https://mfe.gov.ro/ghiduri_pids/ghidul-solicitantului-sprijin-pentru-familii-monoparentale-iti-tara-fagarasului/"
-  },
-  {
    "id": "prcentru-4-1-mobilitate-urbana",
    "program": "Program Regional",
    "regiune": "Centru",
@@ -319,7 +308,7 @@
    "suma": "500.000 – 4.000.000 EUR nerambursabil (orientativ)",
    "descriere": "Preselecția fișelor de proiect pentru Acțiunea 1.8 PR Sud-Est vizează IMM-urile constituite în baza Legii 31/1990, cu sediu principal sau secundar în regiune și cel puțin un an fiscal de activitate, care dezvoltă sau produc tehnologii critice STEP: digitale și deep-tech, tehnologii curate, biotehnologii. Sunt sprijinite linii pilot, serii zero, instalații „first-of-a-kind” și servicii asociate esențiale tehnologiei, cu maturitate între validarea în mediu relevant și demonstrarea în mediu operațional; componenta de competențe poate fi doar integrată. Nu sunt eligibile cercetarea fundamentală și producția de serie sau de masă. Finanțarea orientativă este de 500.000–4.000.000 euro, prin cumul de ajutor regional, ajutor pentru cercetare-dezvoltare și de minimis; investiția se menține în regiune cel puțin 5 ani, iar implementarea se încheie până la 31.12.2029. Fiecare solicitant trimite o singură fișă la fiseSTEP@adrse.ro, între 2 și 30 noiembrie 2026; fișele sunt analizate pe o grilă, cu sprijin JASPERS, iar cele cu aviz tehnic STEP pot depune în MySMIS în apelul estimat pentru trimestrul I 2027. Alocarea este de 10 milioane euro FEDR.",
    "termen": "2026-11-30",
-   "url": "https://regiosudest.ro/ghiduri/prioritatea-1/apeluri-active/actiunea-1-8-dezvoltarea-intreprinderilor-care-contribuie-la-obiectivele-platformei-step-finantata-in-cadrul-prioritatii-1-a-sprijinirea-investitiilor-care-contribuie-la-obiectivele-platformei-step-14-10-2026"
+   "url": "https://regiosudest.ro/ghiduri/prioritatea-1a/apeluri-active/actiunea-1-8-dezvoltarea-intreprinderilor-care-contribuie-la-obiectivele-platformei-step-finantata-in-cadrul-prioritatii-1-a-sprijinirea-investitiilor-care-contribuie-la-obiectivele-platformei-step-14-10-2026"
   },
   {
    "id": "prnordest-p1-vinnovate-apel3",
@@ -595,6 +584,28 @@
    "descriere": "Funcționarea sistemului de management și control al programului, consolidarea capacității administrative a autorității de management, beneficiarilor și partenerilor, evaluări, studii și strategii, precum și activități de transparență și promovare a programului regional.",
    "termen": "2028-12-31",
    "url": "https://regiosudest.ro/ghiduri/prioritatea-7/apeluri-active/lansarea-apelului-de-proiecte-prse-7-3-2026-sprijin-financiar-in-cadrul-prioritatii-7-asistenta-tehnica"
+  },
+  {
+   "id": "ptj-mobilitate-verde-gorj-hunedoara-mures",
+   "program": "Tranziție Justă",
+   "regiune": "Gorj · Hunedoara · Mureș",
+   "titlu": "Mobilitate verde – transport public nepoluant (Gorj, Hunedoara, Valea Jiului, Mureș)",
+   "beneficiari": "UAT municipii, orașe, comune, județe (condiționat), ADI de transport public și parteneriate",
+   "suma": "min. 500.000 EUR eligibil; max. = alocarea apelului",
+   "descriere": "Sunt finanțate achiziția de vehicule nepoluante pentru transportul public și de stații de încărcare, dezvoltarea și optimizarea sistemelor de transport în comun și, ca activitate conexă, digitalizarea transportului. Proiectele trebuie să completeze rețeaua de transport existentă și pot viza legarea zonelor izolate sau defavorizate.",
+   "termen": "2027-02-20",
+   "url": "https://www.adrmuntenia.ro/apeluri-ptj/static/1781"
+  },
+  {
+   "id": "ptj-mobilitate-verde-dolj-galati",
+   "program": "Tranziție Justă",
+   "regiune": "Dolj · Galați",
+   "titlu": "Mobilitate verde – transport public nepoluant (Dolj și Galați)",
+   "beneficiari": "Doar municipiile Craiova și Galați (beneficiari prestabiliți), singure sau în parteneriat",
+   "suma": "500.000 – 15.000.000 EUR eligibil (Dolj: max. 6.825.000)",
+   "descriere": "Finanțează achiziția de vehicule nepoluante pentru transportul public, construirea sau modernizarea autobazelor și stațiilor de transport și instalarea de stații de reîncărcare. Digitalizarea (e-ticketing, management de trafic, informare) e eligibilă doar dacă o cer noile vehicule sau trasee. Activitățile de bază sunt minimum 85% din bugetul eligibil.",
+   "termen": "2026-12-15",
+   "url": "https://www.adrse.ro/PTJ_2021/PTJ"
   }
  ]
 }
