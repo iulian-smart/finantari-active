@@ -34,8 +34,10 @@
   .search:focus{outline:2px solid var(--sky);border-color:var(--blue)}
 
   .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);-webkit-overflow-scrolling:touch}
-  table{width:100%;border-collapse:collapse;min-width:1040px}
-  thead th{position:sticky;top:0;z-index:1;background:var(--navy);color:#fff;text-align:left;font-size:.74rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:0;white-space:nowrap}
+  table{width:100%;border-collapse:collapse;table-layout:fixed}
+  col.k-prog{width:140px} col.k-term{width:112px} col.k-ben{width:21%} col.k-sum{width:128px} col.k-info{width:148px} col.k-act{width:136px}
+  tbody td{overflow-wrap:anywhere}
+  thead th{position:sticky;top:0;z-index:1;background:var(--navy);color:#fff;text-align:left;font-size:.74rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:0;line-height:1.3;vertical-align:bottom}
   thead th button{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:6px;width:100%;padding:11px 12px;cursor:pointer}
   thead th button:hover{background:var(--navy-2)}
   thead th button:focus-visible{outline:2px solid var(--sky);outline-offset:-2px}
@@ -49,17 +51,20 @@
   .tag{display:inline-block;border-radius:4px;padding:2px 8px;font-size:.7rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase;white-space:nowrap}
   .t-reg{background:#DBEAFE;color:#1E40AF}.t-peo{background:#DCFCE7;color:#166534}.t-pids{background:#FEF3C7;color:#854D0E}
   .t-ptj{background:#D1FAE5;color:#065F46}.t-fm{background:#FFEDD5;color:#9A3412}
-  .c-reg{color:var(--muted);font-size:.82rem;min-width:110px}
+  .c-prog .tag{white-space:normal;line-height:1.35}
+  .c-reg{display:block;margin-top:5px;color:var(--muted);font-size:.8rem;white-space:normal}
   .c-term{white-space:nowrap}
   .c-term strong{display:block;font-weight:700}
   .left-days{display:inline-block;margin-top:3px;border-radius:999px;padding:1px 8px;font-size:.72rem;font-weight:700;color:#fff;background:var(--ok)}
   tr.urgent .left-days{background:var(--urgent)} tr.soon .left-days{background:var(--warn)}
   tr.expired .left-days{background:var(--muted)} tbody tr.expired > td{opacity:.6}
-  .c-title{font-weight:700;min-width:240px;max-width:360px}
-  .c-ben{color:var(--ink);min-width:200px;max-width:300px}
-  .c-sum{min-width:150px;max-width:210px;font-variant-numeric:tabular-nums}
-  .c-act{white-space:nowrap}
+  .c-title{font-weight:700;overflow-wrap:normal}
+  .c-ben{color:var(--ink)}
+  .c-sum{font-variant-numeric:tabular-nums}
   .actions{display:flex;flex-direction:column;gap:6px;align-items:stretch}
+  .actions .btn.btn{white-space:normal;text-align:center}
+  .btn.btn-info{display:flex;width:100%;border:1.5px solid var(--blue);background:var(--blue);color:#fff;white-space:normal;text-align:center;line-height:1.25;padding:8px 10px}
+  .btn.btn-info:hover{background:var(--navy);border-color:var(--navy)}
   .btn{display:inline-flex;justify-content:center;align-items:center;gap:5px;border-radius:7px;padding:6px 10px;font:inherit;font-size:.8rem;font-weight:700;text-decoration:none;white-space:nowrap;cursor:pointer}
   .btn-out{border:1.5px solid var(--line);color:var(--navy);background:#fff}
   .btn-out:hover{border-color:var(--navy)}
@@ -82,6 +87,30 @@
   .note{margin-top:22px;padding:14px 16px;background:var(--panel);border-radius:var(--radius);font-size:.85rem;color:var(--muted)}
   .note a{color:var(--navy);font-weight:700}
   .hint{font-size:.78rem;color:var(--muted);margin:6px 2px 0}
+  @media (max-width:1060px){
+    .table-wrap{border:0;border-radius:0;overflow:visible}
+    table,tbody{display:block}
+    colgroup{display:none}
+    thead{display:none}
+    tbody tr:not(.details){display:grid;grid-template-columns:1fr auto;gap:4px 14px;border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;margin-bottom:10px}
+    tbody tr.details{display:block;margin:-12px 0 10px}
+    tbody tr.details[hidden]{display:none}
+    tbody tr.details td{display:block;border-radius:0 0 var(--radius) var(--radius)}
+    tbody td{display:block;border:0;padding:0}
+    tbody tr:not(.details):hover td{background:none}
+    tbody tr.urgent{box-shadow:inset 4px 0 0 var(--urgent)} tbody tr.soon{box-shadow:inset 4px 0 0 var(--warn)}
+    tbody tr.urgent td:first-child,tbody tr.soon td:first-child{box-shadow:none}
+    .c-prog{grid-column:1} .c-term{grid-column:2;grid-row:1;text-align:right}
+    .c-title,.c-ben,.c-sum,.c-info,.c-act{grid-column:1 / -1;min-width:0;width:auto}
+    .c-ben:before{content:"Beneficiari: ";color:var(--muted);font-weight:700}
+    .c-sum:before{content:"Valoare / proiect: ";color:var(--muted);font-weight:700}
+    .c-info{margin-top:8px}
+    .c-info .btn-info{display:flex;width:100%}
+    .actions{flex-direction:row;flex-wrap:wrap;min-width:0}
+    .actions .btn{flex:1 1 140px}
+    tr.open td{background:none}
+    .empty,.err{border:1px solid var(--line);border-radius:var(--radius)}
+  }
   @media (max-width:640px){ .search{max-width:none;margin-left:0} }
 </style>
 </head>
@@ -108,21 +137,22 @@
 
   <div class="table-wrap">
     <table id="tbl">
+      <colgroup><col class="k-prog"><col class="k-term"><col class="k-title"><col class="k-ben"><col class="k-sum"><col class="k-info"><col class="k-act"></colgroup>
       <thead>
         <tr>
-          <th data-key="program" aria-sort="none"><button type="button">Program <span class="arrow">↕</span></button></th>
-          <th data-key="regiune" aria-sort="none"><button type="button">Regiune <span class="arrow">↕</span></button></th>
+          <th data-key="program" aria-sort="none"><button type="button">Program / regiune <span class="arrow">↕</span></button></th>
           <th data-key="termen" aria-sort="none"><button type="button">Termen depunere <span class="arrow">↕</span></button></th>
           <th data-key="titlu" aria-sort="none"><button type="button">Titlu apel <span class="arrow">↕</span></button></th>
           <th data-key="beneficiari" aria-sort="none"><button type="button">Beneficiari eligibili <span class="arrow">↕</span></button></th>
           <th data-key="suma" aria-sort="none"><button type="button">Valoare / proiect <span class="arrow">↕</span></button></th>
-          <th class="static">Detalii</th>
+          <th class="static">Informații finanțare și înscriere</th>
+          <th class="static">Linkuri</th>
         </tr>
       </thead>
       <tbody id="tbody"><tr><td colspan="7" class="empty">Se încarcă lista…</td></tr></tbody>
     </table>
   </div>
-  <p class="hint">Apasă pe titlul unei coloane pentru a sorta crescător / descrescător și pe „Detalii” pentru o scurtă descriere a apelului. Valorile pe proiect sunt orientative; verifică ghidul solicitantului.</p>
+  <p class="hint">Apasă pe titlul unei coloane pentru a sorta crescător / descrescător, pe „Detalii” pentru o scurtă descriere și pe „Informații și înscriere” pentru pagina apelului, de unde ne poți lăsa datele de contact. Valorile pe proiect sunt orientative; verifică ghidul solicitantului.</p>
 
   <p class="note">
     Lista este verificată zilnic din surse oficiale (ADR-uri, MIPE, Ministerul Energiei), inclusiv prelungirile de termen.
@@ -211,8 +241,8 @@
     rows.forEach(function(r){
       var d=daysLeft(r.termen);
       var tr=el('tr', d!==null&&d<0?'expired':d!==null&&d<=7?'urgent':d!==null&&d<=30?'soon':'');
-      var c1=el('td'); c1.appendChild(el('span','tag '+(TAG[r.program]||'t-reg'),r.program)); tr.appendChild(c1);
-      tr.appendChild(el('td','c-reg',r.regiune||'—'));
+      var c1=el('td','c-prog'); c1.appendChild(el('span','tag '+(TAG[r.program]||'t-reg'),r.program));
+      if(r.regiune) c1.appendChild(el('span','c-reg',r.regiune)); tr.appendChild(c1);
       var c3=el('td','c-term');
       if(r.termen){ c3.appendChild(el('strong',null,fmt(r.termen))); c3.appendChild(el('span','left-days', d<0?'Expirat':d===0?'Astăzi':d===1?'Mâine':d+' zile')); }
       else c3.appendChild(el('span','muted','vezi ghidul'));
@@ -228,6 +258,9 @@
       tr.appendChild(ct);
       tr.appendChild(el('td','c-ben',r.beneficiari||'—'));
       tr.appendChild(el('td','c-sum',r.suma||'—'));
+      var ci=el('td','c-info'), ai=el('a','btn btn-info','Informații și înscriere →');
+      ai.href='apel.html?id='+encodeURIComponent(r.id); if(window.parent!==window){ ai.target='_blank'; ai.rel='noopener'; }
+      ci.appendChild(ai); tr.appendChild(ci);
       var c7=el('td','c-act'), act=el('div','actions');
       var a1=el('a','btn btn-out','Apel oficial ↗'); a1.href=r.url; a1.target='_blank'; a1.rel='noopener';
       var a2=el('a','btn btn-main','Cere fișa'); a2.href=mailto(r); a2.target='_top';
