@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-09T10:23:31+02:00",
+ "actualizat": "2026-12-10T10:23:30+02:00",
  "sursa": "Centrul de Dezvoltare SMART",
  "apeluri": [
   {
@@ -450,7 +450,7 @@
    "beneficiari": "Consilii județene și parteneriate cu alte UAT",
    "suma": "10.000.000 – 65.000.000 EUR valoare eligibilă",
    "descriere": "Sunt finanțate reabilitarea, modernizarea și extinderea drumurilor județene cu legătură directă sau indirectă la rețeaua TEN-T, inclusiv variante ocolitoare, pasaje, poduri, piste pentru biciclete și măsuri de adaptare a infrastructurii la fenomene climatice extreme.",
-   "termen": "2026-12-31",
+   "termen": "2027-12-31",
    "url": "https://2021-2027.adrmuntenia.ro/prsmid3432--dezvoltarea-si-cresterea-unei-mobilitati-nationale-regionale-si-loca/apel/54"
   },
   {
@@ -527,7 +527,7 @@
    "beneficiari": "Operatori de transport marfă rutier și feroviar și operatori navali",
    "suma": "max. 18 mil. EUR/întreprindere, nerambursabil",
    "descriere": "Sunt sprijinite achizițiile de camioane electrice N2 și N3, locomotive electrice sau cu baterii și nave electrice noi, inclusiv prin înlocuirea vehiculelor vechi. Ajutorul poate acoperi diferența de preț față de un echivalent convențional; second-hand și leasingul nu sunt eligibile.",
-   "termen": "2026-12-07",
+   "termen": "2027-03-08",
    "url": "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-3"
   },
   {
@@ -606,6 +606,17 @@
    "descriere": "Finanțează achiziția de vehicule nepoluante pentru transportul public, construirea sau modernizarea autobazelor și stațiilor de transport și instalarea de stații de reîncărcare. Digitalizarea (e-ticketing, management de trafic, informare) e eligibilă doar dacă o cer noile vehicule sau trasee. Activitățile de bază sunt minimum 85% din bugetul eligibil.",
    "termen": "2026-12-15",
    "url": "https://www.adrse.ro/PTJ_2021/PTJ"
+  },
+  {
+   "id": "prsudmuntenia-clustere",
+   "program": "Program Regional",
+   "regiune": "Sud-Muntenia",
+   "titlu": "Intensificarea creșterii sustenabile și creșterea competitivității prin sprijinirea clusterelor (PRSM/1300/PRSM_P1/OP1/RSO1.3/PRSM_A43)",
+   "beneficiari": "Entități de management ale clusterelor (asimilate IMM), singure sau în parteneriat cu operatorul",
+   "suma": "300.000 – 1.300.000 EUR nerambursabil",
+   "descriere": "Finanțează dezvoltarea și modernizarea facilităților comune ale clusterelor de inovare: lucrări la clădiri, echipamente, mobilier, licențe și aplicații IT, plus energie regenerabilă în limita a 15%. Sunt obligatorii activitățile de exploatare (animare, promovare, gestionarea instalațiilor, formări și conferințe); consultanța pentru inovare se acoperă din minimis.",
+   "termen": "2027-08-31",
+   "url": "https://2021-2027.adrmuntenia.ro/prsmid1113d--intensificarea-cresterii-sustenabile-si-cresterea-competitivitatii-/apel/412"
   }
  ]
 }
