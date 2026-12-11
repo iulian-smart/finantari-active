@@ -1,6 +1,6 @@
 /* Identitatea vizuală smart.org.ro pentru finantari.smart.org.ro.
    Se încarcă după stilurile paginii și le suprascrie: fonturile (Open Sans pentru text și titluri, Montserrat pentru subtitluri și cifre)
-   și culorile site-ului (bleumarin #0c1239, albastru #00baff, verde #36b04a, text #222 / gri).
+   și culorile site-ului (bleumarin #0c1239, albastru #00baff, verde #36b04a, titluri #222, text gri #7a7a7a).
    Albastrul și verdele site-ului sunt închise puțin acolo unde au text alb pe ele, ca să rămână lizibile. */
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Montserrat:wght@600;700&display=swap');
 
@@ -19,30 +19,35 @@
   --smart-blue:#00baff;
   --smart-green:#36b04a;
 }
-body{font-family:"Open Sans",Arial,sans-serif !important;color:var(--ink)}
+body{font-family:"Open Sans",Arial,sans-serif !important;color:#7a7a7a;font-size:16px;line-height:1.6}
+/* textul ca pe site: Open Sans 16px, gri #7a7a7a, rânduri aerisite; titlurile și valorile importante rămân #222 */
+p,li,.desc,.txt,.sub,.c-ben,.c-reg{color:#7a7a7a}
+.c-title,.c-term strong,.fact .v,.fact .v strong,p.bold,td{color:#222}
+p.txt,p.desc,ul.list li,.desc{font-size:16px;line-height:1.6}
 h1{font-family:"Open Sans",Arial,sans-serif !important;font-weight:600 !important;color:#222 !important;letter-spacing:-.01em}
-h2{font-family:"Open Sans",Arial,sans-serif !important;font-weight:600 !important;color:#222 !important;border-bottom-color:var(--smart-blue) !important}
+h2{font-family:"Open Sans",Arial,sans-serif !important;font-weight:600 !important;color:#222 !important;border-bottom-color:var(--line) !important}
+main h2{text-transform:none !important;letter-spacing:0 !important;font-size:1.35rem !important}
 h3,h4{font-family:Montserrat,Arial,sans-serif}
 a{color:var(--blue)}
 a:hover{color:var(--smart-blue)}
 
 /* listă */
-.stat{background:var(--sky-2);border-left:4px solid var(--smart-blue)}
+.stat{background:var(--sky-2)}
 .stat b{font-family:Montserrat,Arial,sans-serif !important;font-weight:700 !important;color:var(--navy) !important}
 .chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy)}
 .chip:hover{border-color:var(--smart-blue)}
 .search:focus{outline-color:var(--sky);border-color:var(--smart-blue)}
 thead th{font-family:Montserrat,Arial,sans-serif}
 .btn{border-radius:5px}
-.btn.btn-info{background:var(--smart-green);border-color:var(--smart-green);color:#fff}
-.btn.btn-info:hover{background:#2c9a3e;border-color:#2c9a3e;color:#fff}
+.btn.btn-info{background:var(--smart-blue);border-color:var(--smart-blue);color:#fff}
+.btn.btn-info:hover{background:var(--navy);border-color:var(--navy);color:#fff}
 .btn-main{background:var(--navy);border-color:var(--navy)}
 .note a{color:var(--blue)}
 
 /* pagina apelului */
-.fact{background:var(--sky-2);border-left:4px solid var(--smart-blue)}
+.fact{background:var(--sky-2)}
 .fact .k{color:var(--navy)}
-.progbox{border-left-color:var(--smart-blue) !important}
+.progbox{border-left:0 !important;border-radius:5px !important}
 .pb-prog{color:var(--navy) !important}
 aside.formbox{border-color:var(--line) !important;border-top:4px solid var(--smart-green) !important;border-radius:5px !important}
 .fb-head{background:var(--navy) !important}
