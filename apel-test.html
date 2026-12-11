@@ -162,9 +162,15 @@
         var names=[]; try{ names=(form.getFields()||[]).map(function(x){return x.name;}); }catch(_){}
         var target=B24_APEL_FIELD&&names.indexOf(B24_APEL_FIELD)>=0? B24_APEL_FIELD : names.indexOf(B24_DETALII)>=0? B24_DETALII : '';
         if(!target){ if(++tries<40) setTimeout(fill,250); return; }
-        var v={}; v[target]= target===B24_APEL_FIELD? apel+' – '+link : 'Apel de finanțare: '+apel+'\n'+link+'\n\n';
+        var v={}; v[target]= apel+' – '+link;
         try{ form.setValues(v); }catch(_){}
       })();
+      // „Detalii suplimentare” e folosit doar pentru apel: îl ascundem vizitatorului (valoarea se trimite în continuare).
+      if(!B24_APEL_FIELD){
+        var hide=function(){ holder.querySelectorAll('.b24-form-field').forEach(function(fd){
+          var lb=fd.querySelector('.b24-form-control-label'); if(lb && /Detalii suplimentare/i.test(lb.textContent)) fd.style.display='none'; }); };
+        hide(); new MutationObserver(hide).observe(holder,{childList:true,subtree:true});
+      }
       if(wait.parentNode) wait.remove();
     });
 
