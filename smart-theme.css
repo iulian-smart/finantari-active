@@ -5,7 +5,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Montserrat:wght@600;700&display=swap');
 
 :root{
-  --navy:#0c1239;      /* bleumarin din footerul site-ului */
+  --navy:#0d1238;      /* bleumarinul SMART: butoane închise, cap de tabel, capul formularului */
   --navy-2:#1d2a6e;
   --blue:#0087c7;      /* albastrul site-ului (#00baff), închis pentru butoane cu text alb */
   --sky:#99dcff;
@@ -54,3 +54,5 @@ aside.formbox{border-color:var(--line) !important;border-top:4px solid var(--sma
 .fb-head h3{font-family:Montserrat,Arial,sans-serif !important;font-weight:600 !important}
 .back{color:var(--blue) !important}
 .fb-head p,.fb-head h3{color:#fff !important}
+thead th{background:var(--navy) !important}
+thead th button:hover{background:var(--navy-2) !important}
