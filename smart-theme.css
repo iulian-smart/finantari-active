@@ -56,3 +56,7 @@ aside.formbox{border:1px solid var(--line) !important;border-radius:5px !importa
 .fb-head p,.fb-head h3{color:#fff !important}
 thead th{background:var(--navy) !important}
 thead th button:hover{background:var(--navy-2) !important}
+/* butoanele închise la culoare: #3f4463 (capul de tabel și capul formularului rămân #0d1238) */
+.btn-main,.chip[aria-pressed="true"]{background:#3f4463 !important;border-color:#3f4463 !important;color:#fff !important}
+.btn-main:hover{background:#0d1238 !important;border-color:#0d1238 !important}
+.btn-more[aria-expanded="true"]{background:#3f4463 !important;border-color:#3f4463 !important}
