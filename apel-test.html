@@ -149,10 +149,22 @@
     var holder=el('div','b24-holder'); box.appendChild(holder);
     var wait=el('p','small b24-wait','Se încarcă formularul…'); holder.appendChild(wait);
 
-    var apel=r.titlu+' ('+r.program+(r.regiune?', '+r.regiune:'')+')', link=location.href.split('#')[0];
+    var apel=r.titlu+' ('+r.program+(r.regiune?', '+r.regiune:'')+')',
+        link=location.origin+location.pathname.replace(/apel-test\.html$/,'apel.html')+'?id='+encodeURIComponent(r.id);
+    // Unde scriem apelul în formular: un câmp ascuns dedicat (dacă se adaugă în Bitrix24, pune-i numele în B24_APEL_FIELD),
+    // altfel îl precompletăm în „Detalii suplimentare”, unde vizitatorul poate adăuga text sub el.
+    var B24_APEL_FIELD='', B24_DETALII='DYNAMIC_1042_UF_CRM_10_1790782899';
     window.addEventListener('b24:form:init',function(e){
       var form=e.detail&&e.detail.object; if(!form||String(form.identification&&form.identification.id)!==String(B24_FORM_ID)) return;
       try{ form.setProperty('apel',apel); form.setProperty('apel_id',r.id); form.setProperty('apel_program',r.program); form.setProperty('apel_link',link); }catch(_){}
+      var tries=0;
+      (function fill(){
+        var names=[]; try{ names=(form.getFields()||[]).map(function(x){return x.name;}); }catch(_){}
+        var target=B24_APEL_FIELD&&names.indexOf(B24_APEL_FIELD)>=0? B24_APEL_FIELD : names.indexOf(B24_DETALII)>=0? B24_DETALII : '';
+        if(!target){ if(++tries<40) setTimeout(fill,250); return; }
+        var v={}; v[target]= target===B24_APEL_FIELD? apel+' – '+link : 'Apel de finanțare: '+apel+'\n'+link+'\n\n';
+        try{ form.setValues(v); }catch(_){}
+      })();
       if(wait.parentNode) wait.remove();
     });
 
