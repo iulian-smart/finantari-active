@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-11T10:23:32+02:00",
+ "actualizat": "2026-12-11T16:11:38+02:00",
  "sursa": "Centrul de Dezvoltare SMART",
  "apeluri": [
   {
@@ -7562,6 +7562,39 @@
      }
     ]
    }
+  },
+  {
+   "id": "leader-dr36-gal",
+   "program": "Dezvoltare rurală",
+   "regiune": "Local – teritoriile GAL",
+   "titlu": "LEADER (DR-36) – Apeluri de selecție lansate de Grupurile de Acțiune Locală: start-up și dezvoltare activități neagricole, ferme mici, infrastructură și servicii locale",
+   "beneficiari": "Microîntreprinderi și întreprinderi mici din rural, fermieri, comune, ONG-uri – conform strategiei fiecărui GAL",
+   "suma": "Până la 200.000 EUR/proiect; termene și alocări stabilite de fiecare GAL",
+   "descriere": "Fiecare GAL lansează apeluri conform propriei Strategii de Dezvoltare Locală (DR-36 LEADER, PS PAC 2023-2027): investiții în activități neagricole, economie circulară și infrastructură socială, de sănătate sau locală, proiecte de servicii (instruiri, evenimente), proiecte mixte și start-up-uri neagricole (sumă forfetară de maximum 70.000 EUR). Proiectele sunt selectate de GAL și contractate de AFIR.",
+   "termen": null,
+   "url": "https://gal.afir.ro/"
+  },
+  {
+   "id": "apia-zootehnie-ajutor-stat-2027",
+   "program": "Dezvoltare rurală",
+   "regiune": "Național",
+   "titlu": "APIA – Ajutor de stat în sectorul creșterii animalelor pentru anul 2027 (OUG nr. 61/2023) – cereri inițiale",
+   "beneficiari": "Crescători de animale, cu cererea avizată în prealabil de Agenția Națională pentru Zootehnie (ANZ)",
+   "suma": "Între 30 și 140 lei/cap, în funcție de specie și activitate",
+   "descriere": "Ajutor de stat pentru anul 2027 acordat pentru întocmirea și menținerea registrelor genealogice ale raselor și pentru serviciile de determinare a calității genetice a animalelor (controlul performanțelor de producție la lapte, carne, lână și pielicele). Cererile inițiale se depun la centrul județean APIA în a cărui rază se află sediul solicitantului.",
+   "termen": "2026-12-15",
+   "url": "https://apia.org.ro/comunicat-de-presa/termen-limita-15-decembrie-pentru-cererile-initiale-de-ajutor-de-stat-in-sectorul-cresterii-animalelor/"
+  },
+  {
+   "id": "apia-hg1003-ingrasaminte",
+   "program": "Dezvoltare rurală",
+   "regiune": "Național",
+   "titlu": "APIA – Compensarea creșterii prețurilor la îngrășăminte – HG nr. 1003/2026 (59,96 mil. EUR)",
+   "beneficiari": "Fermieri cu cerere unică de plată APIA 2026 și suprafețe eligibile la intervenția PD-01",
+   "suma": "Între 77,50 și 527,50 lei/ha, în funcție de cultură",
+   "descriere": "Ajutorul compensează creșterea prețurilor la îngrășămintele cumpărate între 28 februarie și 5 decembrie 2026, pentru grâu, porumb, floarea-soarelui, rapiță, sfeclă de zahăr, cartofi și legume în câmp, solarii sau sere. Cererea, însoțită de facturi sau bonuri fiscale, se depune la APIA în 15 zile lucrătoare; sprijinul nu poate depăși valoarea achizițiilor.",
+   "termen": "2026-12-31",
+   "url": "https://agrointel.ro/364827/subventia-apia-pentru-ingrasaminte-in-monitorul-oficial-conditii-acte-obligatorii-plata-pe-hectar"
   }
  ]
 }

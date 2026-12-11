@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Finanțări active în România | SMART</title>
-<meta name="description" content="Apeluri de finanțare deschise în România: Programul Regional, PEO, PIDS, Fondul de Modernizare și Tranziție Justă, cu termene, beneficiari eligibili, valori pe proiect și linkuri oficiale. Actualizat zilnic de Centrul de Dezvoltare SMART.">
+<meta name="description" content="Apeluri de finanțare deschise în România: Programul Regional, PEO, PIDS, Fondul de Modernizare, Tranziție Justă și dezvoltare rurală (AFIR, APIA, LEADER), cu termene, beneficiari eligibili, valori pe proiect și linkuri oficiale. Actualizat zilnic de Centrul de Dezvoltare SMART.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Questrial&display=swap" rel="stylesheet">
@@ -50,7 +50,7 @@
   tbody tr.soon td:first-child{box-shadow:inset 4px 0 0 var(--warn)}
   .tag{display:inline-block;border-radius:4px;padding:2px 8px;font-size:.7rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase;white-space:nowrap}
   .t-reg{background:#DBEAFE;color:#1E40AF}.t-peo{background:#DCFCE7;color:#166534}.t-pids{background:#FEF3C7;color:#854D0E}
-  .t-ptj{background:#D1FAE5;color:#065F46}.t-fm{background:#FFEDD5;color:#9A3412}
+  .t-ptj{background:#D1FAE5;color:#065F46}.t-fm{background:#FFEDD5;color:#9A3412}.t-rur{background:#ECFCCB;color:#3F6212}
   .c-prog .tag{white-space:normal;line-height:1.35}
   .c-reg{display:block;margin-top:5px;color:var(--muted);font-size:.8rem;white-space:normal}
   .c-term{white-space:nowrap}
@@ -120,7 +120,7 @@
   <header class="top">
     <div>
       <h1>Finanțări active în România</h1>
-      <p class="sub">Programul Regional · PEO · PIDS · Fondul de Modernizare · Tranziție Justă</p>
+      <p class="sub">Programul Regional · PEO · PIDS · Fondul de Modernizare · Tranziție Justă · Dezvoltare rurală</p>
     </div>
     <div class="updated" id="updated">Se încarcă…</div>
   </header>
@@ -165,8 +165,8 @@
 <script>
 (function(){
   var CONTACT = 'office@smart.org.ro';
-  var PROGRAMS = ['Program Regional','Fondul de Modernizare','PEO','PIDS','Tranziție Justă'];
-  var TAG = {'Program Regional':'t-reg','PEO':'t-peo','PIDS':'t-pids','Tranziție Justă':'t-ptj','Fondul de Modernizare':'t-fm'};
+  var PROGRAMS = ['Program Regional','Fondul de Modernizare','PEO','PIDS','Tranziție Justă','Dezvoltare rurală'];
+  var TAG = {'Program Regional':'t-reg','PEO':'t-peo','PIDS':'t-pids','Tranziție Justă':'t-ptj','Fondul de Modernizare':'t-fm','Dezvoltare rurală':'t-rur'};
   var state = {rows:[], prog:'Toate', q:'', sortKey:null, sortDir:1, open:{}};
 
   function el(tag, cls, text){var e=document.createElement(tag); if(cls)e.className=cls; if(text!=null)e.textContent=text; return e;}
