@@ -53,3 +53,4 @@ aside.formbox{border-color:var(--line) !important;border-top:4px solid var(--sma
 .fb-head{background:var(--navy) !important}
 .fb-head h3{font-family:Montserrat,Arial,sans-serif !important;font-weight:600 !important}
 .back{color:var(--blue) !important}
+.fb-head p,.fb-head h3{color:#fff !important}
