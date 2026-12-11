@@ -82,6 +82,11 @@
   .done textarea{width:100%;height:150px;border:1px solid var(--line);border-radius:8px;padding:8px;font:inherit;font-size:.8rem;color:var(--ink);resize:vertical}
   .done .row{display:flex;gap:8px;flex-wrap:wrap}
   .done .btn{font-size:.82rem;padding:7px 11px}
+  .b24-apel{margin:0;padding:12px 18px 0;font-size:.86rem}
+  .b24-apel .k{display:block;font-size:.7rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--navy-2);margin-bottom:2px}
+  .b24-holder{padding:6px 10px 12px;min-height:120px}
+  .b24-wait{padding:8px 8px 0}
+  .b24-nota{padding:0 18px 16px;margin:0}
   .state{padding:40px 16px;text-align:center;color:var(--muted)}
   @media (max-width:900px){ .layout{grid-template-columns:1fr} aside.formbox{position:static} }
 </style>
@@ -130,68 +135,61 @@
     var s=el('span'); s.innerHTML=html; l.appendChild(i); l.appendChild(s); return l;
   }
 
+  // Formular CRM Bitrix24 (formularul general nr. 14), încorporat „în pagină”.
+  // Apelul se trimite ca proprietăți ale formularului; Bitrix24 salvează și adresa paginii (?id=...).
+  var B24_FORM_ID=14, B24_FORM='inline/14/68oc86',
+      B24_SIGN='v1:14:site.52bbb7cf188841b249df44434b1aacd5258d03f5537d5ff524751019792b7f9e',
+      B24_LOADER='https://cdn.bitrix24.com/b38423265/crm/form/loader_14.js';
   function buildForm(r){
     var box=el('aside','formbox'); box.setAttribute('aria-labelledby','fb-title');
     var h=el('div','fb-head'); var t=el('h3',null,'Înscrie-te pentru această finanțare'); t.id='fb-title'; h.appendChild(t);
     h.appendChild(el('p',null,'Lasă-ne datele de contact, iar un consultant SMART te sună pentru a verifica eligibilitatea și pașii următori.'));
     box.appendChild(h);
-    var f=document.createElement('form'); f.noValidate=true;
-    f.appendChild(field('nume','Nume și prenume','text','name','Completează numele și prenumele.'));
-    f.appendChild(field('firma','Nume firmă / instituție','text','organization','Completează numele firmei sau al instituției.'));
-    f.appendChild(field('cui','CUI','text','off','Introdu un CUI valid (ex. RO12345678 sau 12345678).','ex. 12345678'));
-    f.appendChild(field('email','Email','email','email','Introdu o adresă de email validă.'));
-    f.appendChild(field('telefon','Număr de telefon','tel','tel','Introdu un număr de telefon valid.','ex. 07xx xxx xxx'));
-    var c1=check('acord-date','Sunt de acord ca <strong>Centrul de Dezvoltare SMART</strong> să prelucreze datele de mai sus pentru a mă contacta în legătură cu această finanțare. Am citit <a href="confidentialitate.html" target="_blank" rel="noopener">Nota de informare privind prelucrarea datelor</a>. <span class="req" style="color:var(--urgent)">*</span>',true);
-    var c2=check('acord-info','Sunt de acord să primesc pe email informări despre alte apeluri de finanțare (opțional; mă pot dezabona oricând).',false);
-    f.appendChild(c1); f.appendChild(c2);
-    var b=el('button','btn btn-main submit','Trimite înscrierea'); b.type='submit'; f.appendChild(b);
-    f.appendChild(el('p','small','Câmpurile marcate cu * sunt obligatorii. La trimitere se deschide aplicația ta de email cu mesajul completat către '+CONTACT+'; apasă „Trimite” în aplicație.'));
-    box.appendChild(f);
+    var ap=el('p','b24-apel'); ap.appendChild(el('span','k','Apel selectat')); ap.appendChild(document.createTextNode(r.titlu)); box.appendChild(ap);
+    var holder=el('div','b24-holder'); box.appendChild(holder);
+    var nota=el('p','small b24-nota'); nota.appendChild(document.createTextNode('Datele intră în sistemul CRM al Centrului de Dezvoltare SMART. Detalii în '));
+    var na=el('a',null,'Nota de informare privind prelucrarea datelor'); na.href='confidentialitate.html'; na.target='_blank'; na.rel='noopener'; nota.appendChild(na); nota.appendChild(document.createTextNode('.'));
+    box.appendChild(nota);
+    var wait=el('p','small b24-wait','Se încarcă formularul…'); holder.appendChild(wait);
 
-    var done=el('div','done'); done.setAttribute('role','status');
-    box.appendChild(done);
-
-    f.addEventListener('submit',function(e){
-      e.preventDefault();
-      var ok=true, first=null;
-      var rules={nume:function(v){return v.trim().length>=3;},firma:function(v){return v.trim().length>=2;},cui:validCUI,email:validEmail,telefon:validPhone};
-      Object.keys(rules).forEach(function(k){
-        var i=f.elements[k], good=rules[k](i.value);
-        i.setAttribute('aria-invalid',String(!good)); i.parentNode.classList.toggle('bad',!good);
-        if(!good){ok=false; first=first||i;}
-      });
-      var a=f.elements['acord-date']; c1.classList.toggle('bad',!a.checked); if(!a.checked){ok=false; first=first||a;}
-      if(!ok){first.focus(); return;}
-      var v=function(k){return f.elements[k].value.trim();};
-      var lines=[
-        'Bună ziua,','',
-        'Doresc informații și consultanță pentru apelul de finanțare:',
-        r.titlu+' ('+r.program+(r.regiune?', '+r.regiune:'')+')',
-        location.href.split('#')[0],'',
-        'Nume și prenume: '+v('nume'),
-        'Firmă / instituție: '+v('firma'),
-        'CUI: '+v('cui').toUpperCase(),
-        'Email: '+v('email'),
-        'Telefon: '+v('telefon'),'',
-        'Acord prelucrare date pentru a fi contactat(ă) în legătură cu această finanțare: DA',
-        'Acord informări despre alte apeluri de finanțare: '+(f.elements['acord-info'].checked?'DA':'NU'),'',
-        'Mulțumesc!'
-      ];
-      var subj='Înscriere finanțare: '+r.titlu;
-      var body=lines.join('\n');
-      var href='mailto:'+CONTACT+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
-      done.textContent='';
-      done.appendChild(el('h4',null,'Mesajul a fost pregătit'));
-      done.appendChild(el('p',null,'S-a deschis aplicația de email cu înscrierea completată către '+CONTACT+'. Verifică mesajul și apasă „Trimite”. Dacă nu s-a deschis nimic, copiază textul de mai jos și trimite-l la '+CONTACT+'.'));
-      var ta=document.createElement('textarea'); ta.readOnly=true; ta.value='Subiect: '+subj+'\n\n'+body; done.appendChild(ta);
-      var row=el('div','row');
-      var cp=el('button','btn btn-out','Copiază textul'); cp.type='button';
-      cp.addEventListener('click',function(){ ta.select(); try{ navigator.clipboard.writeText(ta.value).then(function(){cp.textContent='Copiat ✓';},function(){document.execCommand('copy'); cp.textContent='Copiat ✓';}); }catch(_){ document.execCommand('copy'); cp.textContent='Copiat ✓'; } });
-      var again=el('a','btn btn-main','Deschide din nou emailul'); again.href=href; again.target='_top';
-      row.appendChild(cp); row.appendChild(again); done.appendChild(row);
-      done.classList.add('show');
-      try{ (inFrame?window.top:window).location.href=href; }catch(_){ window.location.href=href; }
+    var apel=r.titlu+' ('+r.program+(r.regiune?', '+r.regiune:'')+')',
+        link=location.origin+location.pathname+'?id='+encodeURIComponent(r.id);
+    // Unde scriem apelul în formular: un câmp ascuns dedicat (dacă se adaugă în Bitrix24, pune-i numele în B24_APEL_FIELD),
+    // altfel îl precompletăm în „Detalii suplimentare”, unde vizitatorul poate adăuga text sub el.
+    var B24_APEL_FIELD='', B24_DETALII='DYNAMIC_1042_UF_CRM_10_1790782899';
+    window.addEventListener('b24:form:init',function(e){
+      var form=e.detail&&e.detail.object; if(!form||String(form.identification&&form.identification.id)!==String(B24_FORM_ID)) return;
+      try{ form.setProperty('apel',apel); form.setProperty('apel_id',r.id); form.setProperty('apel_program',r.program); form.setProperty('apel_link',link); }catch(_){}
+      var tries=0;
+      (function fill(){
+        var names=[]; try{ names=(form.getFields()||[]).map(function(x){return x.name;}); }catch(_){}
+        var target=B24_APEL_FIELD&&names.indexOf(B24_APEL_FIELD)>=0? B24_APEL_FIELD : names.indexOf(B24_DETALII)>=0? B24_DETALII : '';
+        if(!target){ if(++tries<40) setTimeout(fill,250); return; }
+        var v={}; v[target]= apel+' – '+link;
+        try{ form.setValues(v); }catch(_){}
+      })();
+      // „Detalii suplimentare” e folosit doar pentru apel: îl ascundem vizitatorului (valoarea se trimite în continuare).
+      if(!B24_APEL_FIELD){
+        var hide=function(){ holder.querySelectorAll('.b24-form-field').forEach(function(fd){
+          var lb=fd.querySelector('.b24-form-control-label'); if(lb && /Detalii suplimentare/i.test(lb.textContent)) fd.style.display='none'; }); };
+        hide(); new MutationObserver(hide).observe(holder,{childList:true,subtree:true});
+      }
+      if(wait.parentNode) wait.remove();
     });
+
+    var s=document.createElement('script');
+    s.setAttribute('data-b24-form',B24_FORM); s.setAttribute('data-b24-form-telemetry-sign',B24_SIGN); s.setAttribute('data-skip-moving','true');
+    s.text="(function(w,d,u){var s=d.createElement('script');s.async=true;s.src=u+'?'+(Date.now()/180000|0);var h=d.getElementsByTagName('script')[0];h.parentNode.insertBefore(s,h);})(window,document,'"+B24_LOADER+"');";
+    holder.appendChild(s);
+
+    // Dacă formularul nu se încarcă (blocat de extensii sau rețea), oferim varianta pe email.
+    setTimeout(function(){
+      if(!wait.parentNode) return;
+      wait.textContent='';
+      wait.appendChild(document.createTextNode('Formularul nu s-a putut încărca. Scrie-ne la '));
+      var m=el('a',null,CONTACT); m.href='mailto:'+CONTACT+'?subject='+encodeURIComponent('Înscriere finanțare: '+r.titlu)+'&body='+encodeURIComponent('Doresc informații pentru apelul: '+apel+'\n'+link+'\n\nNume:\nFirmă / CUI:\nTelefon:\n'); m.target='_top';
+      wait.appendChild(m); wait.appendChild(document.createTextNode(' cu numele apelului, firma, CUI-ul și un telefon.'));
+    },12000);
     return box;
   }
 
