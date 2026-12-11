@@ -138,7 +138,7 @@
 
   <div class="table-wrap">
     <table id="tbl">
-      <colgroup><col class="k-prog"><col class="k-term"><col class="k-title"><col class="k-ben"><col class="k-sum"><col class="k-info"><col class="k-act"></colgroup>
+      <colgroup><col class="k-prog"><col class="k-term"><col class="k-title"><col class="k-ben"><col class="k-sum"><col class="k-info"></colgroup>
       <thead>
         <tr>
           <th data-key="program" aria-sort="none"><button type="button">Program / regiune <span class="arrow">↕</span></button></th>
@@ -147,10 +147,9 @@
           <th data-key="beneficiari" aria-sort="none"><button type="button">Beneficiari eligibili <span class="arrow">↕</span></button></th>
           <th data-key="suma" aria-sort="none"><button type="button">Valoare / proiect <span class="arrow">↕</span></button></th>
           <th class="static">Informații finanțare și înscriere</th>
-          <th class="static">Linkuri</th>
         </tr>
       </thead>
-      <tbody id="tbody"><tr><td colspan="7" class="empty">Se încarcă lista…</td></tr></tbody>
+      <tbody id="tbody"><tr><td colspan="6" class="empty">Se încarcă lista…</td></tr></tbody>
     </table>
   </div>
   <p class="hint">Apasă pe titlul unei coloane pentru a sorta crescător / descrescător, pe „Detalii” pentru o scurtă descriere și pe „Informații și înscriere” pentru pagina apelului, de unde ne poți lăsa datele de contact. Valorile pe proiect sunt orientative; verifică ghidul solicitantului.</p>
@@ -238,7 +237,7 @@
       return (state.prog==='Toate'||r.program===state.prog) &&
         (!q || norm([r.titlu,r.regiune,r.program,r.beneficiari,r.suma,r.descriere].join(' ')).indexOf(q)>=0);
     }).sort(function(a,b){ var ea=active(a)?0:1, eb=active(b)?0:1; if(ea!==eb) return ea-eb; return (state.sortKey ? cmp(state.sortKey) : byDefault)(a,b); });
-    if(!rows.length){ var tr=el('tr'), td=el('td','empty','Niciun apel deschis pentru selecția curentă.'); td.colSpan=7; tr.appendChild(td); tb.appendChild(tr); return; }
+    if(!rows.length){ var tr=el('tr'), td=el('td','empty','Niciun apel deschis pentru selecția curentă.'); td.colSpan=6; tr.appendChild(td); tb.appendChild(tr); return; }
     rows.forEach(function(r){
       var d=daysLeft(r.termen);
       var tr=el('tr', d!==null&&d<0?'expired':d!==null&&d<=7?'urgent':d!==null&&d<=30?'soon':'');
@@ -262,13 +261,9 @@
       var ci=el('td','c-info'), ai=el('a','btn btn-info','Informații și înscriere →');
       ai.href='apel.html?id='+encodeURIComponent(r.id); if(window.parent!==window){ ai.target='_blank'; ai.rel='noopener'; }
       ci.appendChild(ai); tr.appendChild(ci);
-      var c7=el('td','c-act'), act=el('div','actions');
-      var a1=el('a','btn btn-out','Apel oficial ↗'); a1.href=r.url; a1.target='_blank'; a1.rel='noopener';
-      var a2=el('a','btn btn-main','Cere fișa'); a2.href=mailto(r); a2.target='_top';
-      act.appendChild(a1); act.appendChild(a2); c7.appendChild(act); tr.appendChild(c7);
       tb.appendChild(tr);
       if(more){
-        var dr=el('tr','details'); var dtd=el('td'); dtd.colSpan=7;
+        var dr=el('tr','details'); var dtd=el('td'); dtd.colSpan=6;
         var box=el('div','box'), txt=el('div');
         txt.appendChild(el('p','lbl','Ce se poate finanța'));
         txt.appendChild(el('p','desc',r.descriere));
@@ -310,7 +305,7 @@
     .catch(function(){
       document.getElementById('updated').textContent='';
       var tb=document.getElementById('tbody'); tb.textContent='';
-      var tr=el('tr'), td=el('td','err','Lista nu a putut fi încărcată acum. Reîncercați peste câteva minute.'); td.colSpan=7; tr.appendChild(td); tb.appendChild(tr);
+      var tr=el('tr'), td=el('td','err','Lista nu a putut fi încărcată acum. Reîncercați peste câteva minute.'); td.colSpan=6; tr.appendChild(td); tb.appendChild(tr);
     });
 
   // Ajustează automat înălțimea când pagina e afișată într-un iframe pe smart.org.ro
