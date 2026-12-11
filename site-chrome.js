@@ -4,7 +4,7 @@
 (function(){
   if(window.parent!==window) return;
   var SITE='https://www.smart.org.ro';
-  var LOGO=SITE+'/wp-content/uploads/smart-logo-simple.svg';
+  var LOGO='smart-logo.svg'; // copie locală a siglei de pe smart.org.ro
   var MENU=[
     ['Acasă',SITE+'/',[['Asociația','/asociatia/'],['Echipa','/echipa/'],['Parteneri','/parteneri/'],['SMART 500','/smart-500-2/'],['Media','/media/']]],
     ['Servicii',null,[['Consultanță fonduri europene','/consultanta-fonduri-europene/'],['Consiliere juridică finanțări','/consiliere-juridica-finantari/'],['Securitate cibernetică','/securitate-cibernetica/'],['Amprenta de carbon','/amprenta-de-carbon/']]],
