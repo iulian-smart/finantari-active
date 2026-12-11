@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Finanțări active în România | SMART</title>
-<meta name="description" content="Apeluri de finanțare deschise în România: Programul Regional, PEO, PIDS, Fondul de Modernizare, Tranziție Justă și dezvoltare rurală (AFIR, APIA, LEADER), cu termene, beneficiari eligibili, valori pe proiect și linkuri oficiale. Actualizat zilnic de Centrul de Dezvoltare SMART.">
+<meta name="description" content="Apeluri de finanțare deschise în România: Programul Regional, PEO, PIDS, Fondul de Modernizare, Tranziție Justă și dezvoltare rurală (AFIR, APIA, LEADER), cu termene, beneficiari eligibili, și valori pe proiect. Actualizat zilnic de Centrul de Dezvoltare SMART.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Questrial&display=swap" rel="stylesheet">
@@ -152,7 +152,7 @@
       <tbody id="tbody"><tr><td colspan="6" class="empty">Se încarcă lista…</td></tr></tbody>
     </table>
   </div>
-  <p class="hint">Apasă pe titlul unei coloane pentru a sorta crescător / descrescător, pe „Detalii” pentru o scurtă descriere și pe „Informații și înscriere” pentru pagina apelului, de unde ne poți lăsa datele de contact. Valorile pe proiect sunt orientative; verifică ghidul solicitantului.</p>
+  <p class="hint">Apasă pe titlul unei coloane pentru a sorta crescător / descrescător, pe „Ce se poate finanța” pentru o scurtă descriere și pe „Informații și înscriere” pentru pagina apelului, de unde ne poți lăsa datele de contact. Valorile pe proiect sunt orientative; verifică ghidul solicitantului.</p>
 
   <p class="note">
     Lista este verificată zilnic din surse oficiale (ADR-uri, MIPE, Ministerul Energiei), inclusiv prelungirile de termen.
@@ -252,7 +252,7 @@
       if(r.descriere){
         more=el('button','btn btn-more'); more.type='button';
         more.setAttribute('aria-expanded', String(!!state.open[r.id]));
-        more.appendChild(el('span','chev','▾')); var moreLbl=el('span',null,'Detalii'); more.appendChild(moreLbl);
+        more.appendChild(el('span','chev','▾')); var moreLbl=el('span',null,'Ce se poate finanța'); more.appendChild(moreLbl);
         ct.appendChild(more);
       }
       tr.appendChild(ct);
@@ -270,7 +270,7 @@
         box.appendChild(txt);
         dtd.appendChild(box); dr.appendChild(dtd);
         var id='det-'+r.id; dr.id=id; more.setAttribute('aria-controls',id);
-        var setOpen=function(o){ state.open[r.id]=o; dr.hidden=!o; tr.classList.toggle('open',o); more.setAttribute('aria-expanded',String(o)); moreLbl.textContent=o?'Ascunde detaliile':'Detalii'; };
+        var setOpen=function(o){ state.open[r.id]=o; dr.hidden=!o; tr.classList.toggle('open',o); more.setAttribute('aria-expanded',String(o)); moreLbl.textContent=o?'Ascunde detaliile':'Ce se poate finanța'; };
         setOpen(!!state.open[r.id]);
         more.addEventListener('click',function(){ setOpen(!state.open[r.id]); });
         tb.appendChild(dr);

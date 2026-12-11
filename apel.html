@@ -234,9 +234,6 @@
      'Îți trimitem fișa de sinteză a apelului și grila de evaluare, pregătite de consultanții SMART.',
      'Stabilim împreună investiția, bugetul și documentele necesare până la termenul de depunere.'].forEach(function(t){ol.appendChild(el('li',null,t));});
     main.appendChild(ol);
-    var btns=el('div','btns');
-    var a=el('a','btn btn-out','Ghidul și pagina oficială a apelului ↗'); a.href=r.url; a.target='_blank'; a.rel='noopener'; btns.appendChild(a);
-    main.appendChild(btns);
     main.appendChild(el('p','disclaimer','Informațiile sunt un rezumat orientativ, actualizat zilnic din sursele oficiale. Condițiile complete și eventualele modificări se regăsesc în ghidul solicitantului și pe pagina oficială a apelului.'));
     lay.appendChild(main);
     lay.appendChild(buildForm(r));
