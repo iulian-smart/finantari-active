@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-11T16:11:38+02:00",
+ "actualizat": "2026-12-12T10:24:08+02:00",
  "sursa": "Centrul de Dezvoltare SMART",
  "apeluri": [
   {
@@ -6109,7 +6109,7 @@
    "id": "pfm-vehicule-emisii-zero",
    "program": "Fondul de Modernizare",
    "regiune": "Național",
-   "titlu": "Vehicule cu emisii zero: camioane, locomotive și nave (5 apeluri)",
+   "titlu": "Vehicule cu emisii zero: locomotive și nave (apelurile pentru camioane închise la 07.12.2026)",
    "beneficiari": "Operatori de transport marfă rutier și feroviar și operatori navali",
    "suma": "max. 18 mil. EUR/întreprindere, nerambursabil",
    "descriere": "Sunt sprijinite achizițiile de camioane electrice N2 și N3, locomotive electrice sau cu baterii și nave electrice noi, inclusiv prin înlocuirea vehiculelor vechi. Ajutorul poate acoperi diferența de preț față de un echivalent convențional; second-hand și leasingul nu sunt eligibile.",
@@ -7593,8 +7593,41 @@
    "beneficiari": "Fermieri cu cerere unică de plată APIA 2026 și suprafețe eligibile la intervenția PD-01",
    "suma": "Între 77,50 și 527,50 lei/ha, în funcție de cultură",
    "descriere": "Ajutorul compensează creșterea prețurilor la îngrășămintele cumpărate între 28 februarie și 5 decembrie 2026, pentru grâu, porumb, floarea-soarelui, rapiță, sfeclă de zahăr, cartofi și legume în câmp, solarii sau sere. Cererea, însoțită de facturi sau bonuri fiscale, se depune la APIA în 15 zile lucrătoare; sprijinul nu poate depăși valoarea achizițiilor.",
-   "termen": "2026-12-31",
+   "termen": "2026-12-30",
    "url": "https://agrointel.ro/364827/subventia-apia-pentru-ingrasaminte-in-monitorul-oficial-conditii-acte-obligatorii-plata-pe-hectar"
+  },
+  {
+   "id": "peo-primii-invatamant-primar",
+   "program": "PEO",
+   "regiune": "Național",
+   "titlu": "PRIMII: Program pentru Reușita Învățământului Primar prin Măsuri Integrate de Intervenție",
+   "beneficiari": "Ministerul Educației și Cercetării (solicitant unic, apel necompetitiv)",
+   "suma": "max. = alocarea apelului: 235,3 milioane EUR",
+   "descriere": "Finanțează granturi pentru școlile cu risc mare de abandon (ore de recuperare, consiliere, terapii, logopedie, combaterea bullyingului, cercuri, excursii și tabere), stimulente și mentorat pentru profesorii din școli rurale vulnerabile, studii de impact și o campanie opțională de informare a părinților și comunității.",
+   "termen": "2026-12-21",
+   "url": "https://oportunitati-ue.gov.ro/apel/primii-program-pentru-reusita-invatamantului-primar-prin-masuri-integrate-de-interventie/"
+  },
+  {
+   "id": "prcentru-2-1-2-platforma-smart-city",
+   "program": "Program Regional",
+   "regiune": "Centru",
+   "titlu": "2.1.2 – Platforma regională pilot de open innovation în domeniul smart city (apel 2)",
+   "beneficiari": "Parteneriate cercetare–întreprinderi, UAT-uri și ONG-uri din Regiunea Centru",
+   "suma": null,
+   "descriere": "Finanțează construirea și operarea unei platforme web de inovare deschisă pentru smart city, cu competiții de soluții și testare înainte de investiție. Acoperă și animarea platformei, instruirea, transferul de cunoștințe, licențe, software și echipamente IT justificate.",
+   "termen": "2027-01-15",
+   "url": "https://oportunitati-ue.gov.ro/es/apel/ghidul-solicitantului-2-1-2-platforma-regionala-pilot-de-open-inovation-in-domeniul-smart-city-apel-2-octombrie-2026/"
+  },
+  {
+   "id": "madr-acvacultura-apel-4",
+   "program": "Dezvoltare rurală",
+   "regiune": "Național",
+   "titlu": "MADR – Investiții în acvacultură, Apelul 4 (Acțiunea 2.1.1, PAP 2021–2027)",
+   "beneficiari": "Întreprinderi din acvacultură, existente sau nou-înființate (CAEN 0321, 0322)",
+   "suma": "5.000 – 6.000.000 EUR/proiect",
+   "descriere": "Finanțează înființarea, extinderea și modernizarea fermelor de acvacultură, inclusiv sisteme recirculante și diversificarea speciilor crescute. Sunt eligibile și echipamentele care reduc consumul de energie, sistemele solare sau eoliene cu baterii, precum și prelucrarea și vânzarea directă a producției proprii.",
+   "termen": "2027-01-31",
+   "url": "https://oportunitati-ue.gov.ro/popam-anunta-lansarea-apelului-nr-4-investitii-in-acvacultura-actiunea-2-1-1/"
   }
  ]
 }
