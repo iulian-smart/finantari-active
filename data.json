@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-12T10:24:08+02:00",
+ "actualizat": "2026-12-13T10:23:57+02:00",
  "sursa": "Centrul de Dezvoltare SMART",
  "apeluri": [
   {
@@ -951,215 +951,6 @@
    }
   },
   {
-   "id": "prcentru-infra-verde",
-   "program": "Program Regional",
-   "regiune": "Centru",
-   "titlu": "Acțiunea 3.3 – Investiții în infrastructura verde și albastră în mediul urban",
-   "beneficiari": "UAT municipii din Regiunea Centru, singure sau lider de parteneriat cu UAT din ZUF/ZM",
-   "suma": "300.000 – 5.000.000 EUR eligibil",
-   "descriere": "Apelul competitiv al Acțiunii 3.3 din Programul Regiunea Centru 2021-2027 finanțează investiții în infrastructura verde și albastră din municipiile județelor Alba, Brașov, Covasna, Harghita, Mureș și Sibiu, pentru protecția naturii și a biodiversității în mediul urban. Sunt eligibile coridoarele verzi, amenajările pe malurile apelor cu rol în conservarea biodiversității, crearea, modernizarea sau extinderea spațiilor verzi (parcuri, păduri urbane, grădini), precum și reconversia siturilor industriale și a terenurilor degradate în spații verzi. Aleile, pistele de biciclete, mobilierul ecologic sau irigațiile inteligente sunt activități auxiliare, acceptate în limita a 10% din valoarea eligibilă. Solicitantul este UAT municipiu, singur sau ca lider de parteneriat cu orașe, municipii sau comune din zona funcțională urbană ori zona metropolitană. Valoarea eligibilă a unui proiect este între 300.000 și 5.000.000 de euro, iar bugetul anunțat la lansare este de aproape 25 de milioane de euro. Depunerea a început pe 30 iulie 2026, iar prin Corrigendumul nr. 1 termenul a fost prelungit cu o lună, până pe 2 decembrie 2026, ora 10:00.",
-   "termen": "2026-12-02",
-   "url": "https://www.adrcentru.ro/comunicare/se-prelungeste-perioada-de-depunere-in-cadrul-apelului-competitiv-pentru-actiunea-3-3-investitii-in-infrastructura-verde-si-albastra-in-mediul-urban-regional/",
-   "sinteza": {
-    "program": "Programul Regiunea Centru 2021-2027 - Prioritatea 3: O regiune cu comunități prietenoase cu mediul",
-    "obiectiv": "Obiectiv specific: OS 2.7 (RSO 2.7) - Intensificarea acțiunilor de protecție și conservare a naturii, a biodiversității și a infrastructurii verzi, inclusiv în zonele urbane, precum și reducerea tuturor formelor de poluare - cod apel PRC/1189/PRC_P3/OP2/RSO2.7/PRC_A28",
-    "perioada": "30.07.2026, ora 10:00 - 02.12.2026, ora 10:00 (termenul inițial, 30.10.2026, a fost prelungit prin Corrigendum nr. 1 din 13.08.2026); depunere exclusiv prin MySMIS2021",
-    "sectiuni": [
-     {
-      "titlu": "Cui se adresează",
-      "blocuri": [
-       {
-        "p": "Unităților administrativ-teritoriale municipii din Regiunea Centru (20 de municipii, județele Alba, Brașov, Covasna, Harghita, Mureș și Sibiu), singure sau în parteneriat, în care liderul este UAT municipiu."
-       },
-       {
-        "p": "Parteneri eligibili: UAT orașe, municipii sau comune din zona funcțională urbană (ZUF) sau zona metropolitană (ZM) a municipiului, care au făcut parte din zona de studiu comună a Strategiei Integrate de Dezvoltare Urbană (SIDU). Parteneriatul se formalizează printr-un acord de parteneriat (Anexa 6)."
-       },
-       {
-        "p": "Grupul țintă este populația din mediul urban, inclusiv din zonele rurale aferente ZUF și zonelor metropolitane. Precondiție: SIDU al municipiului trebuie declarat admisibil de ADR Centru, iar proiectul trebuie să se regăsească în lista de proiecte prioritare aprobate din SIDU."
-       }
-      ]
-     },
-     {
-      "titlu": "Finanțare",
-      "blocuri": [
-       {
-        "p": "Alocarea apelului este de 24.792.148 euro, din care 21.731.587 euro FEDR și 3.060.561 euro finanțare de la bugetul de stat și bugetul local (curs InforEuro iunie 2026: 1 euro = 5,2481 lei). Alocarea poate fi modificată, iar ghidul permite supracontractarea, în funcție de disponibilitatea fondurilor."
-       },
-       {
-        "p": "Valoarea eligibilă a unui proiect este de minimum 300.000 euro și maximum 5.000.000 euro; limita minimă se menține până la semnarea contractului de finanțare, inclusiv."
-       },
-       {
-        "p": "Rata de cofinanțare acordată este de maximum 98% din cheltuielile eligibile, din care maximum 85% FEDR și maximum 13% buget de stat. Contribuția minimă a solicitantului (UAT) este de 2% din cheltuielile eligibile; solicitantul asigură și cheltuielile neeligibile, precum și resursele pentru implementare, în condițiile rambursării ulterioare."
-       },
-       {
-        "p": "Costurile indirecte se decontează printr-o rată forfetară de 5% din costurile directe. Mecanismul de prefinanțare, plată și rambursare este cel din OUG nr. 133/2021 și din Manualul beneficiarului (verificarea cererii de prefinanțare: maximum 15 zile lucrătoare; a cererii de plată: maximum 20 de zile lucrătoare)."
-       }
-      ]
-     },
-     {
-      "titlu": "Criterii de eligibilitate solicitanți",
-      "blocuri": [
-       {
-        "p": "Solicitantul și partenerii îndeplinesc cumulativ, de la depunere, pe perioada evaluării, contractării, implementării și durabilității:"
-       },
-       {
-        "ul": [
-         "nu se află în faliment, insolvență, lichidare sau administrare judiciară (inclusiv suspendarea activității economice) și nu face obiectul unei proceduri în acest sens; nu a fost găsit vinovat, prin hotărâre definitivă, de fraudă sau infracțiuni privind fondurile europene sau publice aferente;",
-         "reprezentantul legal nu are conflict de interese, nu a indus în eroare AM sau comisiile, nu a încercat să obțină informații confidențiale sau să influențeze evaluarea și nu are condamnări definitive privind fondurile europene;",
-         "dacă i-au fost stabilite debite de AM, le-a recunoscut și le achită (sau a obținut suspendarea executării în instanță); a achitat obligațiile de plată nete către bugetul de stat și bugetul local în ultimul an calendaristic/ultimele 6 luni; are dreptul legal de a desfășura activitățile din proiect;",
-         "deține dreptul de proprietate publică/privată sau de administrare asupra infrastructurii care face obiectul proiectului, de la depunere; dacă nu îl deține (UAT oraș/comună din ZUF/ZM), se încheie acord de parteneriat cu UAT care îl deține; pentru intervenții pe malurile administrate de ANAR/ABA se urmează procedura OUG nr. 171/2022;",
-         "dreptul asupra imobilului acoperă perioada de la depunere până la 5 ani de la plata finală (durabilitate) și se menține pe toată această perioadă; solicitantul menține investiția, nu modifică calitatea dreptului asupra imobilului decât conform contractului și nu face modificări substanțiale (asumat prin Declarația unică, inclusiv cheltuielile de operare și mentenanță);",
-         "imobilul, până cel târziu la semnarea contractului, este liber de sarcini sau interdicții incompatibile cu proiectul, fără garanții reale (ipotecă), litigii privind dreptul invocat sau revendicări; servituțile compatibile nu conduc la respingere;",
-         "are capacitatea financiară de a asigura contribuția proprie (minimum 2%), costurile neeligibile, resursele pentru implementare și cheltuielile de funcționare și întreținere; anexează hotărârea de aprobare a indicatorilor tehnico-economici (faza PT) și hotărârea consiliului local de aprobare a proiectului;",
-         "terenul are suprafața minimă de 2.500 mp (o parcelă compactă sau mai multe parcele care permit o amenajare unitară, însumate), este în intravilanul municipiului/ZUF/ZM și se regăsește în Registrul local al spațiilor verzi (Legea nr. 24/2007) sau în documente de urbanism; până la finalizarea implementării, fiecare spațiu verde rezultat trebuie înscris în registru; pentru reconversie, terenul trebuie să fie abandonat/degradat din intravilan."
-        ]
-       }
-      ]
-     },
-     {
-      "titlu": "Criterii de eligibilitate proiect",
-      "blocuri": [
-       {
-        "ul": [
-         "activitățile se încadrează în Acțiunea 3.3 și în lista activităților eligibile, iar proiectul include activități de tip A sau C (plus, opțional, D și/sau E);",
-         "valoarea eligibilă este între 300.000 și 5.000.000 euro;",
-         "activitatea de bază are legătură directă cu obiectul proiectului, nu face parte din activitățile conexe (E și F) și reprezintă minimum 50% din bugetul eligibil;",
-         "activitățile provin din/sunt corelate cu SIDU declarat admisibil (se anexează extrasele relevante și hotărârea de aprobare), iar proiectul este în lista de proiecte prioritare;",
-         "investiția nu este încheiată fizic sau implementată integral înainte de depunere (nu se acceptă recepție la terminarea lucrărilor înainte de depunere); contractele de lucrări sunt încheiate după 1 ianuarie 2021;",
-         "proiectul nu a beneficiat de finanțare publică în ultimii 5 ani pentru același tip de activități asupra aceleiași infrastructuri și nu are alte fonduri publice pentru aceleași cheltuieli; nu se acceptă intervenții asupra infrastructurii aflate în garanția lucrărilor sau în perioada de durabilitate a altui proiect (excepție: întreținere și reparații curente);",
-         "perioada de implementare este rezonabilă și nu depășește 31 decembrie 2029;",
-         "infrastructura este în intravilanul municipiului/ZUF/ZM; excepție: la intervențiile pe malurile râurilor, continuarea în extravilan este posibilă cu justificarea conectării habitatelor, iar cheltuielile aferente sunt neeligibile;",
-         "respectarea principiilor egalității de gen, de șanse, nediscriminării și accesibilității, a dezvoltării durabile, protecției mediului și eficienței energetice (asumate prin Declarația unică);",
-         "integrarea măsurilor de atenuare și adaptare la schimbările climatice (imunizare, conform Orientărilor tehnice ale CE 2021/C 373/01), abordare integrată și legătura cu proiecte complementare din SIDU;",
-         "planul de monitorizare (Anexa 14) cu indicatori de etapă, corelat cu activitatea de bază;",
-         "proiectul include obligatoriu lucrări supuse autorizării (Legea nr. 50/1991) și are ca obiectiv principal furnizarea de servicii ecosistemice; spațiile verzi create au acces public nelimitat (Legea nr. 24/2007);",
-         "activitățile nu urmăresc activități economice sau venituri prin cedarea folosinței către terți în perioada de durabilitate."
-        ]
-       },
-       {
-        "p": "Indicatori de realizare: RCO 36 (infrastructuri verzi sprijinite, hectare), RCO 74 (populația vizată de proiecte în cadrul strategiilor integrate) și RCO 75 (strategii integrate sprijinite); indicator de rezultat de proiect: RCR 95 (populația cu acces la infrastructuri verzi noi sau îmbunătățite). Nu se acceptă alți indicatori de realizare."
-       }
-      ]
-     },
-     {
-      "titlu": "Activități eligibile",
-      "blocuri": [
-       {
-        "p": "Activități de tip A (cod de intervenție 079): crearea/extinderea coridoarelor verzi; conservarea biodiversității urbane prin amenajarea malurilor; construcția/modernizarea/extinderea spațiilor verzi (parcuri, păduri urbane, grădini urbane, scuaruri, păduri-parc), cu plantare de specii autohtone sau adaptate climei, amenajarea și regenerarea pădurilor urbane, culoare de protecție (perdele forestiere, aliniamente), intervenții asupra malurilor și zonelor adiacente (decolmatare, renaturare, canal verde urban), sisteme de drenaj durabil, colectare a apelor pluviale, bazine de retenție și grădini de ploaie."
-       },
-       {
-        "p": "Activități de tip C (cod 074): reconversia și refuncționalizarea terenurilor și suprafețelor degradate, vacante sau neutilizate din intravilan, transformate în absorbanți naturali de carbon (spații verzi, păduri); se atașează deviz pe obiect și Planul de reutilizare (nu se finanțează decontaminarea chimică)."
-       },
-       {
-        "p": "Activități de tip D (auxiliare), în limita a 15% din valoarea eligibilă a proiectului: foișoare, pergole, grupuri sanitare, spații de întreținere, alei pietonale și piste pentru biciclete din materiale prietenoase cu mediul, mobilier urban ecologic, facilități pentru persoane cu dizabilități, cișmele, iluminat care nu afectează biodiversitatea, racordări la utilități, irigații la scară mică, activități de punere în valoare a infrastructurii (pontoane, belvedere). Cheltuielile se evidențiază într-un deviz pe obiect distinct."
-       },
-       {
-        "p": "Activități de tip E (creșterea capacității administrative): planuri/strategii/studii teritoriale, animare și conștientizare a populației privind protejarea naturii și biodiversității, cooperare interregională și transnațională (vizite de studiu, peer-to-peer, rețele europene). Activități de tip F: proiectare și consultanță pentru cererea de finanțare, managementul proiectului, audit financiar, informare și publicitate."
-       },
-       {
-        "p": "Condiții: infrastructura albastră (de exemplu lacuri) se realizează ca parte a intervențiilor de infrastructură verde și include obligatoriu crearea/modernizarea de spații verzi; aleile, mobilierul urban și grupurile sanitare pe un spațiu verde nu depășesc 10% din suprafața amenajării (Legea nr. 24/2007); proiectul prevede măsuri de protejare a vegetației existente în timpul lucrărilor, iar la amenajare trebuie păstrată vegetația matură."
-       },
-       {
-        "p": "Neeligibile: regularizări de cursuri de apă și lucrări hidrotehnice; construcții sau extinderi de clădiri în afara celor din lista eligibilă; demolarea clădirilor din patrimoniul cultural sau cu valoare arhitecturală; activități economice sau care intră sub incidența ajutorului de stat; activități pe suprafețe din interiorul intersecțiilor sau pe axul sistemului major de circulație; decontaminarea chimică a terenurilor (nu se include în buget nici ca neeligibilă)."
-       }
-      ]
-     },
-     {
-      "titlu": "Cheltuieli eligibile",
-      "blocuri": [
-       {
-        "p": "Cheltuielile respectă art. 63 din Regulamentul (UE) 2021/1060 și HG nr. 873/2022 și se grupează astfel:"
-       },
-       {
-        "ul": [
-         "Cap. 1 - obținerea și amenajarea terenului: achiziția terenului în limita a 10% din valoarea eligibilă (preț certificat de evaluator autorizat) și amenajarea terenului (demontări, defrișări, evacuări, relocări de utilități, sistematizare, drenaje);",
-         "Cap. 2 - proiectare și asistență tehnică, în limita cumulată a 10% din valoarea cap. 3 (excluzând consultanța): studii (inclusiv de biodiversitate și dendrologice), avize și autorizații, proiectare și inginerie (inclusiv imunizarea la schimbările climatice), consultanță (rată forfetară), asistență tehnică și diriginți de șantier;",
-         "Cap. 3 - investiția de bază: construcții și instalații (activități A și C) și cheltuieli auxiliare (activități D, maximum 15% din valoarea eligibilă a proiectului);",
-         "Cap. 4 - organizare de șantier, comisioane, cote și taxe, cheltuieli diverse și neprevăzute (maximum 10% din cap. 1.2 și 3);",
-         "Cap. 5-6 - informare și publicitate și audit financiar extern (rată forfetară; pentru proiecte peste 10 milioane euro, plan de acțiuni de comunicare);",
-         "Cap. 7 - marja de buget (maximum 15%) și rezerva pentru ajustarea prețului (maximum 5%), calculate la cheltuielile din devizul general indicate în ghid;",
-         "Cap. 8 - cheltuieli soft pentru capacitatea administrativă (animare, cooperare transnațională, studii și planificare), pe rată forfetară."
-        ]
-       },
-       {
-        "p": "Costurile indirecte (consultanță pentru achiziții și managementul proiectului, audit, informare și publicitate, consultanță pentru cererea de finanțare, capacitate administrativă, salarii ale personalului propriu pentru elaborarea cererii, achiziții și management) se decontează prin rata forfetară de 5% din costurile directe; costurile directe se decontează pe baza documentelor justificative."
-       }
-      ]
-     },
-     {
-      "titlu": "Cheltuieli neeligibile",
-      "blocuri": [
-       {
-        "ul": [
-         "cheltuielile prevăzute la art. 10 din HG nr. 873/2022 și la art. 64 din Regulamentul (UE) 2021/1060: dobânzi, achiziția de terenuri peste 10% din cheltuielile eligibile;",
-         "TVA aferentă cheltuielilor neeligibile; TVA recuperabilă sau solicitată la rambursare din alte fonduri publice (proiecte sub 5.000.000 euro cu TVA) sau deductibilă (proiecte peste 5.000.000 euro);",
-         "costurile operaționale, de funcționare și întreținere; cheltuieli financiare (prime de asigurare, taxe, comisioane, rate, dobânzi);",
-         "mijloace de transport/autovehicule; echipamente și dotări second-hand; contribuția în natură; amortizarea; leasingul;",
-         "cheltuieli plătite înainte de 01.01.2021; cheltuieli soft efectuate înainte de semnarea contractului; cheltuieli peste plafoanele din ghid;",
-         "cheltuieli de personal (cu excepția celor din costurile simplificate) și costuri administrative;",
-         "decontaminarea chimică a terenurilor poluate (nu se include în buget nici ca neeligibilă)."
-        ]
-       }
-      ]
-     },
-     {
-      "titlu": "Durata maximă de implementare",
-      "blocuri": [
-       {
-        "p": "Perioada de implementare a activităților nu poate depăși 31 decembrie 2029; ea cuprinde atât activitățile realizate înainte de depunerea cererii, cât și pe cele de după contractare."
-       },
-       {
-        "p": "Durabilitate: investiția se menține cel puțin 5 ani de la efectuarea plății finale (art. 65 din Regulamentul (UE) 2021/1060), cu drepturile asupra imobilului acoperitoare pentru toată perioada; nerespectarea poate duce la returnarea finanțării."
-       }
-      ]
-     },
-     {
-      "titlu": "Documente principale la depunere",
-      "blocuri": [
-       {
-        "ul": [
-         "Declarația unică (semnată electronic de reprezentantul legal; în parteneriat, de lider și de fiecare partener), situațiile financiare anuale, declarația privind eligibilitatea TVA (Anexa 7), declarația de conformitate cu originalul;",
-         "documentația tehnico-economică: proiectul tehnic cu SF/DALI și autorizația de construire în termen de valabilitate (documentația nu trebuie să fi fost elaborată/actualizată cu mai mult de 2 ani înainte de depunere, iar devizul general cu mai mult de 12 luni); pentru lucrări începute, și procesul-verbal de recepție parțială, raportul privind stadiul fizic (Anexa 12), devizul actualizat și contractul de lucrări;",
-         "Planul de reutilizare a terenului (pentru activitățile de tip C), extras din Registrul local al spațiilor verzi cu hotărârea de aprobare, extrase din SIDU cu hotărârea de aprobare, hotărârile consiliilor locale (documentația tehnico-economică și indicatorii, proiectul, contribuția proprie), acordul de parteneriat, după caz."
-        ]
-       }
-      ]
-     },
-     {
-      "titlu": "Criterii de selecție/ departajare",
-      "blocuri": [
-       {
-        "p": "Apel competitiv, cu termen limită de depunere. Cererile sunt evaluate tehnic și financiar în ordinea depunerii, pe baza grilei ETF (100 de puncte) și a grilei de verificare a documentației tehnico-economice faza PT (Anexa 4), cu vizită la fața locului pentru toate proiectele."
-       },
-       {
-        "p": "Prag de calitate: minimum 50 de puncte. Un proiect este respins dacă obține sub 50 de puncte, este notat cu 0 la subcriteriile 2.1.a, 2.4 sau 3.1 din grila ETF sau nu îndeplinește criteriile obligatorii din grila PT (bifarea cu NU la oricare criteriu duce la respingere). Proiectele respinse în etapa ETF nu pot fi redepuse în acest apel; cele respinse la contractare pot fi redepuse, ca proiecte noi, până la termenul limită."
-       },
-       {
-        "p": "Prag de excelență: 85 de puncte. Proiectele care îl ating și se încadrează în alocare intră direct în contractare, în ordinea depunerii, fără a aștepta soluționarea contestațiilor. Celelalte proiecte peste pragul de calitate sunt contractate după soluționarea contestațiilor, în ordinea descrescătoare a punctajului și în limita bugetului; restul intră pe lista de rezervă. Dacă apelul s-a închis și valoarea solicitată a tuturor proiectelor nu acoperă alocarea, toate proiectele peste pragul de calitate pot fi contractate."
-       },
-       {
-        "p": "Departajarea punctajelor egale se face succesiv după punctajul la criteriile: 2.3, 1, 2 (fără 2.3), 3, 4; apoi după data și ora depunerii."
-       },
-       {
-        "p": "Clarificări: 5 zile lucrătoare pentru fiecare solicitare, cumulat maximum 15 zile lucrătoare de la prima solicitare, fără completări care ar îmbunătăți punctajul. Contestații: o singură contestație, în maximum 30 de zile calendaristice de la comunicarea rezultatului, semnată de reprezentantul legal. Punctajele pot fi modificate după vizita pe teren sau dacă opțiunea aleasă nu corespunde cererii de finanțare."
-       }
-      ]
-     },
-     {
-      "titlu": "Note privind versiunea ghidului",
-      "blocuri": [
-       {
-        "p": "Fișa se bazează pe Ghidul solicitantului versiunea 2 (aprobat prin Decizia directorului AM PR Centru nr. 235/26.06.2026; termen de depunere modificat prin Corrigendum nr. 1 din 13.08.2026, din cauza indisponibilității sistemelor ANCPI/e-Terra între 14.07 și 11.08.2026). Corrigendumul nr. 2 (aprobat prin decizie, în urma notei din 29.10.2026) modifică doar Anexa 17 - Contract de finanțare, condiții generale și specifice (Ordinul MIPE nr. 1592/16.10.2026 și Instrucțiunea AM nr. 26/21.10.2026) și nu schimbă condițiile de eligibilitate sau termenul."
-       },
-       {
-        "p": "Alocarea provine din sumele nesolicitate la apelurile 1 (20.07.2023-19.11.2024) și 2 (28.07.2025-28.01.2026) ale acțiunii, redirecționate către un apel competitiv pentru toate municipiile eligibile."
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
    "id": "prse-edu",
    "program": "Program Regional",
    "regiune": "Sud-Est",
@@ -1532,17 +1323,6 @@
      }
     ]
    }
-  },
-  {
-   "id": "pfm-contorizare",
-   "program": "Fondul de Modernizare",
-   "regiune": "Național",
-   "titlu": "Contorizare inteligentă (100 mil. EUR)",
-   "beneficiari": "Cei 4 operatori de distribuție concesionari (DEER, Delgaz Grid, Rețele El. Ro., Distribuție Oltenia)",
-   "suma": "max. 25 mil. EUR/operator (fără plafon/proiect)",
-   "descriere": "Apelul, finanțat din Fondul pentru Modernizare și gestionat de Ministerul Energiei, sprijină implementarea sistemelor de contorizare inteligentă a energiei electrice în rețelele de distribuție. Alocarea totală este de 100 de milioane de euro, parte dintr-un pachet de 250 de milioane de euro anunțat în iulie 2026, alături de o schemă separată pentru stocarea energiei în baterii. Pot solicita finanțare exclusiv cei patru operatori de distribuție concesionari: Distribuție Energie Electrică România, Delgaz Grid, Rețele Electrice România și Distribuție Oltenia. Apelul este necompetitiv, iar alocarea este împărțită în mod egal, astfel încât fiecare operator poate primi cel mult 25 de milioane de euro. Ținta asumată este montarea a peste 800.000 de contoare inteligente, pentru a permite facturarea pe baza consumului real și pentru a reduce pierderile și fraudele din rețea. Ghidul a fost aprobat prin ordin al ministrului energiei semnat în iulie 2026. Cererile se pot depune între 3 august 2026, ora 12:00, și 2 decembrie 2026, ora 17:00, iar termenul estimat de finalizare a proiectelor este 31 decembrie 2029.",
-   "termen": "2026-12-02",
-   "url": "https://energie.gov.ro/wp-content/uploads/2026/07/Anunt-lansare-apel-proiecte-contorizare-inteligenta.pdf"
   },
   {
    "id": "peo-scoli-viitor",
@@ -7627,7 +7407,417 @@
    "suma": "5.000 – 6.000.000 EUR/proiect",
    "descriere": "Finanțează înființarea, extinderea și modernizarea fermelor de acvacultură, inclusiv sisteme recirculante și diversificarea speciilor crescute. Sunt eligibile și echipamentele care reduc consumul de energie, sistemele solare sau eoliene cu baterii, precum și prelucrarea și vânzarea directă a producției proprii.",
    "termen": "2027-01-31",
-   "url": "https://oportunitati-ue.gov.ro/popam-anunta-lansarea-apelului-nr-4-investitii-in-acvacultura-actiunea-2-1-1/"
+   "url": "https://oportunitati-ue.gov.ro/popam-anunta-lansarea-apelului-nr-4-investitii-in-acvacultura-actiunea-2-1-1/",
+   "sinteza": {
+    "program": "Programul pentru Acvacultură și Pescuit (PAP) 2021-2027 - Prioritatea 2: Promovarea activităților durabile de acvacultură, precum și prelucrarea și comercializarea produselor provenite din pescuit și din acvacultură",
+    "obiectiv": "Obiectiv specific 2.1: Promovarea activităților durabile de acvacultură, mai ales creșterea competitivității producției din acvacultură, asigurând totodată durabilitatea activităților din perspectiva mediului - Acțiunea 2.1.1 Investiții în acvacultură (Apelul nr. 4)",
+    "perioada": "08.12.2026, ora 17:00 - 31.01.2027, ora 17:00",
+    "sectiuni": [
+     {
+      "titlu": "Cui se adresează",
+      "blocuri": [
+       {
+        "p": "Întreprinderilor care au ca obiect de activitate acvacultura (cod CAEN 0321 - „Acvacultura maritimă” sau cod CAEN 0322 - „Acvacultura în ape dulci”), atât celor cu istoric de funcționare, cât și celor nou-înființate, care realizează investiții pe teritoriul României."
+       },
+       {
+        "p": "Forme de organizare eligibile:"
+       },
+       {
+        "ul": [
+         "persoane fizice autorizate, întreprinderi individuale și întreprinderi familiale (OUG nr. 44/2008);",
+         "societăți înființate în baza Legii nr. 31/1990 (SNC, SCS, SA, SCA, SRL) și societăți comerciale cu capital privat (Legea nr. 15/1990);",
+         "cooperative agricole de exploatare și gestionare a terenurilor agricole, silvice, piscicole și a efectivelor de animale; societăți cooperative pescărești;",
+         "asociații cu activitate economică în domeniul acvaculturii;",
+         "organizații de cercetare cu activitate de producție în domeniul acvaculturii;",
+         "organizații de producători și asociații de organizații de producători."
+        ]
+       }
+      ]
+     },
+     {
+      "titlu": "Finanțare",
+      "blocuri": [
+       {
+        "p": "Alocarea financiară a Apelului nr. 4 este de 165.901.590,96 lei (echivalentul a 31.046.202,25 euro), conform anunțului de lansare. Valoarea eligibilă minimă și maximă a unei operațiuni și cursul Inforeuro aplicabil sunt stabilite prin anunțul de lansare a apelului, publicat pe www.ampeste.ro."
+       },
+       {
+        "p": "Intensitatea maximă a sprijinului public este de 50% din cheltuielile totale eligibile ale operațiunii. Prin derogare (anexa III la Regulamentul (UE) 2021/1139):"
+       },
+       {
+        "ul": [
+         "60% din valoarea eligibilă (inclusiv TVA eligibilă) pentru operațiuni care susțin acvacultura durabilă, implementate de IMM-uri - solicitantul descrie în cererea de finanțare cele 3 dimensiuni: de mediu, economică și socială;",
+         "60% atunci când beneficiarul este o asociație care desfășoară activitate economică în domeniul acvaculturii;",
+         "75% pentru organizații de producători și asociații de organizații de producători (Regulamentul (UE) nr. 1379/2013);",
+         "75% pentru operațiuni care sprijină produse, procese sau echipamente inovatoare în sectorul acvaculturii și prelucrării, pe baza unui Raport de expertiză privind analiza inovării;",
+         "50% pentru întreprinderile mari care nu se încadrează într-o derogare."
+        ]
+       },
+       {
+        "p": "La nivel de operațiune se aplică o singură rată: dacă operațiunea include cheltuieli cu rate diferite, se aplică rata cea mai mică (de exemplu, un IMM cu cheltuieli de acvacultură și de procesare sau comercializare primește 50%)."
+       },
+       {
+        "b": "Plafonul sprijinului public"
+       },
+       {
+        "p": "Sprijinul public nu poate depăși producția anuală asumată prin cererea de finanțare (tone/an) înmulțită cu 18.027 euro/tonă. Dacă sprijinul calculat depășește plafonul, se reduc atât sprijinul, cât și valoarea eligibilă, cu păstrarea procentului de finanțare; cheltuielile peste valoarea eligibilă astfel stabilită sunt suportate integral de solicitant."
+       },
+       {
+        "b": "Contribuția proprie"
+       },
+       {
+        "p": "Beneficiarul asigură cofinanțarea egală cu diferența dintre valoarea totală eligibilă și sprijinul acordat, prin aport în numerar, credit bancar, aport în natură sau combinații ale acestora. Dovada a minimum 20% din cofinanțare se face în cel mult 3 luni de la semnarea contractului, în caz contrar contractul se reziliază (beneficiarii de drept public sunt exonerați)."
+       },
+       {
+        "p": "Avans: beneficiarii privați pot primi un avans de cel mult 50% din sprijinul nerambursabil contractat, pe baza unei garanții pentru întreaga sumă și a avizării favorabile a procedurii de achiziție."
+       }
+      ]
+     },
+     {
+      "titlu": "Criterii de eligibilitate solicitanți",
+      "blocuri": [
+       {
+        "p": "Pentru a fi eligibili, solicitanții trebuie să îndeplinească următoarele condiții:"
+       },
+       {
+        "ul": [
+         "să aibă acvacultura ca obiect de activitate (cod CAEN 0321 sau 0322) și una dintre formele de organizare eligibile;",
+         "să nu se afle în proces de lichidare, fuziune, reorganizare sau faliment;",
+         "să nu se afle în situațiile prevăzute la art. 11 din Regulamentul (UE) 2021/1139 (încălcări grave ale politicii comune în domeniul pescuitului, pescuit INN, infracțiuni împotriva mediului, fraudă în contextul FEPAM/FEAMPA);",
+         "să fi înregistrat în situațiile financiare ale anului anterior depunerii un rezultat din exploatare pozitiv (inclusiv 0), dacă întreprinderea a avut activitate; pentru PFA, II și IF, veniturile anului precedent trebuie să fie cel puțin egale cu cheltuielile;",
+         "să nu fie înregistrați în Registrul debitorilor POP 2007-2013, POPAM 2014-2020 sau PAP 2021-2027, cu excepția celor care beneficiază de înlesniri la plată."
+        ]
+       },
+       {
+        "p": "Sunt exceptați de la condiția privind rezultatul din exploatare solicitanții înființați în anul depunerii sau în anul precedent, cei cu activitatea suspendată conform legii, precum și cei al căror rezultat negativ provine dintr-un proces investițional (proiect cu fonduri europene sau finanțat exclusiv din surse proprii) ori din calamități în ultimii 2 ani."
+       },
+       {
+        "p": "Un beneficiar PAP 2021-2027 care a primit deja sprijin pentru menținerea producției sau pentru îmbunătățirea eficienței resurselor nu poate depune un alt proiect pentru aceleași obiective; poate depune proiecte pentru ferme noi sau pentru creșterea capacității de producție."
+       }
+      ]
+     },
+     {
+      "titlu": "Criterii de eligibilitate proiect",
+      "blocuri": [
+       {
+        "p": "Pentru a fi eligibilă, operațiunea trebuie să îndeplinească cumulativ următoarele condiții:"
+       },
+       {
+        "ul": [
+         "să fie implementată pe teritoriul României;",
+         "să conțină activități și cheltuieli eligibile de tipul celor din ghid, efectuate după 01.01.2021 și până la sfârșitul duratei de execuție;",
+         "valoarea eligibilă să se încadreze între valorile minimă și maximă stabilite prin anunțul de lansare;",
+         "sprijinul solicitat să respecte intensitatea prevăzută în ghid, iar bugetul să respecte limitele pentru anumite categorii de cheltuieli;",
+         "să nu facă obiectul unei alte finanțări din fonduri publice naționale sau ale Uniunii Europene;",
+         "să nu fie încheiată în mod fizic sau implementată integral la data depunerii cererii de finanțare (se verifică prin vizită în teren);",
+         "să prevadă ca obiectiv specific producția realizată și/sau producția menținută și să asume cel puțin unul dintre indicatorii de rezultat: CR01 Capacitatea de producție nouă (tone/an), CR02 Producție din acvacultură menținută (tone/an), CR17 Entități care îmbunătățesc eficiența resurselor;",
+         "pentru investițiile în infrastructură cu durată de viață de cel puțin 5 ani: Analiza privind imunizarea la schimbările climatice, întocmită de un expert atestat;",
+         "solicitantul să dețină dreptul de proprietate sau de folosință asupra clădirilor/terenului/luciului de apă pentru minimum 8 ani."
+        ]
+       },
+       {
+        "b": "Obligații de producție în perioada de durabilitate"
+       },
+       {
+        "ul": [
+         "capacitate de producție nouă: producție anuală cel puțin egală cu media ultimilor 3 ani plus minimum 75% din noua capacitate, verificată cumulat pe anii contabili 2, 3 și 4 din perioada de durabilitate; capacitatea se stabilește printr-un studiu de specialitate întocmit de o organizație de cercetare sau universitate independentă de solicitant;",
+         "producție menținută sau eficiența resurselor: producție cumulată pe 3 ani din perioada de durabilitate cel puțin egală cu producția ultimilor 3 ani contabili anteriori depunerii;",
+         "nerealizarea indicatorilor sau a producției asumate conduce la diminuarea sprijinului public."
+        ]
+       }
+      ]
+     },
+     {
+      "titlu": "Activități eligibile",
+      "blocuri": [
+       {
+        "ul": [
+         "înființarea sau extinderea unităților de acvacultură durabilă;",
+         "modernizarea unităților de acvacultură durabilă: tranziția către practici durabile, inclusiv producerea energiei din surse regenerabile cu stocare integrată pentru autoconsumul fermei; eficientizarea activității, inclusiv prin tranziția digitală; îmbunătățirea condițiilor de muncă; limitarea impactului de mediu; îmbunătățirea eficienței utilizării resurselor; implementarea principiilor economiei circulare;",
+         "activități complementare noi sau existente: vânzarea directă și prelucrarea/procesarea producției proprii a fermei;",
+         "diversificarea speciilor de cultură;",
+         "activități specifice pentru acvacultura ecologică;",
+         "modernizarea sau înființarea de sisteme recirculante noi;",
+         "gestionarea unor riscuri, precum secetă, inundații, epizootii;",
+         "activități de cercetare-dezvoltare-inovare sau de preluare a rezultatelor cercetării."
+        ]
+       },
+       {
+        "p": "Pentru diversificarea veniturilor sunt eligibile exclusiv vânzarea directă și prelucrarea/procesarea producției proprii, cu condiția ca operațiunea să includă și activități productive de acvacultură aferente indicatorilor „Capacitate de producție nouă” sau „Producția din acvacultură menținută”."
+       }
+      ]
+     },
+     {
+      "titlu": "Cheltuieli eligibile",
+      "blocuri": [
+       {
+        "b": "Cheltuieli generale, cu plafoanele din ghid:"
+       },
+       {
+        "ul": [
+         "proiectare și asistență tehnică: maximum 10% din valoarea totală eligibilă pentru operațiunile cu construcții-montaj, respectiv maximum 5% pentru cele fără construcții-montaj;",
+         "echipa de implementare (manager de proiect, contabil, expert în acvacultură): maximum 2% din valoarea totală eligibilă cu construcții-montaj, respectiv maximum 1% fără construcții-montaj;",
+         "achiziția de teren: maximum 10% din cheltuielile totale eligibile (15% pentru situri abandonate sau utilizate anterior pentru activități industriale, care includ clădiri), pe baza unui raport de evaluare;",
+         "contribuția în natură sub formă de terenuri și/sau construcții, în aceleași limite (nu este eligibilă la proiectele care prevăd doar achiziții de echipamente, utilaje sau dotări);",
+         "auditarea operațiunii; informare și publicitate (obligatorii); taxe și comisioane; semnătura digitală pentru MySMIS2021; cheltuieli bancare și costul garanțiilor; protecția mediului și aducerea terenului la starea inițială; asigurarea utilităților; investiția de bază și alte cheltuieli din devizul general (HG nr. 907/2016);",
+         "TVA, pentru operațiunile cu un cost total mai mic de 5.000.000 euro (inclusiv TVA) sau dacă nu se recuperează potrivit legislației naționale."
+        ]
+       },
+       {
+        "b": "Tipuri de investiții eligibile (listă neexhaustivă):"
+       },
+       {
+        "ul": [
+         "înființarea, extinderea și modernizarea unităților de acvacultură; refacerea circuitului de alimentare și evacuare a apei, a canalelor și a infrastructurii de pescuit; echipamente de pompare și de îndepărtare a mâlului;",
+         "ambarcațiuni pentru furajare, recoltare și transportul peștelui; mijloace de transport pentru activitatea de acvacultură și pentru vânzarea directă a producției proprii;",
+         "echipamente și depozite pentru furaje, exclusiv pentru consum propriu; capacități de depozitare a peștelui; drumuri și platforme tehnologice în interiorul fermei;",
+         "echipamente de protecție împotriva animalelor sălbatice de pradă; utilaje de monitorizare a biomediului acvatic; gestionarea deșeurilor; software și sisteme de monitorizare;",
+         "unități de prelucrare/procesare a producției proprii; magazin propriu, distribuție directă și vânzări online cu livrare prin curier;",
+         "creșterea eficienței energetice a clădirilor și echipamente cu consum redus de energie; îmbunătățirea condițiilor de lucru și de siguranță; diversificarea speciilor; unități de acvacultură marină; taxa de (re)certificare ecologică."
+        ]
+       },
+       {
+        "b": "Energie din surse regenerabile pentru autoconsum"
+       },
+       {
+        "p": "Instalațiile fotovoltaice și/sau eoliene sunt eligibile numai integrate cu un sistem de stocare: putere de producere de maximum 400 kW pe solicitant, capacitate de stocare de minimum 0,30 kWh pentru fiecare kW instalat și autoconsum de minimum 70% din producția anuală netă, demonstrate printr-o analiză energetică întocmită de un expert independent autorizat ANRE."
+       },
+       {
+        "p": "Sistemele recirculante noi sunt eligibile dacă energia electrică din surse solare și/sau eoliene acoperă minimum 50% din consumul anual total de energie electrică al sistemului."
+       }
+      ]
+     },
+     {
+      "titlu": "Cheltuieli neeligibile",
+      "blocuri": [
+       {
+        "ul": [
+         "cheltuielile de producție: material de populare, furaje, energie electrică, combustibil;",
+         "bunuri second-hand; cheltuieli efectuate în regie proprie;",
+         "activități de alimentație publică și pescuit recreativ/sportiv;",
+         "dobânzi pentru împrumuturi; amenzi, penalități, cheltuieli de judecată și de arbitraj; diferențe de curs valutar;",
+         "achiziția de teren peste limita de 10% (respectiv 15%) din cheltuielile totale eligibile;",
+         "TVA, în afara excepțiilor prevăzute de ghid;",
+         "transferul dreptului de proprietate asupra unei întreprinderi; compensații pentru costuri suplimentare sau pierderi de venituri;",
+         "sisteme de energie regenerabilă care nu respectă condițiile de stocare, dimensionare și autoconsum; sisteme recirculante noi care nu ating pragul de 50% energie din surse solare/eoliene;",
+         "cheltuielile peste plafoanele din ghid, inclusiv cele care depășesc valoarea eligibilă rezultată din plafonul de 18.027 euro/tonă."
+        ]
+       }
+      ]
+     },
+     {
+      "titlu": "Durata maximă de implementare",
+      "blocuri": [
+       {
+        "p": "Durata de execuție a proiectului este de 24 de luni de la data semnării contractului de finanțare, fără a depăși perioada de eligibilitate a cheltuielilor (cheltuielile se efectuează după 01.01.2021 și cel târziu până la 31.12.2029)."
+       },
+       {
+        "p": "Proiectul tehnic se depune în maximum 4 luni de la semnarea contractului. Prima cerere de rambursare/plată se depune în cel mult 3 luni de la semnare pentru proiectele fără construcții-montaj, respectiv 6 luni pentru cele cu construcții-montaj. Rambursarea se face în maximum 4 tranșe (fără lucrări de construcții) sau 6 tranșe (cu lucrări de construcții)."
+       },
+       {
+        "p": "Perioada de durabilitate este de 5 ani de la efectuarea plății finale către beneficiar."
+       }
+      ]
+     },
+     {
+      "titlu": "Criterii de selecție/ departajare",
+      "blocuri": [
+       {
+        "p": "Cererile de finanțare se depun exclusiv online, în MySMIS2021, și parcurg evaluarea preliminară (vizită în teren), evaluarea tehnico-financiară și selecția. Intră în selecție numai cererile care obțin „DA” sau „Nu este cazul” la toate criteriile obligatorii din Grila de evaluare tehnico-financiară (Anexa 4 la ghid) și minimum 10 puncte la criteriile de selecție; celelalte sunt respinse."
+       },
+       {
+        "p": "Viabilitatea financiară se verifică pentru fiecare dintre anii 2-5 de funcționare; nerespectarea unui prag obligatoriu al indicatorilor financiari duce la respingere."
+       },
+       {
+        "p": "Selecția se face în ordinea descrescătoare a punctajului total (maximum 100 de puncte, 7 criterii), în limita alocării apelului. Dacă valoarea sprijinului solicitat de toate cererile depuse este mai mică decât alocarea, cererile care au întrunit punctajul minim sunt selectate în mod continuu."
+       },
+       {
+        "p": "La egalitate de puncte, departajarea se face succesiv după punctajul la criteriile 1, 3, 2, 4, 5, 7 și 6, apoi după: capacitatea de producție nouă destinată consumului uman (cea mai mare), gradul de acoperire a consumului din energie regenerabilă (cel mai mare), sprijinul public pe tonă de capacitate nouă (cel mai mic), valoarea totală a sprijinului solicitat (cea mai mică) și ordinea cronologică a depunerii în MySMIS2021."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "prsudmuntenia-asistenta-tehnica-1314",
+   "program": "Program Regional",
+   "regiune": "Sud-Muntenia",
+   "titlu": "Prioritatea 7 – Asistență tehnică (PRSM/1314/PRSM_P7/AT/AT/PRSM_A8)",
+   "beneficiari": "ADR Sud-Muntenia",
+   "suma": "1.000.000 – 20.000.000 EUR valoare eligibilă",
+   "descriere": "Apel necompetitiv din Prioritatea 7 – Asistență tehnică, care finanțează asigurarea funcționării sistemului de management al Programului Regional Sud-Muntenia 2021-2027. Cererea de finanțare se depune prin MySMIS, în perioada de depunere începută la 15 decembrie 2026.",
+   "termen": "2027-01-29",
+   "url": "https://2021-2027.adrmuntenia.ro/prsm1314prsm_p7atatprsm_a8--asistenta-tehnica/apel/746",
+   "sinteza": {
+    "program": "Programul Regional Sud-Muntenia 2021-2027 - Prioritatea 7: Asigurarea funcționării sistemului de management al PR Sud-Muntenia 2021-2027",
+    "obiectiv": "Obiectivul specific Asistență tehnică - operațiunea „Asigurarea funcționării sistemului de management și control pentru implementarea și monitorizarea eficientă a PRSM” - apel PRSM/1314/PRSM_P7/AT/AT/PRSM_A8",
+    "perioada": "15.12.2026, ora 08:00 - 29.01.2027, ora 12:00 (depunere prin MySMIS2021)",
+    "sectiuni": [
+     {
+      "titlu": "Cui se adresează",
+      "blocuri": [
+       {
+        "p": "Solicitantul eligibil este exclusiv Agenția pentru Dezvoltare Regională Sud-Muntenia - Direcția economică (cod CAEN 9499). ADR Sud-Muntenia îndeplinește rolul de Autoritate de Management (AM) pentru PR Sud-Muntenia 2021-2027."
+       },
+       {
+        "p": "Grupul țintă principal: angajații din cadrul entităților implicate în sistemul de management și control al programului."
+       }
+      ]
+     },
+     {
+      "titlu": "Finanțare",
+      "blocuri": [
+       {
+        "p": "Apel de tip necompetitiv, cu termen-limită de depunere; forma de finanțare: grant nerambursabil."
+       },
+       {
+        "ul": [
+         "alocarea apelului: 20.000.000 euro (106.874.000 lei), din care 17.000.000 euro FEDR și 3.000.000 euro buget de stat;",
+         "alocarea Priorității 7: 66.571.800 euro, din care 56.586.030 euro FEDR și 9.985.770 euro buget de stat;",
+         "valoarea minimă a bugetului total/eligibil al proiectului: 1.000.000 euro (5.343.700 lei);",
+         "valoarea maximă a bugetului total/eligibil al proiectului și bugetul nerambursabil maxim: 20.000.000 euro (106.874.000 lei);",
+         "cofinanțare: 85% FEDR, 15% buget de stat, contribuția beneficiarului 0%;",
+         "curs InforEuro din luna lansării: 5,3437 lei/euro, utilizat până la semnarea deciziei de finanțare inclusiv."
+        ]
+       },
+       {
+        "p": "Pentru cazuri justificate, în funcție de necesități, valoarea eligibilă nerambursabilă a deciziei de finanțare poate fi majorată."
+       },
+       {
+        "p": "Se poate solicita prefinanțare în tranșe de maximum 30% din valoarea eligibilă, cu obligația justificării a minimum 50% din tranșă prin cereri de rambursare în maximum 90 de zile calendaristice de la virare. Se pot utiliza și mecanismele cererilor de plată și de rambursare."
+       }
+      ]
+     },
+     {
+      "titlu": "Criterii de eligibilitate solicitanți",
+      "blocuri": [
+       {
+        "p": "Condițiile se respectă de la depunerea cererii, pe parcursul evaluării, selecției și contractării, în implementare, raportare și verificare finală, precum și pe perioada de durabilitate a deciziei de finanțare. Neîndeplinirea unei singure condiții conduce la neeligibilitate."
+       },
+       {
+        "ul": [
+         "solicitantul nu se află în faliment, insolvență, lichidare sau administrare judiciară (ori în proceduri pentru declararea acestor situații) și nu a fost condamnat definitiv pentru fraude/infracțiuni privind fondurile europene sau publice naționale aferente;",
+         "eventualele debite stabilite de AM sunt achitate, stinse potrivit condițiilor din instrucțiune sau suspendate de la executare prin decizie a instanței;",
+         "a achitat obligațiile de plată nete către bugetul de stat și bugetul local în ultimul an calendaristic, nu are fapte înscrise în cazierul fiscal și, potrivit formulării din instrucțiune, „nu are datorii scadente neachitate în termenul legal și fac obiectul unei decizii de eșalonare”;",
+         "reprezentantul legal/împuternicitul nu este în conflict de interese, nu induce grav în eroare AM, nu încearcă să obțină informații confidențiale sau să influențeze evaluarea și nu are condamnări definitive privind fondurile europene/publice;",
+         "deține un drept asupra imobilelor/sediilor/terenurilor și/sau clădirilor aferente sediului social în care se desfășoară activități specifice proiectului;",
+         "include în cererea de finanțare activitățile de comunicare și vizibilitate cerute de Regulamentul (UE) 2021/1060 și de Ghidul de Identitate Vizuală al PR Sud-Muntenia."
+        ]
+       }
+      ]
+     },
+     {
+      "titlu": "Criterii de eligibilitate proiect",
+      "blocuri": [
+       {
+        "ul": [
+         "activitățile respectă Carta Drepturilor Fundamentale a UE, Convenția ONU privind drepturile persoanelor cu handicap, egalitatea de gen și de șanse, nediscriminarea, accesibilitatea, dezvoltarea durabilă și principiul DNSH (respectarea legislației privind principiile orizontale este condiție de eligibilitate);",
+         "perioada de implementare a activităților nu depășește 31 decembrie 2029;",
+         "cheltuielile nu sunt angajate înainte de 1 ianuarie 2021;",
+         "proiectul nu este finanțat din alte resurse publice nerambursabile;",
+         "valoarea proiectului se încadrează în limitele din instrucțiune, iar bugetul este complet și corelat cu activitățile, resursele și indicatorul asumat."
+        ]
+       },
+       {
+        "p": "**Indicator de realizare:** 9SO3 - Personal finanțat de FEDR și Fondul de coeziune (număr)."
+       },
+       {
+        "p": "Planul de monitorizare cuprinde indicatorii de etapă; primul poate fi stabilit la un interval de o lună, dar nu mai mult de 6 luni, de la începerea implementării (dacă implementarea începe înainte de semnarea deciziei, se raportează la data semnării)."
+       }
+      ]
+     },
+     {
+      "titlu": "Activități eligibile",
+      "blocuri": [
+       {
+        "ul": [
+         "asigurarea funcționării sistemului de management și control pentru implementarea și monitorizarea eficientă a PRSM - domeniul de intervenție 180 (pregătire, implementare, monitorizare și control)."
+        ]
+       },
+       {
+        "p": "**Nu sunt eligibile** în acest apel activitățile din domeniile de intervenție 179 (informare și comunicare), 181 (evaluare și studii, culegere de date) și 182 (consolidarea capacității autorităților, beneficiarilor și partenerilor)."
+       }
+      ]
+     },
+     {
+      "titlu": "Cheltuieli eligibile",
+      "blocuri": [
+       {
+        "p": "Conform HG nr. 873/2022; data de la care cheltuielile sunt eligibile este 1 ianuarie 2021. Bugetul are costuri directe și indirecte (tipurile menționate în instrucțiune sunt exemplificative):"
+       },
+       {
+        "b": "Costuri directe - cheltuieli salariale"
+       },
+       {
+        "ul": [
+         "salarii și contribuții obligatorii aferente (raporturi de serviciu/de muncă, potrivit CIM/CCM și legislației) pentru personalul implicat în implementarea PRSM 2021-2027, inclusiv personalul suport și închiderea POR 2014-2020;",
+         "drepturile salariale ale echipei/echipelor de implementare a proiectelor finanțate prin Facilitatea de Asistență Tehnică ELENA (documentații tehnico-economice pentru eficiența energetică a clădirilor din regiune și verificarea tehnică a acestora);",
+         "condiție: plata în perioada de implementare a proiectului și să nu fi fost decontate anterior în alte proiecte."
+        ]
+       },
+       {
+        "b": "Costuri indirecte - rată forfetară"
+       },
+       {
+        "p": "40% aplicată costurilor directe eligibile cu personalul; acoperă toate celelalte cheltuieli necesare activităților eligibile. Se calculează la totalul capitolului 1 „Cheltuieli de personal” și se recalculează la fiecare cerere de rambursare."
+       },
+       {
+        "p": "Gradul de implicare a personalului se demonstrează prin fișe colective de prezență, transmise cu cererile de rambursare, împreună cu documentul centralizator al personalului. Achizițiile se atribuie potrivit Legii nr. 98/2016."
+       }
+      ]
+     },
+     {
+      "titlu": "Cheltuieli neeligibile",
+      "blocuri": [
+       {
+        "ul": [
+         "cheltuielile prevăzute la art. 64 din Regulamentul (UE) 2021/1060;",
+         "cheltuielile în sprijinul relocării (art. 66 din Regulamentul (UE) 2021/1060) și cele excluse prin art. 7 alin. (1), (4) și (5) din Regulamentul (UE) 2021/1058;",
+         "achiziția de echipamente, autovehicule sau mijloace de transport second-hand;",
+         "amenzi, penalități, cheltuieli de judecată și de arbitraj;",
+         "cheltuielile peste plafoanele sau excluse de la finanțare de către AM prin ghid;",
+         "cheltuielile din operațiunile care intră sub incidența art. 63 alin. (6) din Regulamentul (UE) 2021/1060, cu excepția situațiilor de la art. 20 alin. (1) lit. b);",
+         "cheltuielile devenite neeligibile, proporțional, în situațiile de la art. 65 alin. (1) și (2) care afectează caracterul durabil;",
+         "cheltuielile pentru activitățile din domeniile de intervenție 179, 181 și 182."
+        ]
+       }
+      ]
+     },
+     {
+      "titlu": "Durata maximă de implementare",
+      "blocuri": [
+       {
+        "p": "Durata proiectului: minimum 1 lună, maximum 24 de luni, fără a depăși 31 decembrie 2029. Durata deciziei de finanțare include și activitățile realizate înainte de depunerea cererii; perioada de procesare a cererii de rambursare finale și a plății nu se include în implementare."
+       },
+       {
+        "p": "**Durabilitate:** timp de 5 ani de la efectuarea plății finale, solicitantul nu trebuie să înceteze sau să transfere activitatea în afara regiunii și nici să facă modificări substanțiale care subminează obiectivele proiectului."
+       }
+      ]
+     },
+     {
+      "titlu": "Criterii de selecție/ departajare",
+      "blocuri": [
+       {
+        "p": "Apel necompetitiv, cu un singur solicitant eligibil: nu există punctaj, prag de calitate sau departajare. Proiectele se depun în termenul apelului și în limita alocării."
+       },
+       {
+        "ul": [
+         "respectarea cerințelor administrative și de eligibilitate se asumă prin Declarația unică, depusă odată cu cererea de finanțare;",
+         "evaluarea tehnică și financiară se face pe baza unui criteriu unic (Da/Nu), prin Anexa - Grila de verificare ETF: „Activitățile propuse prin proiect sunt eligibile în conformitate cu activitățile menționate în secțiunea 4.2.1 din Instrucțiune?”;",
+         "în contractare, dovezile se prezintă în 15 zile lucrătoare de la solicitare și se verifică după Grila de verificare a eligibilității în etapa de contractare; netransmiterea unui document obligatoriu poate conduce la respingere;",
+         "proiectele respinse sau retrase pot fi redepuse în cadrul apelului, în termenul de depunere."
+        ]
+       },
+       {
+        "p": "Contestația se depune în 30 de zile calendaristice de la comunicarea rezultatului/deciziei de respingere prin MySMIS2021 și se soluționează în 30 de zile calendaristice de la înregistrare."
+       },
+       {
+        "p": "**Documente în etapa de contractare:** documentele statutare (hotărârea de înființare, organigramă, statut, ROF etc.); documentele privind reprezentarea și identitatea reprezentantului legal/împuternicitului; documentele privind dreptul asupra sediilor; certificatele de atestare fiscală (buget local și buget consolidat); certificatul de cazier fiscal al solicitantului; cazierul judiciar și cazierul fiscal ale reprezentantului/împuternicitului; declarația DNSH; planul de monitorizare a indicatorilor de etapă; graficul cererilor de prefinanțare/plată/rambursare."
+       }
+      ]
+     }
+    ]
+   }
   }
  ]
 }
