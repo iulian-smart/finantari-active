@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-13T10:23:57+02:00",
+ "actualizat": "2026-12-14T10:23:51+02:00",
  "sursa": "Centrul de Dezvoltare SMART",
  "apeluri": [
   {
@@ -5828,7 +5828,183 @@
    "suma": "300.000 – 10.000.000 EUR valoare eligibilă",
    "descriere": "Apelul sprijină investițiile unităților administrativ-teritoriale în capacități de producere a energiei din surse regenerabile, ca etapă pregătitoare pentru constituirea comunităților de energie în județele de tranziție justă, în cadrul acțiunii pentru energie verde accesibilă.",
    "termen": "2027-01-28",
-   "url": "https://mfe.gov.ro/ghiduri_ptj/ghidului-solicitantului-pentru-actiunea-energie-verde-accesibila-si-mobilitate-nepoluanta-componenta-dezvoltarea-surselor-de-energie-regenerabila-in-perspectiva-crearii/"
+   "url": "https://mfe.gov.ro/ghiduri_ptj/ghidului-solicitantului-pentru-actiunea-energie-verde-accesibila-si-mobilitate-nepoluanta-componenta-dezvoltarea-surselor-de-energie-regenerabila-in-perspectiva-crearii/",
+   "sinteza": {
+    "program": "Programul Dezvoltare Durabilă și Tranziție Justă 2021-2027 (Programul Tranziție Justă) - acțiunea „Energie verde accesibilă și mobilitate nepoluantă”",
+    "obiectiv": "Obiectiv specific JSO 8.1 (FTJ) - apeluri PTJ/830/PTJ_P1 (Gorj), PTJ/831/PTJ_P2 (Hunedoara și ITI Valea Jiului), PTJ/832/PTJ_P3 (Dolj), PTJ/833/PTJ_P4 (Galați), PTJ/834/PTJ_P5 (Prahova), PTJ/835/PTJ_P6 (Mureș)",
+    "perioada": "25.02.2026, ora 17:00 - 28.01.2027, ora 17:00",
+    "sectiuni": [
+     {
+      "titlu": "Cui se adresează",
+      "blocuri": [
+       {
+        "p": "Unităților administrativ-teritoriale (județ, municipiu, oraș, comună) din județele Gorj, Hunedoara, Dolj, Galați, Prahova și Mureș, individual sau în parteneriat cu Consiliul Județean ori cu alte UAT-uri. În cazul parteneriatului, liderul trebuie să fie obligatoriu UAT județul."
+       },
+       {
+        "p": "Gospodăriile individuale pot fi incluse în proiect (pe baza unei Liste de angajament realizate de UAT printr-o procedură transparentă și deschisă), dar unicul solicitant este UAT; gospodăriile nu sunt parte în contractul de finanțare."
+       },
+       {
+        "p": "Un solicitant poate depune o singură cerere de finanțare, în cadrul unui singur apel dintre cele care fac obiectul ghidului. Apelul este competitiv, cu termen-limită de depunere, prin MySMIS2021/SMIS2021+."
+       }
+      ]
+     },
+     {
+      "titlu": "Finanțare",
+      "blocuri": [
+       {
+        "p": "Alocarea totală orientativă (UE + buget de stat) este de 170.000.000 euro, din care:"
+       },
+       {
+        "ul": [
+         "Prioritatea 1 Gorj: 37.874.924 euro;",
+         "Prioritatea 2 Hunedoara: 23.687.441 euro;",
+         "ITI Valea Jiului: 12.754.775 euro;",
+         "Prioritatea 3 Dolj: 30.527.703 euro;",
+         "Prioritatea 4 Galați: 22.453.108 euro;",
+         "Prioritatea 5 Prahova: 24.745.441 euro;",
+         "Prioritatea 6 Mureș: 17.956.608 euro."
+        ]
+       },
+       {
+        "p": "Valoarea finanțării nerambursabile solicitate pentru un proiect: minimum 300.000 euro și maximum 10.000.000 euro (curs InforEuro din luna deschiderii apelului)."
+       },
+       {
+        "p": "Finanțarea nerambursabilă este de 98% din valoarea totală eligibilă (85% Fondul pentru Tranziție Justă și 13% buget de stat). Cofinanțarea proprie este de minimum 2% din cheltuielile eligibile; în parteneriat se aplică fiecărui membru pentru cheltuielile sale eligibile. Solicitantul acoperă și cheltuielile neeligibile."
+       },
+       {
+        "p": "Capacitățile care depășesc necesarul de consum stabilit prin analiză implică ajutor de stat și nu sunt eligibile."
+       }
+      ]
+     },
+     {
+      "titlu": "Criterii de eligibilitate solicitanți",
+      "blocuri": [
+       {
+        "ul": [
+         "solicitantul, reprezentantul legal și partenerii nu se află în situațiile de excludere din Declarația unică;",
+         "drept de proprietate publică/privată, administrare, folosință sau superficie asupra imobilelor (clădiri publice), dovedit cel târziu la semnarea contractului; pentru gospodării, dreptul de proprietate al persoanei domiciliate în locația respectivă;",
+         "la depunere, imobilele care implică lucrări sunt libere de sarcini sau interdicții ce afectează implementarea, nu fac obiectul unor litigii privind dreptul invocat și nici al revendicărilor;",
+         "drepturile asupra imobilelor acoperă perioada de durabilitate de 5 ani de la plata finală;",
+         "prin Declarația unică și hotărârea de consiliu se asigură contribuția proprie de minimum 2%, cheltuielile neeligibile, resursele pentru implementare și menținerea investiției 5 ani;",
+         "menținerea parametrilor energetici asumați minimum 5 ani după implementare;",
+         "obligația de a crea comunitatea de energie regenerabilă, ca entitate juridică operațională, cel târziu până la finalul perioadei de durabilitate (nu mai târziu de încheierea programului)."
+        ]
+       }
+      ]
+     },
+     {
+      "titlu": "Criterii de eligibilitate proiect",
+      "blocuri": [
+       {
+        "ul": [
+         "capacitățile de producție și clădirile cuprinse în proiect sunt în zona apelului; apelul Hunedoara exclude UAT-urile din ITI Valea Jiului (Uricani, Lupeni, Vulcan, Aninoasa, Petroșani, Petrila), care au apel dedicat. Capacitățile se pot amplasa pe teritoriul UAT județ solicitant sau al oricărui membru al parteneriatului, în cele 6 județe;",
+         "acțiunea A (capacități pentru clădiri publice) este obligatorie; acțiunea B (gospodării individuale) este opțională și punctată suplimentar. Ghidul conține și o formulare potrivit căreia proiectele „pot cuprinde una sau ambele acțiuni” (secțiunea 5.1.2), față de secțiunea 3.6, care cere cel puțin acțiunea A;",
+         "putere instalată pentru clădiri publice: peste 0,2 MW și cel mult 1 MW energie electrică (orientativ; nu se aplică parteneriatelor);",
+         "pentru gospodării: minimum 3 kW și maximum 10 kW capacitate netă electrică pentru fiecare gospodărie;",
+         "stocarea este obligatorie în fiecare dintre acțiunile A și B, între 15% și 30% din valoarea finanțării acordate; proiectele doar de stocare nu sunt eligibile;",
+         "dimensionare după necesarul de consum din ultimele 12 luni pentru fiecare loc de consum (Lista de angajament / analiza energetică);",
+         "aviz tehnic de racordare (ATR) pentru fiecare loc de consum, depus cu cererea (în situații temeinic justificate, până la semnarea contractului);",
+         "proiectul nu este încheiat fizic sau implementat integral la depunere și nu a beneficiat de finanțare publică în ultimii 5 ani pentru aceleași activități pe aceeași infrastructură;",
+         "clădirile pe care se amplasează sistemele nu sunt în clasa I sau II de risc seismic (pentru cele cu peste 2 niveluri, expertiză tehnică) și nu sunt provizorii; clădirile gospodăriilor nu sunt industriale, ateliere sau agricole și sunt utilizate cel puțin 4 luni pe an;",
+         "respectarea principiului DNSH și imunizarea la schimbările climatice; în cogenerare - înaltă eficiență; pompele de căldură respectă cerințele de performanță din directivele aplicabile; la biogaz - exclusiv materie organică;",
+         "pentru ITI Valea Jiului: concordanță cu strategia ITI (HG nr. 901/2022) și aviz din partea AD ITI Valea Jiului."
+        ]
+       }
+      ]
+     },
+     {
+      "titlu": "Activități eligibile",
+      "blocuri": [
+       {
+        "p": "Instalarea de mici capacități noi de producție de energie din surse regenerabile (solar, eolian, geotermal, inclusiv pompe de căldură, biogaz, excluzând biomasa) și de stocare, pentru consum propriu al clădirilor publice și al gospodăriilor din viitoarea comunitate de energie."
+       },
+       {
+        "ul": [
+         "A. realizarea/extinderea capacităților de producere în cogenerare a energiei electrice și termice din SRE;",
+         "B. realizarea/extinderea capacităților de producere a energiei electrice sau termice din SRE;",
+         "C. capacități de stocare (obligatorii, numai împreună cu A, B sau D), minimum echivalentul capacității instalate la nivelul locației;",
+         "D. activități asimilate: sistem de management al energiei (EMS), automatizări, kituri de montaj;",
+         "racordul/rețeaua între locul de producere, cel de consum și bateria de stocare, până la limita SEN (transportul prin rețeaua de distribuție doar pentru electricitate, în condiții justificate);",
+         "campanii de informare (obligatorii) și asistență pentru crearea și funcționarea comunității."
+        ]
+       },
+       {
+        "p": "Extinderea unei capacități existente se aplică doar pentru clădiri publice. Activitatea de bază reprezintă minimum 85% din bugetul eligibil. Ghidul recomandă pompe de căldură la clădiri termoizolate/eficientizate (element de prioritizare)."
+       }
+      ]
+     },
+     {
+      "titlu": "Cheltuieli eligibile",
+      "blocuri": [
+       {
+        "p": "Costuri directe (categorii din devizul general - HG nr. 907/2016):"
+       },
+       {
+        "ul": [
+         "amenajarea terenului, amenajări pentru protecția mediului, relocarea/protecția utilităților;",
+         "asigurarea utilităților necesare obiectivului;",
+         "studii, proiectare și asistență tehnică;",
+         "investiția de bază: construcții și instalații, montaj, utilaje și echipamente (cu sau fără montaj), echipamente de transport, dotări, active necorporale;",
+         "organizare de șantier; cheltuieli diverse și neprevăzute;",
+         "probe tehnologice și teste; marja de buget și rezerva de implementare pentru ajustarea de preț."
+        ]
+       },
+       {
+        "p": "Costuri indirecte: rată forfetară de 7% din costurile directe eligibile (consultanță pentru documentația de proiect și management, informare și publicitate, campanii privind comunitatea de energie)."
+       },
+       {
+        "p": "Cheltuielile sunt eligibile de la depunerea cererii de finanțare până la 31.12.2029, în condițiile ghidului. TVA este eligibilă pentru operațiunile cu cost total sub 5.000.000 euro (inclusiv TVA) sau, peste acest prag, dacă nu se recuperează conform legislației naționale."
+       }
+      ]
+     },
+     {
+      "titlu": "Cheltuieli neeligibile",
+      "blocuri": [
+       {
+        "ul": [
+         "cheltuielile prevăzute la art. 64 și art. 66 din Regulamentul (UE) 2021/1060, cele din art. 9 al Regulamentului (UE) 2021/1056 și cele afectate de nerespectarea caracterului durabil;",
+         "cheltuieli peste plafoanele stabilite prin ghid;",
+         "achiziția de autovehicule și mijloace de transport (excepție: tramvaie, troleibuze, autobuze, microbuze electrice pentru transport public și/sau al elevilor);",
+         "TVA recuperabilă; costuri administrative; cheltuieli de personal;",
+         "cheltuieli financiare (asigurări, taxe, comisioane, rate, dobânzi); contribuția în natură; amortizarea; leasing;",
+         "echipamente second-hand; amenzi, penalități, cheltuieli de judecată și arbitraj;",
+         "materiale consumabile și obiecte de inventar; mentenanță și întreținere;",
+         "investiții pe biomasă sau combustibili fosili și în rețele de distribuție/transport ale operatorilor; cheltuieli care nu corespund obiectivelor JSO 8.1."
+        ]
+       }
+      ]
+     },
+     {
+      "titlu": "Durata maximă de implementare",
+      "blocuri": [
+       {
+        "p": "Ghidul prevede o perioadă de implementare de 24 de luni de la semnarea contractului de finanțare; în cazuri temeinic justificate se poate prelungi succesiv (cu până la 6 luni), fără a depăși 31.12.2029."
+       },
+       {
+        "p": "Durabilitate: 5 ani de la efectuarea plății finale (sau termenul din regulile de ajutor de stat, oricare intervine ultimul)."
+       }
+      ]
+     },
+     {
+      "titlu": "Criterii de selecție/ departajare",
+      "blocuri": [
+       {
+        "p": "Grila are 100 de puncte: contribuția la obiectivul specific (50), maturitatea proiectului (30), sustenabilitatea (20)."
+       },
+       {
+        "ul": [
+         "pragul de calitate: minimum 50 de puncte;",
+         "pragul de excelență: 75 de puncte - proiectele care îl ating intră direct în etapa de verificare contractuală, în limita alocării, pe principiul primul depus - primul evaluat, fără a aștepta soluționarea contestațiilor;",
+         "proiectele cu minimum 50 de puncte pot fi contractate în ordinea depunerii, în limita alocării;",
+         "punctaj 0 la DNSH, imunizare climatică sau conformarea cu directivele de mediu duce la respingere;",
+         "lipsa unui document obligatoriu atrage 0 puncte la toate criteriile vizate de acesta;",
+         "la punctaj egal, departajarea se face după ordinea cronologică a depunerii în MySMIS."
+        ]
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "pids-varstnici-ingrijire-domiciliu-iti",
