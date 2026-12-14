@@ -88,6 +88,7 @@
   .b24-wait{padding:8px 8px 0}
   .b24-nota{padding:0 18px 16px;margin:0}
   .state{padding:40px 16px;text-align:center;color:var(--muted)}
+  aside.formbox{scroll-margin-top:90px}
   @media (max-width:900px){ .layout{grid-template-columns:1fr} aside.formbox{position:static} }
 </style>
 <link rel="stylesheet" href="smart-theme.css">
@@ -142,7 +143,7 @@
       B24_SIGN='v1:14:site.52bbb7cf188841b249df44434b1aacd5258d03f5537d5ff524751019792b7f9e',
       B24_LOADER='https://cdn.bitrix24.com/b38423265/crm/form/loader_14.js';
   function buildForm(r){
-    var box=el('aside','formbox'); box.setAttribute('aria-labelledby','fb-title');
+    var box=el('aside','formbox'); box.id='inscriere'; box.setAttribute('aria-labelledby','fb-title');
     var h=el('div','fb-head'); var t=el('h3',null,'Înscrie-te pentru această finanțare'); t.id='fb-title'; h.appendChild(t);
     h.appendChild(el('p',null,'Lasă-ne datele de contact, iar un consultant SMART te sună pentru a verifica eligibilitatea și pașii următori.'));
     box.appendChild(h);
@@ -263,6 +264,12 @@
       var r=rows.filter(function(x){return x&&x.id===id;})[0];
       if(!r){ state('Acest apel nu mai este în lista finanțărilor active (este posibil să fi expirat). Vezi lista actualizată.'); return; }
       render(prep(r));
+      // Link direct la formular (ex. din newsletter): apel.html?id=...#inscriere.
+      // Pagina se construiește după încărcare, așa că derulăm noi la formular, și încă o dată după ce se încarcă formularul Bitrix24.
+      if(location.hash==='#inscriere'){
+        var go=function(){ var f=document.getElementById('inscriere'); if(f) f.scrollIntoView({block:'start'}); };
+        go(); setTimeout(go,600); window.addEventListener('b24:form:init',function(){ setTimeout(go,300); });
+      }
     })
     .catch(function(){ state('Informațiile nu au putut fi încărcate acum. Reîncercați peste câteva minute.'); });
 
