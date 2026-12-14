@@ -205,7 +205,7 @@
     var facts=el('div','facts');
     var d=daysLeft(r.termen), tv=el('span');
     if(r.termen){ tv.appendChild(el('strong',null,fmt(r.termen))); var cls=d<0?'expired':d<=7?'urgent':d<=30?'soon':''; tv.appendChild(el('span','left-days '+cls, d<0?'Expirat':d===0?'Astăzi':d===1?'Mâine':d+' zile')); }
-    else tv.textContent='vezi ghidul solicitantului';
+    else tv.textContent='nedefinit';
     facts.appendChild(fact('Termen de depunere',tv));
     facts.appendChild(fact('Valoare / proiect',r.suma||'—'));
     facts.appendChild(fact('Beneficiari eligibili',r.beneficiari||'—'));

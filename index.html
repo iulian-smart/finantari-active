@@ -245,7 +245,7 @@
       if(r.regiune) c1.appendChild(el('span','c-reg',r.regiune)); tr.appendChild(c1);
       var c3=el('td','c-term');
       if(r.termen){ c3.appendChild(el('strong',null,fmt(r.termen))); c3.appendChild(el('span','left-days', d<0?'Expirat':d===0?'Astăzi':d===1?'Mâine':d+' zile')); }
-      else c3.appendChild(el('span','muted','vezi ghidul'));
+      else c3.appendChild(el('span','muted','nedefinit'));
       tr.appendChild(c3);
       var ct=el('td','c-title'); ct.appendChild(el('div',null,r.titlu));
       var more=null;
