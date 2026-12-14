@@ -55,6 +55,7 @@
   .c-reg{display:block;margin-top:5px;color:var(--muted);font-size:.8rem;white-space:normal}
   .c-term{white-space:nowrap}
   .c-term strong{display:block;font-weight:700}
+  .c-open{display:block;margin-top:4px;font-size:.74rem;color:var(--muted);white-space:normal}
   .left-days{display:inline-block;margin-top:3px;border-radius:999px;padding:1px 8px;font-size:.72rem;font-weight:700;color:#fff;background:var(--ok)}
   tr.urgent .left-days{background:var(--urgent)} tr.soon .left-days{background:var(--warn)}
   tr.expired .left-days{background:var(--muted)} tbody tr.expired > td{opacity:.6}
@@ -142,7 +143,7 @@
       <thead>
         <tr>
           <th data-key="program" aria-sort="none"><button type="button">Program / regiune <span class="arrow">↕</span></button></th>
-          <th data-key="termen" aria-sort="none"><button type="button">Termen depunere <span class="arrow">↕</span></button></th>
+          <th data-key="termen" aria-sort="none"><button type="button">Termen limită depunere <span class="arrow">↕</span></button></th>
           <th data-key="titlu" aria-sort="none"><button type="button">Titlu apel <span class="arrow">↕</span></button></th>
           <th data-key="beneficiari" aria-sort="none"><button type="button">Beneficiari eligibili <span class="arrow">↕</span></button></th>
           <th data-key="suma" aria-sort="none"><button type="button">Valoare / proiect <span class="arrow">↕</span></button></th>
@@ -244,7 +245,8 @@
       var c1=el('td','c-prog'); c1.appendChild(el('span','tag '+(TAG[r.program]||'t-reg'),r.program));
       if(r.regiune) c1.appendChild(el('span','c-reg',r.regiune)); tr.appendChild(c1);
       var c3=el('td','c-term');
-      if(r.termen){ c3.appendChild(el('strong',null,fmt(r.termen))); c3.appendChild(el('span','left-days', d<0?'Expirat':d===0?'Astăzi':d===1?'Mâine':d+' zile')); }
+      if(r.termen){ c3.appendChild(el('strong',null,fmt(r.termen))); c3.appendChild(el('span','left-days', d<0?'Expirat':d===0?'Astăzi':d===1?'Mâine':d+' zile'));
+        if(r.deschidere&&daysLeft(r.deschidere)>0) c3.appendChild(el('span','c-open','depunere de la '+dmy(r.deschidere))); }
       else c3.appendChild(el('span','muted','nedefinit'));
       tr.appendChild(c3);
       var ct=el('td','c-title'); ct.appendChild(el('div',null,r.titlu));
@@ -296,10 +298,24 @@
   });
   document.getElementById('q').addEventListener('input',function(e){state.q=e.target.value; renderTable();});
 
+
+  // Titlul fără mențiunea despre depunere („– depunere de la 02.12.2026, ora 12:00”), care se repeta cu termenul.
+  // Data de deschidere se păstrează în r.deschidere, din titlu sau din perioada de depunere a fișei.
+  var DMY=/(\d{2})\.(\d{2})\.(\d{4})/;
+  function iso(m){return m?m[3]+'-'+m[2]+'-'+m[1]:null;}
+  function prep(r){
+    var t=String(r.titlu||''), m=t.match(/\s+[–-]\s+depunere\b(.*)$/i), start=null;
+    if(m){ start=iso(m[1].match(DMY)); r.titlu=t.slice(0,m.index).trim(); }
+    var per=r.sinteza&&r.sinteza.perioada; if(!start&&per&&/^\s*\d{2}\.\d{2}\.\d{4}/.test(per)) start=iso(per.match(DMY));
+    if(start&&r.termen&&start<r.termen) r.deschidere=start;
+    return r;
+  }
+  function dmy(s){return s.slice(8,10)+'.'+s.slice(5,7)+'.'+s.slice(0,4);}
+
   fetch('data.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status); return r.json();})
     .then(function(data){
       var rows=Array.isArray(data)?data:(data.apeluri||[]);
-      state.rows=rows.filter(function(r){return r&&r.titlu&&r.url;});
+      state.rows=rows.filter(function(r){return r&&r.titlu&&r.url;}).map(prep);
       renderChips(); renderHeader(); renderStats(Array.isArray(data)?null:data); renderTable();
     })
     .catch(function(){
