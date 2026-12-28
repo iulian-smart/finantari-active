@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-27T10:23:47+02:00",
+ "actualizat": "2026-12-28T10:23:44+02:00",
  "sursa": "Centrul de Dezvoltare SMART",
  "apeluri": [
   {
@@ -5636,7 +5636,7 @@
    "beneficiari": "Întreprinderi de orice mărime și regii autonome (fără firme nou-înființate)",
    "suma": "max. 25 mil. EUR/întreprindere, nerambursabil",
    "descriere": "Sunt finanțate stațiile de reîncărcare accesibile publicului, însoțite de capacități proprii de producere a energiei din surse regenerabile și de stocare. Fiecare locație cu acces public trebuie să aibă cel puțin două puncte de încărcare în curent continuu de minimum 150 kW.",
-   "termen": "2027-01-15",
+   "termen": "2027-02-15",
    "url": "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte"
   },
   {
@@ -7539,6 +7539,601 @@
        },
        {
         "p": "La contractare, documentele se transmit în maximum 15 zile lucrătoare de la solicitare; pot avea loc vizite la fața locului pe eșantion. Contestația se depune în 30 de zile de la comunicarea rezultatului."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "prse-2-2-cladiri-publice-rurale",
+   "program": "Program Regional",
+   "regiune": "Sud-Est",
+   "titlu": "Consolidarea clădirilor publice din mediul rural – Acțiunea 2.2 (PRSE/2.2/4/2026)",
+   "beneficiari": "UAT județ și comună din mediul non-urban (Brăila, Buzău, Constanța, Galați, Vrancea)",
+   "suma": "max. 2.000.000 EUR/proiect",
+   "descriere": "Finanțează expertiza structurală pentru vulnerabilitate seismică, documentațiile tehnice (consolidare seismică și eficiență energetică, cu audit energetic înainte și după) și lucrările de consolidare structurală. Sunt eligibile și lucrări auxiliare: eficiență energetică, acces pentru persoane cu dizabilități, securitate la incendiu și protecție la radon.",
+   "termen": "2027-07-21",
+   "url": "https://regiosudest.ro/ghiduri/prioritatea-2/apeluri-active/consolidarea-cladirilor-publice-din-mediul-rural-prin-programul-regional-sud-est-2021-2027",
+   "sinteza": {
+    "program": "Programul Regional Sud-Est 2021-2027 - Prioritatea 2: O regiune cu comunități prietenoase cu mediul",
+    "obiectiv": "Obiectiv specific FEDR b(iv) - Promovarea adaptării la schimbările climatice, a prevenirii riscurilor de dezastre și a rezilienței, ținând seama de abordările ecosistemice - Acțiunea 2.2 Consolidarea clădirilor publice vulnerabile la risc seismic (apel PRSE/2.2/4/2026)",
+    "perioada": "21.01.2027, ora 10:00 - 21.07.2027, ora 14:00",
+    "sectiuni": [
+     {
+      "titlu": "Cui se adresează",
+      "blocuri": [
+       {
+        "p": "Unităților administrativ-teritoriale de tip județ sau comună, definite conform OUG nr. 57/2019 privind Codul administrativ și Legii nr. 215/2001, care realizează investiții în clădiri publice din mediul non-urban al județelor Brăila, Buzău, Constanța, Galați și Vrancea, fără arealul ITI Delta Dunării."
+       },
+       {
+        "p": "Apelul nu admite parteneriate. Un solicitant poate depune o singură cerere de finanțare, care include o singură clădire publică existentă (sau mai multe corpuri/pavilioane din aceeași localitate și același perimetru/parcelă/adresă, cu număr cadastral comun sau alăturat, tratate drept componente ale proiectului)."
+       },
+       {
+        "p": "Grup țintă: angajații instituțiilor publice/entităților publice locale care utilizează clădirile publice renovate."
+       }
+      ]
+     },
+     {
+      "titlu": "Finanțare",
+      "blocuri": [
+       {
+        "p": "Alocarea totală a apelului este de 10.000.000 euro, din care 8.500.000 euro FEDR (asigurată din alocarea Programului și din fondurile aprobate de Ministerul Finanțelor pentru supracontractare, conform OUG 133/2021, art. 15 alin. 1 lit. b)."
+       },
+       {
+        "p": "Finanțarea nerambursabilă a unui proiect este de minimum 400.000 euro și maximum 2.000.000 euro (valorile includ TVA eligibil; curs InforEuro 5,3437 lei/euro, valabil inclusiv în etapa contractuală, până la semnarea contractului)."
+       },
+       {
+        "p": "Structura de finanțare a cheltuielilor eligibile:"
+       },
+       {
+        "ul": [
+         "FEDR: maximum 85%;",
+         "bugetul de stat: maximum 10%;",
+         "contribuția proprie a solicitantului: minimum 5%."
+        ]
+       },
+       {
+        "p": "Solicitantul asigură contribuția proprie, acoperirea cheltuielilor neeligibile și celelalte sume necesare implementării. În cadrul apelului nu se aplică ajutorul de stat; proiectul nu trebuie să genereze profit în niciun an al perioadei de viață a investiției (se declară în Declarația unică și se completă macheta financiară)."
+       }
+      ]
+     },
+     {
+      "titlu": "Criterii de eligibilitate solicitanți",
+      "blocuri": [
+       {
+        "p": "Solicitantul trebuie să îndeplinească cumulativ, de la depunere și pe tot parcursul evaluării, contractării, implementării și durabilității:"
+       },
+       {
+        "ul": [
+         "să fie unitate administrativ-teritorială județ sau comună, cu investiția în mediul non-urban;",
+         "să nu se afle în situațiile de excludere din Declarația unică (valabil și pentru reprezentanții legali);",
+         "să dețină drepturi reale asupra imobilului (clădire și teren) la depunere și pe o perioadă de minimum 5 ani de la plata finală, cu drept de execuție a lucrărilor de construcții; se acceptă înscrierea provizorie în cartea funciară doar a dreptului de proprietate, cu extras de carte funciară cu înscriere definitivă până la contractare;",
+         "imobilul să fie liber de sarcini incompatibile cu proiectul (garanțiile reale, de ex. ipoteca, sunt incompatibile), să nu facă obiectul litigiilor sau revendicărilor privind dreptul invocat, nu mai târziu de semnarea contractului de finanțare; dreptul de administrare înscris în cartea funciară nu este considerat sarcină;",
+         "să poată asigura caracterul durabil al investiției (art. 65 din Regulamentul (UE) 2021/1060): menținerea investiției și a dreptului real, minimum 5 ani de la plata finală;",
+         "să aibă capacitatea financiară de a asigura contribuția proprie (minimum 5% din cheltuielile eligibile), cheltuielile neeligibile, resursele pentru implementare în condițiile rambursării ulterioare și costurile de funcționare și întreținere pe perioada de durabilitate."
+        ]
+       }
+      ]
+     },
+     {
+      "titlu": "Criterii de eligibilitate proiect",
+      "blocuri": [
+       {
+        "p": "Proiectul trebuie să îndeplinească cumulativ, printre altele, următoarele condiții:"
+       },
+       {
+        "ul": [
+         "clădirea expertizată tehnic conform P 100-3/2019 să fie încadrată prin raport de expertiză în clasa de risc seismic RsI sau RsII; după intervenție, clădirea RsI trebuie să poată fi încadrată cel puțin în RsIII, iar cea RsII cel puțin în RsIV;",
+         "fiecare componentă (clădire) să cuprindă obligatoriu lucrări de consolidare seismică, însoțite de lucrări de creștere a eficienței energetice, pe baza unui audit energetic (obligatoriu inclusiv pentru punctarea criteriului 10 din grilă);",
+         "clădirea să fie independentă structural, cu suprafață utilă totală de minimum 250 mp, și proiectul să vizeze întreaga clădire (nu doar o unitate de clădire);",
+         "clădirea să nu fie lăcaș de cult, construcție provizorie (utilizare sub 2 ani), clădire industrială, atelier sau clădire agricolă, locuință colectivă (cu excepțiile din ghid: locuințe sociale, centre de cazare/primire pentru străini și azilanți, clădiri cu servicii sociale deținute de UAT comună); nu sunt eligibile clădirile cu servicii sociale de tip rezidențial și cele ale unităților de învățământ special;",
+         "dacă clădirea este clasată/în curs de clasare ca monument istoric sau în zonă protejată: avizul Ministerului Culturii (sau al serviciilor deconcentrate) pentru documentația tehnico-economică este obligatoriu la depunere;",
+         "spațiile închiriate/date în folosință gratuită/concesionate altor persoane juridice să respecte condițiile ghidului (selecție transparentă, limita de suprafață de 10% sau 20% din suprafața utilă, tabel centralizator, declarația ocupantului);",
+         "investiția să nu fie finalizată fizic (recepție la terminarea lucrărilor) înainte de depunere; contractele de achiziție publică să fie încheiate după 01.01.2021; după emiterea ordinului de începere a lucrărilor să nu existe alte fonduri publice decât cele proprii;",
+         "clădirea să nu fi beneficiat de finanțare publică în ultimii 5 ani pentru aceleași lucrări și să nu se afle în perioada de garanție pentru acestea (evitarea dublei finanțări);",
+         "valoarea proiectului să se încadreze în limitele de 400.000 - 2.000.000 euro finanțare nerambursabilă;",
+         "să nu fie proiecte cu lucrări fără autorizație de construire sau doar lucrări de întreținere/reparații/mentenanță;",
+         "respectarea principiilor privind dezvoltarea durabilă, egalitatea de șanse, nediscriminarea și accesibilitatea, a DNSH și a cerințelor de imunizare la schimbările climatice; măsuri de comunicare și vizibilitate conform Regulamentului (UE) 2021/1060;",
+         "indicatori obligatorii: 8S5 - clădiri publice care beneficiază de lucrări de consolidare (mp, țintă > 0) și 8S7 - utilizatori ai clădirilor consolidate (persoane, țintă ≥ 1)."
+        ]
+       }
+      ]
+     },
+     {
+      "titlu": "Activități eligibile",
+      "blocuri": [
+       {
+        "b": "Activități care constituie activitatea de bază (minimum 50% din bugetul eligibil):"
+       },
+       {
+        "ul": [
+         "evaluarea structurală a clădirii pentru stabilirea nivelului de vulnerabilitate seismică;",
+         "elaborarea documentației tehnice pentru consolidare seismică și eficientizare energetică, inclusiv audit energetic ex-ante/post intervenție;",
+         "consolidare structurală, conform expertizelor tehnice, pentru clădiri încadrate în clasele de risc seismic RsI sau RsII: intervenții cu menținerea configurației și funcțiunii existente, intervenții cu modificarea configurației/funcțiunii (reducerea numărului de niveluri, înlăturarea unor porțiuni cu comportare defavorabilă) și, după caz, îmbunătățirea terenului de fundare."
+        ]
+       },
+       {
+        "b": "Activități auxiliare:"
+       },
+       {
+        "ul": [
+         "lucrări de creștere a eficienței energetice (măsuri obligatorii în proiect, pentru respectarea principiului DNSH);",
+         "alte activități auxiliare: acces pentru persoane cu dizabilități, securitate la incendiu, igienă, sănătate și mediu, siguranță și accesibilitate în exploatare, protecție împotriva zgomotului, utilizare sustenabilă a resurselor naturale, protecție împotriva radiației radon. Cheltuielile aferente se evidențiază într-un deviz pe obiect distinct."
+        ]
+       }
+      ]
+     },
+     {
+      "titlu": "Cheltuieli eligibile",
+      "blocuri": [
+       {
+        "p": "Categoriile și plafoanele sunt detaliate în Anexa 5 la ghid (Lista cheltuielilor eligibile). Costuri directe, pe capitole ale devizului general:"
+       },
+       {
+        "ul": [
+         "cap. 1 - amenajarea terenului, amenajări pentru protecția mediului, relocarea/protecția utilităților;",
+         "cap. 2 - asigurarea utilităților necesare obiectivului;",
+         "cap. 3 - proiectare și asistență tehnică: studii, avize/acorduri/autorizații, expertiză tehnică, audit energetic și certificare energetică, proiectare, asistență tehnică și dirigenție de șantier; eligibile cumulat în limita a 5% din cap. 4 (cu excepția subcap. 3.6 și 3.7);",
+         "cap. 4 - investiția de bază: construcții și instalații, montaj, utilaje și echipamente, dotări, active necorporale;",
+         "cap. 5 - organizare de șantier; cheltuieli diverse și neprevăzute (maximum 10% din cap. 1, 2 și 4);",
+         "cap. 7 - marja de buget (maximum 10%) și rezerva pentru ajustarea de preț (maximum 5% din cap. 1, 2 și 4), în limitele din ghid."
+        ]
+       },
+       {
+        "p": "Costuri indirecte, ca rată forfetară de maximum 5% din costurile directe eligibile (consultanță/management de proiect și achiziții, salarii UIP, informare și publicitate, audit financiar, cheltuieli administrative)."
+       },
+       {
+        "p": "TVA este eligibilă pentru operațiunile cu cost total sub 5.000.000 euro (inclusiv TVA), dacă nu este finanțată și din alte fonduri publice, sau pentru cele peste 5.000.000 euro, dacă este nerecuperabilă conform legii."
+       }
+      ]
+     },
+     {
+      "titlu": "Cheltuieli neeligibile",
+      "blocuri": [
+       {
+        "p": "Nu sunt eligibile, printre altele:"
+       },
+       {
+        "ul": [
+         "cheltuielile neeligibile din art. 10 din HG nr. 873/2022 și art. 64 din Regulamentul (UE) 2021/1060, cele care afectează durabilitatea (art. 65) sau privesc relocarea (art. 66), cele excluse conform art. 7 din Regulamentul (UE) 2021/1058;",
+         "cheltuielile peste plafoanele din ghid; cele angajate și plătite înainte de 01.01.2021;",
+         "costurile de funcționare și întreținere (probe tehnologice, teste);",
+         "lucrări de reabilitare termică la clădirea centralei termice (suprafață utilă până la 250 mp), investiții în alte corpuri anexă existente, repararea/înlocuirea cazanului sau arzătorului, construcții noi pentru centrale termice sau cerute de ISU (bazine de apă, stații de pompare, platforme betonate);",
+         "lifturi exterioare în cazuri neargumentate tehnic/funcțional/arhitectural;",
+         "sisteme de încălzire pe bază de combustibili fosili (cu excepțiile din Regulamentul (UE) 2021/1058) sau biomasă;",
+         "TVA aferentă cheltuielilor neeligibile și TVA deductibilă; cheltuieli financiare (prime de asigurare, taxe, comisioane, dobânzi);",
+         "contribuția în natură, amortizarea, leasingul, echipamentele second-hand, amenzile și penalitățile, consumabilele;",
+         "bunuri cu valoare fiscală sub plafonul pentru mijloace fixe amortizabile."
+        ]
+       }
+      ]
+     },
+     {
+      "titlu": "Durata maximă de implementare",
+      "blocuri": [
+       {
+        "p": "Perioada de implementare a activităților proiectului (inclusiv cele realizate înainte de depunere) nu poate depăși 31 decembrie 2029; nu include procesarea cererii finale de rambursare și efectuarea plății aferente."
+       },
+       {
+        "p": "Perioada de durabilitate: minimum 5 ani de la efectuarea plății finale către beneficiar, perioadă în care se mențin investiția și dreptul real asupra imobilului."
+       }
+      ]
+     },
+     {
+      "titlu": "Criterii de selecție/ departajare",
+      "blocuri": [
+       {
+        "p": "Apelul este competitiv, cu termen limită de depunere. Evaluarea tehnică și financiară se face pe baza grilei din Anexa 6 (100 puncte: Secțiunea I - 91 puncte; Secțiunea II - 9 puncte, criterii obligatorii) și include vizită pe teren la toate proiectele. Pragul de calitate este de 50 de puncte; cererile sub 50 de puncte sunt respinse."
+       },
+       {
+        "p": "Notarea cu 0 (zero) a oricărui criteriu sau oricărei opțiuni din Secțiunea II (criteriile 6-10) duce la respingerea proiectului. De asemenea, un proiect cu suprafață utilă totală sub 250 mp, sau cu clădire neîncadrată în RsI/RsII (subcriteriul de risc seismic), este declarat neeligibil."
+       },
+       {
+        "p": "Prag de excelență (conform ghidului): se contractează proiectele care obțin minimum 70 de puncte și nu au fost notate cu 0, în limita alocării apelului, în ordinea depunerii cererilor. Cererile cu punctaj între 50 și 70 de puncte sunt ordonate descrescător după punctaj (după soluționarea contestațiilor) și intră în contractare în limita alocării disponibile."
+       },
+       {
+        "p": "În cazul punctajelor egale, departajarea se face succesiv după:"
+       },
+       {
+        "ul": [
+         "punctajul obținut la criteriul 1 - Contribuția proiectului la realizarea obiectivului specific;",
+         "punctajul obținut la criteriul 4 - Gradul de pregătire/maturitate al proiectului."
+        ]
+       },
+       {
+        "p": "Contestațiile se depun în MySMIS2021 în maximum 30 de zile lucrătoare de la comunicarea rezultatului evaluării."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "prse-2-2-elena-cladiri-publice-consolidare",
+   "program": "Program Regional",
+   "regiune": "Sud-Est",
+   "titlu": "Consolidarea clădirilor publice prin ELENA – Acțiunea 2.2 (PRSE/2.2/3/2026, necompetitiv)",
+   "beneficiari": "Entități publice din Brăila, Constanța, Galați cu acord de parteneriat SEEE-PB",
+   "suma": "400.000 – 10.000.000 EUR/proiect",
+   "descriere": "Finanțează expertiza structurală pentru vulnerabilitate seismică, documentațiile tehnice pentru consolidare seismică și eficiență energetică (cu audit energetic înainte și după), consolidarea structurală și lucrările auxiliare: eficiență energetică, acces pentru persoane cu dizabilități și securitate la incendiu.",
+   "termen": "2027-04-22",
+   "url": "https://regiosudest.ro/ghiduri/prioritatea-2/apeluri-active/consolidarea-cladirilor-publice-prin-programul-regional-sud-est-2021-2027-finantat-prin-instrumentul-financiar-elena",
+   "sinteza": {
+    "program": "Programul Regional Sud-Est 2021-2027 - Prioritatea 2: O regiune cu comunități prietenoase cu mediul",
+    "obiectiv": "Obiectiv de politică 2, Obiectiv specific b (iv) - Promovarea adaptării la schimbările climatice, a prevenirii riscurilor de dezastre și a rezilienței, ținând seama de abordările ecosistemice - Acțiunea 2.2 Consolidarea clădirilor aflate în risc seismic (apel PRSE/2.2/3/2026, dedicat proiectelor cu documentația tehnică pregătită prin proiectul ELENA „Eficiența Energetică pentru Clădiri Publice din Regiunea Sud-Est (SEEE-PB)”)",
+    "perioada": "22.01.2027, ora 10:00 - 22.04.2027, ora 14:00 (apel lansat la 22.12.2026)",
+    "sectiuni": [
+     {
+      "titlu": "Cui se adresează",
+      "blocuri": [
+       {
+        "p": "Entităților publice care au încheiat Acorduri de Parteneriat în cadrul proiectului „Eficiența Energetică pentru Clădiri Publice din Regiunea Sud-Est (SEEE-PB)”, finanțat prin instrumentul ELENA (Orizont 2020), din județele Brăila, Constanța și Galați, din următoarele categorii:"
+       },
+       {
+        "ul": [
+         "autorități și instituții publice locale: unități administrativ-teritoriale (comună, oraș, municipiu, județ) și instituții/servicii publice de interes local sau județean finanțate din bugetul local;",
+         "instituții de învățământ de stat (preșcolar, primar și secundar, profesional și tehnic, universitar);",
+         "parteneriate între entitățile de mai sus."
+        ]
+       },
+       {
+        "p": "Investițiile se pot realiza în mediul urban și rural. Nu există restricții cu privire la numărul partenerilor, iar un solicitant poate depune mai multe cereri de finanțare."
+       }
+      ]
+     },
+     {
+      "titlu": "Finanțare",
+      "blocuri": [
+       {
+        "p": "Tip de apel: necompetitiv, cu depunere la termen (cereri depuse în MySMIS2021). Forma de sprijin: grant individual."
+       },
+       {
+        "p": "Alocarea totală a apelului este de 30.000.000 euro (28.333.333,33 euro FEDR + 1.666.666,67 euro buget de stat), din care alocarea indicativă pentru fiecare dintre județele Brăila, Constanța și Galați este de 10.000.000 euro (9.444.444,44 euro FEDR + 555.555,56 euro buget de stat). Proiectele se evaluează și se contractează în limita alocării județului în care este localizată investiția."
+       },
+       {
+        "p": "Valoarea finanțării nerambursabile a unui proiect: minimum 400.000 euro și maximum 10.000.000 euro (valorile includ TVA eligibil; curs InforEuro de 5,3437 lei/euro, din luna publicării versiunii aprobate a ghidului)."
+       },
+       {
+        "p": "Rata de cofinanțare: FEDR maximum 85%, buget de stat maximum 5%, contribuția solicitantului minimum 10% din cheltuielile eligibile. Solicitantul acoperă integral cheltuielile neeligibile și resursele necesare implementării; în parteneriat, ratele se aplică fiecărui partener pentru cheltuielile sale eligibile."
+       },
+       {
+        "p": "Nu se aplică ajutorul de stat; solicitantul declară (în Declarația unică) că proiectul nu generează profit în niciun an al perioadei de viață a investiției."
+       }
+      ]
+     },
+     {
+      "titlu": "Criterii de eligibilitate solicitanți",
+      "blocuri": [
+       {
+        "p": "Solicitantul (și partenerii) trebuie să îndeplinească următoarele condiții, asumate prin Declarația unică la depunere și dovedite prin documente în etapa de contractare:"
+       },
+       {
+        "ul": [
+         "să fie entitate publică din categoriile eligibile, cu Acord de Parteneriat în proiectul ELENA SEEE-PB, din județele Brăila, Constanța sau Galați;",
+         "să dețină (în baza unui drept real prevăzut de ghid, inclusiv administrare) și să ocupe/urmeze să ocupe clădirea sau să o dețină pentru a fi ocupată până la finalul implementării de entități eligibile și/sau autorități publice centrale; în parteneriat, cel puțin un partener deține clădirea;",
+         "să aibă drept real asupra imobilului (clădire și teren) la depunere și pe minimum 5 ani de la plata finală, cu drept de execuție a lucrărilor de construcții; la contractare imobilul trebuie să fie liber de sarcini, garanții, litigii și revendicări incompatibile cu proiectul (ipoteca este considerată incompatibilă); se acceptă înscrierea provizorie în cartea funciară doar a dreptului de proprietate, cu extras CF definitiv până la contractare;",
+         "să nu se încadreze în situațiile de excludere din Declarația unică (solicitantul și reprezentanții legali);",
+         "să aibă capacitatea financiară de a asigura contribuția proprie (minimum 10%), cheltuielile neeligibile, fluxul de numerar pentru rambursare și costurile de funcționare și întreținere pe perioada de durabilitate;",
+         "să asigure caracterul durabil al investiției conform art. 65 din Regulamentul (UE) 2021/1060 (menținerea investiției 5 ani de la plata finală);",
+         "în parteneriat: acord de parteneriat cu conținutul minim din OUG 133/2021 (Anexa 3), liderul indicat clar; criteriile de eligibilitate se aplică și partenerilor."
+        ]
+       }
+      ]
+     },
+     {
+      "titlu": "Criterii de eligibilitate proiect",
+      "blocuri": [
+       {
+        "p": "Proiectul trebuie să îndeplinească cumulativ, printre altele:"
+       },
+       {
+        "ul": [
+         "documentația tehnică a fost pregătită prin Acordul de Parteneriat din proiectul ELENA SEEE-PB;",
+         "o cerere de finanțare include o singură clădire publică existentă; mai multe corpuri/pavilioane din aceeași localitate, perimetru/parcelă/adresă (număr cadastral comun sau alăturat) pot fi componente ale aceluiași proiect;",
+         "clădirea este încadrată prin raport de expertiză tehnică (P 100-3/2019) în clasa de risc seismic RsI sau RsII; după intervenție, clădirile RsI trebuie să ajungă cel puțin în RsIII, iar cele RsII în RsIV;",
+         "fiecare componentă (clădire) include lucrări de consolidare seismică însoțite de lucrări de creștere a eficienței energetice pe baza unui audit energetic (excepție: măsurile de eficiență energetică din proiecte depuse/contractate în Acțiunea 2.1 B, apel PRSE/2.1/B/2/2026, pentru aceleași entități ELENA); măsurile se fundamentează în expertiza tehnică și auditul energetic și se detaliază în SF/PT;",
+         "clădirea este independentă structural, are suprafața utilă totală de minimum 250 mp, iar proiectul nu vizează doar o unitate de clădire (parte, etaj sau apartament);",
+         "valoarea finanțării nerambursabile este între 400.000 și 10.000.000 euro;",
+         "investiția nu este finalizată fizic (recepția la terminarea lucrărilor) înainte de depunere; contractele de achiziție publică au fost încheiate după 01.01.2021; după ordinul de începere a lucrărilor nu s-au folosit alte fonduri publice, în afara fondurilor proprii;",
+         "clădirea nu a beneficiat de finanțare publică în ultimii 5 ani pentru aceleași lucrări (evitarea dublei finanțări) și nu s-a aflat în perioada de garanție pentru acestea;",
+         "clădirea nu este lăcaș de cult, construcție provizorie (sub 2 ani), clădire industrială/agricolă sau clădire de locuit colectivă; excepții: locuințe sociale (nu ANL), centre de cazare a străinilor în custodie publică, centre pentru solicitanți de azil, clădiri cu servicii sociale aflate în patrimoniul public local, cămine ale instituțiilor de învățământ, penitenciare; nu sunt eligibile clădirile cu servicii sociale rezidențiale și cele ale unităților de învățământ special;",
+         "spațiile/unitățile închiriate, date în folosință gratuită sau concesionate altor persoane juridice neeligibile (selectate transparent și nediscriminatoriu) nu depășesc 10% (sau 20%, după caz) din suprafața utilă totală, cu tabel centralizator al ocupanților și acordul ocupanților;",
+         "clădiri monument istoric/în zone protejate: avizul Ministerului Culturii pentru măsurile propuse;",
+         "respectarea principiilor DNSH, dezvoltării durabile, egalității de șanse și accesibilității, imunizarea la schimbările climatice (Anexa 12) și măsuri de comunicare și vizibilitate;",
+         "perioada de implementare nu depășește 31 decembrie 2029."
+        ]
+       }
+      ]
+     },
+     {
+      "titlu": "Activități eligibile",
+      "blocuri": [
+       {
+        "p": "Activitatea de bază (minimum 50% din bugetul eligibil al proiectului):"
+       },
+       {
+        "ul": [
+         "evaluarea structurală a clădirii pentru stabilirea vulnerabilității seismice;",
+         "elaborarea documentației tehnice pentru consolidare seismică și eficientizare energetică, audit energetic ex-ante/post intervenție;",
+         "consolidare structurală a clădirilor încadrate în RsI sau RsII: intervenții cu menținerea sau cu modificarea configurației/funcțiunii (inclusiv reducerea numărului de niveluri sau înlăturarea unor porțiuni cu comportare defavorabilă) și, după caz, îmbunătățirea terenului de fundare."
+        ]
+       },
+       {
+        "p": "Activități auxiliare:"
+       },
+       {
+        "ul": [
+         "lucrări de creștere a eficienței energetice (măsuri obligatorii, pentru respectarea principiului DNSH);",
+         "alte activități auxiliare: acces pentru persoane cu dizabilități, securitate la incendiu, igienă, sănătate și mediu, siguranță și accesibilitate în exploatare, protecție împotriva zgomotului, utilizarea sustenabilă a resurselor naturale, protecție împotriva radonului."
+        ]
+       },
+       {
+        "p": "Nu sunt eligibile proiectele care propun exclusiv lucrări fără autorizație de construire, cele care implică doar întreținere, reparații și mentenanță, proiectele finalizate (art. 2 pct. 37 din Reg. 2021/1060) și activitățile legate de combustibili fosili (cu excepțiile din Reg. 2021/1058)."
+       }
+      ]
+     },
+     {
+      "titlu": "Cheltuieli eligibile",
+      "blocuri": [
+       {
+        "p": "Cheltuielile trebuie să respecte condițiile art. 2 din HG 873/2022 (rezonabile, necesare, plătite și înregistrate contabil, conforme cu contractul). Categoriile detaliate sunt în Anexa 5 la ghid:"
+       },
+       {
+        "ul": [
+         "cheltuieli directe: cap. 1 (amenajarea terenului, protecția mediului, relocarea utilităților), cap. 2 (utilități), cap. 3 (studii, avize, expertiză tehnică, audit energetic și certificare energetică, proiectare, asistență tehnică - dirigenție de șantier etc.), cap. 4 (investiția de bază: lucrări de construcții și instalații, montaj, utilaje și echipamente, dotări, active necorporale), cap. 5 (organizare de șantier, comisioane/cote/taxe, cheltuieli diverse și neprevăzute);",
+         "TVA: eligibilă pentru operațiuni cu cost total sub 5.000.000 euro (inclusiv TVA), dacă nu este finanțată din alte fonduri publice; peste 5.000.000 euro doar dacă este nerecuperabilă (Anexele 20.1/20.2);",
+         "costuri indirecte: rată forfetară de maximum 5% din costurile directe eligibile (consultanță/management de proiect, audit financiar, salarii UIP, informare și publicitate, cheltuieli administrative), decontate pe bază de declarație pe propria răspundere.",
+         "Plafoane: cheltuielile pentru proiectare și asistență tehnică (fără 3.6 și 3.7) maximum 5% din cap. 4; cheltuieli diverse și neprevăzute maximum 10% din cap. 1, 2 și 4; marja de buget (7.1) maximum 10%; rezerva pentru ajustarea de preț (7.2) maximum 5% din cap. 1, 2 și 4."
+        ]
+       }
+      ]
+     },
+     {
+      "titlu": "Cheltuieli neeligibile",
+      "blocuri": [
+       {
+        "p": "Printre cheltuielile neeligibile se numără:"
+       },
+       {
+        "ul": [
+         "cele prevăzute la art. 10 din HG 873/2022 și art. 64 din Reg. (UE) 2021/1060, cheltuielile peste plafoanele din ghid și cele angajate și plătite înainte de 01.01.2021;",
+         "TVA deductibilă sau aferentă cheltuielilor neeligibile; cheltuieli financiare (prime de asigurare, taxe, comisioane, dobânzi); amenzi, penalități, cheltuieli de judecată și arbitraj;",
+         "contribuția în natură, amortizarea, leasingul, echipamentele second-hand, materialele consumabile și obiectele de inventar;",
+         "costurile de funcționare și întreținere (inclusiv probe tehnologice, teste);",
+         "investiții în centrale termice și corpuri anexe (până la 250 mp) care deservesc clădirea, reparația/înlocuirea cazanului sau arzătorului, construcții noi pentru centrale termice sau cerute de ISU;",
+         "lifturi exterioare neargumentate tehnic, funcțional sau arhitectural;",
+         "sisteme de încălzire pe combustibili fosili sau biomasă (cu excepțiile din Reg. 2021/1058, art. 7 alin. 1 lit. h pct. i);",
+         "cheltuielile efectuate după finalizarea etapei de implementare a proiectului."
+        ]
+       },
+       {
+        "p": "Orice cheltuială neeligibilă apărută pe parcurs este suportată de solicitant."
+       }
+      ]
+     },
+     {
+      "titlu": "Durata maximă de implementare",
+      "blocuri": [
+       {
+        "p": "Perioada de implementare a activităților proiectului (inclusiv cele realizate înainte de depunere) nu poate depăși 31 decembrie 2029 și nu include procesarea cererii finale de rambursare și efectuarea plății aferente."
+       },
+       {
+        "p": "Perioada de durabilitate este de minimum 5 ani de la efectuarea plății finale către beneficiar, perioadă în care investiția și dreptul real asupra imobilului trebuie menținute."
+       }
+      ]
+     },
+     {
+      "titlu": "Criterii de selecție/ departajare",
+      "blocuri": [
+       {
+        "p": "Apelul este necompetitiv: evaluarea și selecția se fac în principiul „primul venit, primul evaluat”, în limita alocării județului; nu există ierarhizare comparativă a proiectelor și nu sunt prevăzute criterii de departajare sau prag de excelență. Conformitatea administrativă este verificată automat în MySMIS2021 pe baza Declarației unice, iar evaluarea tehnică și financiară include obligatoriu o vizită la locul investiției."
+       },
+       {
+        "p": "Se contractează proiectele care obțin minimum 60 de puncte din 100 în evaluarea tehnică și financiară (Anexa 6), după soluționarea contestațiilor, și care nu au fost notate cu 0 la criteriile din Secțiunea II (sau la subcriteriul 1.1 în cazul în care clădirea nu se încadrează în RsI/RsII). Secțiunea I are maximum 91 de puncte, iar Secțiunea II (criterii obligatorii) 9 puncte."
+       },
+       {
+        "p": "Respingerea sau retragerea nu împiedică redepunerea proiectului atât timp cât apelul rămâne deschis; contestația se depune în 30 de zile lucrătoare de la primirea rezultatului. Proiectele care depășesc pragul, dar nu încap în alocarea județului, sunt notificate."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "prse-5-3-campusuri-duale",
+   "program": "Program Regional",
+   "regiune": "Sud-Est",
+   "titlu": "Campusuri duale – Acțiunea 5.3 (PRSE/5.3/1/2026, necompetitiv)",
+   "beneficiari": "Parteneriate conduse de UAT (Vrancea, Galați, Buzău) cu școli, universități, DGASPC, ONG",
+   "suma": "max. 11.700.000 EUR/proiect",
+   "descriere": "Finanțează construirea și dotarea infrastructurii educaționale (săli de clasă, laboratoare, ateliere, cămine, cantine, biblioteci, săli de sport), cu accesibilitate și eficiență energetică NZEB, digitalizarea atelierelor și măsuri FSE+: consiliere, mediere, burse, orientare în carieră, desegregare.",
+   "termen": "2027-04-19",
+   "url": "https://regiosudest.ro/ghiduri/prioritatea-5/apeluri-active/campusuri-duale-dezvoltate-prin-programul-regional-sud-est-2021-2027",
+   "sinteza": {
+    "program": "Programul Regional Sud-Est 2021-2027 - Prioritatea 5: O regiune educată",
+    "obiectiv": "Obiectiv specific FEDR d (ii) - Îmbunătățirea accesului la servicii favorabile incluziunii și de calitate în educație, formare și învățare pe tot parcursul vieții prin dezvoltarea infrastructurii accesibile - Acțiunea 5.3 Dezvoltarea infrastructurii educaționale la nivelul învățământului profesional și tehnic și campusuri duale (apel PRSE/5.3/1/2026)",
+    "perioada": "18.01.2027, ora 10:00 - 19.04.2027, ora 14:00",
+    "sectiuni": [
+     {
+      "titlu": "Cui se adresează",
+      "blocuri": [
+       {
+        "p": "Liderii de proiect eligibili în acest apel sunt exclusiv UAT Municipiul Buzău, UAT Municipiul Galați și UAT Județul Vrancea, care fac parte din consorții constituite în baza Metodologiei privind constituirea consorțiilor pentru învățământ dual. Un solicitant poate depune un singur proiect în cadrul apelului."
+       },
+       {
+        "p": "Parteneri eligibili: entități (direcția de asistență socială, unități de învățământ de stat preuniversitare, instituții de învățământ superior membre ale consorțiului campusului dual, ONG-uri) cu experiență în implementarea activităților de tip FSE+ ori în domenii conexe educației și incluziunii sociale, cu rol de partener pentru derularea activităților FSE+."
+       },
+       {
+        "p": "Zona vizată: Regiunea Sud-Est, județele Buzău, Galați și Vrancea. Sunt eligibile exclusiv campusurile pentru învățământ dual din aceste județe, incluse inițial în PNRR, dar ale căror finanțări au fost ulterior denunțate și care nu mai beneficiază de finanțare PNRR, cu respectarea principiului evitării dublei finanțări."
+       }
+      ]
+     },
+     {
+      "titlu": "Finanțare",
+      "blocuri": [
+       {
+        "p": "Alocarea apelului este de 35.000.000 euro, din care 21.388.889 euro FEDR și 13.611.111 euro cofinanțare de la bugetul de stat (inclusiv din supracontractarea aprobată pentru PR SE 2021-2027)."
+       },
+       {
+        "p": "Finanțarea nerambursabilă este de minimum 3.000.000 euro și maximum 11.700.000 euro (valorile includ TVA eligibil; curs InforEuro 5,3437 lei/euro)."
+       },
+       {
+        "p": "Rata de cofinanțare din cheltuielile eligibile ale proiectului:"
+       },
+       {
+        "ul": [
+         "FEDR: 55%;",
+         "bugetul de stat: 35%;",
+         "contribuția solicitantului: minimum 10%."
+        ]
+       },
+       {
+        "p": "Solicitantul asigură contribuția proprie, acoperirea cheltuielilor neeligibile și celelalte sume necesare implementării proiectului. Sprijinul se acordă sub formă de grant individual; în acest apel nu se aplică ajutorul de stat."
+       }
+      ]
+     },
+     {
+      "titlu": "Criterii de eligibilitate solicitanți",
+      "blocuri": [
+       {
+        "p": "Solicitantul (liderul de parteneriat) și partenerii trebuie să îndeplinească condițiile de la depunere și pe toată perioada de implementare și durabilitate:"
+       },
+       {
+        "ul": [
+         "să fie UAT Municipiul Buzău, UAT Municipiul Galați sau UAT Județul Vrancea, în parteneriat, cu acord de parteneriat (Anexa 3) care stabilește rolurile, responsabilitățile, bugetul și contribuția fiecărui partener; în cazul partenerilor privați (asociații, fundații) se anexează dovada selectării transparente și raportul privind procedura de selecție;",
+         "să nu se încadreze în situațiile de excludere din Declarația unică (Anexa 4), atât solicitantul/partenerii, cât și reprezentanții lor legali;",
+         "să facă parte dintr-un consorțiu de învățământ dual (contract de parteneriat pentru constituirea consorțiului, cu unități de învățământ, instituții de învățământ superior, UAT și operatori economici) și să dețină avizul de constituire al consorțiului eliberat de Ministerul Educației și Cercetării;",
+         "să dețină un drept real asupra imobilului (teren și clădire) pe perioada de implementare și minimum 5 ani de la plata finală către beneficiar; imobilul trebuie să fie liber de sarcini incompatibile, garanții, litigii și revendicări (dovada se face cel târziu la semnarea contractului de finanțare);",
+         "să aibă capacitatea financiară de a asigura contribuția proprie (minimum 10%), cheltuielile neeligibile, resursele pentru implementare în regim de rambursare și costurile de funcționare și întreținere în perioada de durabilitate;",
+         "să asigure caracterul durabil al investiției (art. 65 din Regulamentul (UE) 2021/1060) și măsurile de tip FSE+ în implementare și durabilitate."
+        ]
+       }
+      ]
+     },
+     {
+      "titlu": "Criterii de eligibilitate proiect",
+      "blocuri": [
+       {
+        "p": "Proiectul trebuie să îndeplinească cumulativ, printre altele, următoarele condiții:"
+       },
+       {
+        "ul": [
+         "să vizeze construirea și dotarea unui campus dual nou, în mediul urban, în învățământul profesional și tehnic și/sau terțiar, în județele Buzău, Galați sau Vrancea;",
+         "să includă minimum 3 activități de tip FSE+, menținute în implementare și durabilitate (cheltuielile FSE+ sunt plafonate la maximum 15% din valoarea totală eligibilă a proiectului);",
+         "ponderea elevilor și studenților unici din grupuri vulnerabile în ruta completă de învățământ dual a consorțiului, la finalizarea implementării, să fie de minimum 25%;",
+         "valoarea finanțării nerambursabile să se încadreze între 3.000.000 și 11.700.000 euro;",
+         "perioada de implementare să nu depășească 31 decembrie 2029;",
+         "proiectul să nu fie încheiat fizic (recepție la terminarea lucrărilor) înainte de depunere; contractele de achiziție publică să fi fost încheiate după 01.01.2021;",
+         "clădirea să nu fi beneficiat de finanțare publică în ultimii 5 ani pentru aceleași lucrări și proiectul să nu beneficieze de alte fonduri publice (evitarea dublei finanțări, inclusiv față de PNRR);",
+         "autoevaluare privind segregarea școlară la nivelul unităților de învățământ din campus, însoțită de plan de acțiuni/măsuri finanțate prin proiect (plan de desegregare avizat de ISJ, dacă s-au identificat situații de segregare);",
+         "respectarea egalității de șanse, nediscriminării și accesibilității pentru persoane cu dizabilități, dezvoltării durabile, DNSH și imunizării la schimbările climatice (Anexa 11), a Cartei drepturilor fundamentale a UE și a Convenției ONU privind drepturile persoanelor cu dizabilități;",
+         "proiectul să nu genereze profit în nicio perioadă a vieții investiției (declarație în Declarația unică, plus macheta financiară);",
+         "includerea măsurilor de comunicare și vizibilitate;",
+         "avizul Ministerului Educației și Cercetării privind oportunitatea investiției sau dovada demersurilor pentru obținerea lui (avizul se prezintă obligatoriu până la finalul contractării)."
+        ]
+       },
+       {
+        "p": "Indicatori obligatorii: RCO67 (capacitatea sălilor de clasă din structurile educaționale noi sau modernizate), RCR71 (număr anual de utilizatori), 8S14 (ponderea utilizatorilor din grupuri vulnerabile/marginalizate, țintă de minimum 25%) și indicatorii suplimentari specifici apelului; țintele trebuie să fie ≥ 1 pentru RCO67 și RCR71."
+       }
+      ]
+     },
+     {
+      "titlu": "Activități eligibile",
+      "blocuri": [
+       {
+        "p": "Activități FEDR - construirea și dotarea campusurilor duale noi, din mediul urban:"
+       },
+       {
+        "ul": [
+         "infrastructura necesară pregătirii profesionale a elevilor și studenților (spații de învățământ, cazare, cantine, ateliere de practică și laboratoare, spații didactice exterioare, spații multifuncționale și de studiu colaborativ, baze sportive, săli de lectură, bibliotecă), inclusiv adaptarea pentru persoane cu mobilitate redusă/dizabilități;",
+         "clădirile noi respectă standardul NZEB, cu minimum 30% din necesarul de energie asigurat din surse regenerabile (la fața locului sau la cel mult 30 km);",
+         "dotarea campusurilor (echipamente, mobilier, digitalizarea atelierelor de practică și a laboratoarelor informatice);",
+         "acțiuni auxiliare (amenajări exterioare, rețele, branșamente, drumuri de incintă), în limita a 15% din valoarea eligibilă a cap. 1, cap. 2, cap. 4 (4.1-4.6) și cap. 5 (5.1.1)."
+        ]
+       },
+       {
+        "p": "Activități de tip FSE+ (minimum 3):"
+       },
+       {
+        "ul": [
+         "măsuri de desegregare (activități de informare în comunități vulnerabile, after-school, mediere școlară/consiliere, acces la consiliere psihopedagogică pentru elevii cu CES, sprijinirea părinților, noi servicii și materiale de învățare);",
+         "burse sociale de maximum 800 lei/lună/elev sau student vulnerabil care participă la învățământul dual;",
+         "consiliere și orientare profesională pentru inserția pe piața muncii;",
+         "promovarea de bune practici (inclusiv transnațional) și alte măsuri de incluziune și formare pentru echipele manageriale."
+        ]
+       },
+       {
+        "p": "Personalul pentru activitățile FSE+ (asistenți sociali, psihologi, mediatori școlari, consilieri școlari) poate fi angajat exclusiv pentru implementarea proiectului."
+       }
+      ]
+     },
+     {
+      "titlu": "Cheltuieli eligibile",
+      "blocuri": [
+       {
+        "p": "Categoriile de cheltuieli eligibile sunt detaliate în Anexa 5 la ghid, cu următoarele plafoane principale:"
+       },
+       {
+        "ul": [
+         "cap. 1 - amenajarea terenului, protecția mediului, relocarea/protecția utilităților; cap. 2 - utilități necesare obiectivului;",
+         "cap. 3 - proiectare și asistență tehnică (studii, avize, expertiză tehnică, proiectare, asistență tehnică, dirigenție, coordonator SSM), cumulat în limita a 4% din cheltuielile eligibile ale cap. 4 (fără subcapitolele 3.6 și 3.7);",
+         "cap. 4 - construcții și instalații, montaj, utilaje și echipamente, dotări, active necorporale (digitalizarea atelierelor și laboratoarelor);",
+         "cap. 5 - organizare de șantier, comisioane, cote și taxe legale, cheltuieli diverse și neprevăzute (maximum 10% din cap. 1, 2 și 4);",
+         "cap. 7 - marja de buget (maximum 10% din valoarea eligibilă a liniilor indicate în Anexa 5) și rezerva pentru ajustarea de preț (maximum 5% din cap. 1, 2 și 4);",
+         "linia 8.1 - activități de tip FSE+, inclusiv salarii pentru personalul implicat și burse sociale (maximum 15% din valoarea totală eligibilă);",
+         "costuri indirecte, rată forfetară de maximum 3% din costurile directe eligibile (consultanță/management de proiect, salarii UIP, informare și publicitate, audit financiar, cheltuieli administrative);",
+         "TVA eligibilă pentru operațiunile cu cost total sub 5.000.000 euro (inclusiv TVA) sau, peste această valoare, dacă TVA nu este recuperabilă."
+        ]
+       }
+      ]
+     },
+     {
+      "titlu": "Cheltuieli neeligibile",
+      "blocuri": [
+       {
+        "p": "Nu sunt eligibile, printre altele:"
+       },
+       {
+        "ul": [
+         "cheltuielile prevăzute la art. 10 din HG nr. 873/2022 și art. 64 din Regulamentul (UE) 2021/1060, cele peste plafoanele din ghid și cele efectuate înainte de 01.01.2021;",
+         "costurile de funcționare și întreținere a obiectivului (inclusiv probe tehnologice, teste);",
+         "instalarea/reabilitarea sistemelor de încălzire pe combustibili fosili sau biomasă (cu excepțiile din Regulamentul (UE) 2021/1058) și investițiile legate de combustibili fosili;",
+         "achiziția de autovehicule și mijloace de transport, dotări/echipamente second-hand;",
+         "TVA aferentă cheltuielilor neeligibile și TVA deductibilă;",
+         "cheltuieli financiare (prime de asigurare, taxe, comisioane, dobânzi), contribuția în natură, amortizarea, leasingul;",
+         "amenzi, penalități, cheltuieli de judecată și arbitraj;",
+         "materiale consumabile și obiecte de inventar sub plafonul valoric din Codul fiscal;",
+         "proiectele care propun exclusiv lucrări fără autorizație de construire și/sau dotări, exclusiv săli/terenuri de sport sau reabilitarea/modernizarea infrastructurii existente."
+        ]
+       }
+      ]
+     },
+     {
+      "titlu": "Durata maximă de implementare",
+      "blocuri": [
+       {
+        "p": "Perioada de implementare a activităților proiectului nu poate depăși 31 decembrie 2029 (include activitățile realizate înainte de depunere și după contractare, dar nu și procesarea cererii de rambursare finale)."
+       },
+       {
+        "p": "Durabilitatea: minimum 5 ani de la efectuarea de către AM PR SE a plății finale către beneficiar. În această perioadă beneficiarul menține investiția, nu modifică substanțial natura/obiectivele proiectului sau calitatea dreptului real asupra imobilului, iar măsurile FSE+ se mențin."
+       }
+      ]
+     },
+     {
+      "titlu": "Criterii de selecție/ departajare",
+      "blocuri": [
+       {
+        "p": "Apelul este necompetitiv, cu depunere la termen (cererile se depun prin MySMIS2021 între 18.01.2027 și 19.04.2027). Nu există o ierarhizare concurențială a cererilor: conformitatea administrativă se verifică automat în MySMIS2021 pe baza Declarației unice, apoi cererile intră în evaluarea tehnică și financiară, cu vizită la fața locului pentru toate proiectele; sunt finanțate proiectele care îndeplinesc condițiile de eligibilitate și, în urma evaluării tehnice și financiare, se încadrează în alocarea apelului. AM PR SE publică lunar pe site situația proiectelor depuse și gradul de acoperire a alocării."
+       },
+       {
+        "p": "Grila de evaluare (Anexa 6) are 100 de puncte (Secțiunea I: 91; Secțiunea II: 9). Pragul de calitate este de minimum 60 de puncte; sub 60 de puncte cererea de finanțare este respinsă. Pragul de excelență nu se aplică."
+       },
+       {
+        "p": "În Secțiunea II (criteriile 5-9), notarea cu 0 a oricărui criteriu sau a oricărei opțiuni a, b sau c duce la respingerea proiectului, chiar dacă punctajul total depășește 60 de puncte."
+       },
+       {
+        "p": "Ghidul nu prevede criterii de departajare a proiectelor cu punctaj egal. Evaluarea poate include solicitări de clarificări (răspuns în maximum 5 zile lucrătoare, prelungibil cu până la 10 zile lucrătoare), iar în etapa de contractare documentele se depun în 30 de zile calendaristice de la solicitare. Contestațiile se depun în maximum 30 de zile calendaristice de la comunicarea rezultatului."
        }
       ]
      }
