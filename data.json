@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-30T10:23:44+02:00",
+ "actualizat": "2026-12-31T10:23:42+02:00",
  "sursa": "Centrul de Dezvoltare SMART",
  "apeluri": [
   {
@@ -7921,6 +7921,50 @@
      }
     ]
    }
+  },
+  {
+   "id": "pfm-e-mobility-ro-submasura-2",
+   "program": "Fondul de Modernizare",
+   "regiune": "Național",
+   "titlu": "e-Mobility RO, submăsura 2 – reîncărcare publică pe autostrăzi, drumuri expres și naționale",
+   "beneficiari": null,
+   "suma": null,
+   "descriere": "Finanțează dezvoltarea infrastructurii publice de reîncărcare a vehiculelor electrice pe rețeaua națională de autostrăzi, drumuri expres și drumuri naționale. Alocarea apelului este de 199 mil. EUR; firmele nou-înființate sunt excluse. Depunerea se face în MySMIS2021 din 30.12.2026.",
+   "termen": "2027-02-26",
+   "url": "https://www.mt.ro/spatiul-media/comunicate-de-presa/fm-comunicate/fm28122026"
+  },
+  {
+   "id": "pfm-e-move-ro-submasura-1",
+   "program": "Fondul de Modernizare",
+   "regiune": "Național",
+   "titlu": "e-MOVE RO, submăsura 1 – infrastructură de reîncărcare pentru flote și GPU",
+   "beneficiari": null,
+   "suma": null,
+   "descriere": "Sprijină infrastructura de reîncărcare pentru flote (58,1 mil. EUR) și unitățile de alimentare la sol pentru aeronave – GPU (7,9 mil. EUR). Alocarea totală a apelului este de 66 mil. EUR; depunerea în MySMIS2021 începe la 30.12.2026.",
+   "termen": "2027-02-26",
+   "url": "https://www.mt.ro/spatiul-media/comunicate-de-presa/fm-comunicate/fm28122026"
+  },
+  {
+   "id": "pfm-e-move-ro-submasura-2",
+   "program": "Fondul de Modernizare",
+   "regiune": "Național",
+   "titlu": "e-MOVE RO, submăsura 2 – reîncărcare publică cu producție și stocare de energie",
+   "beneficiari": null,
+   "suma": null,
+   "descriere": "Finanțează infrastructura de reîncărcare însoțită de capacități de producere a energiei regenerabile și de stocare. Alocarea apelului este de 92 mil. EUR; depunerea în MySMIS2021 începe la 30.12.2026.",
+   "termen": "2027-02-26",
+   "url": "https://www.mt.ro/spatiul-media/comunicate-de-presa/fm-comunicate/fm28122026"
+  },
+  {
+   "id": "pfm-echipamente-emisii-zero-aviatie-portuar-feroviar",
+   "program": "Fondul de Modernizare",
+   "regiune": "Național",
+   "titlu": "Echipamente și vehicule cu emisii zero: aviație, porturi, transport feroviar și naval",
+   "beneficiari": null,
+   "suma": null,
+   "descriere": "Sprijină achiziția de echipamente de deservire la sol și vehicule electrice aeroportuare (70 mil. EUR), echipamente de manipulare a mărfurilor în porturi (130 mil. EUR), vehicule de manevră feroviară (60 mil. EUR) și vehicule pentru navigație, pilotaj, remorcaj și acostare (39 mil. EUR). Depunerea începe la 30.12.2026.",
+   "termen": "2027-02-09",
+   "url": "https://www.mt.ro/spatiul-media/comunicate-de-presa/fm-comunicate/fm28122026"
   }
  ]
 }
